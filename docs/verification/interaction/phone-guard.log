@@ -1,0 +1,27 @@
+{
+  "status": "clean_in_scanned_scope",
+  "findings": [],
+  "problems": [],
+  "scanned_files": [
+    "WORK\\work\\feel\\phone\\gradle.properties",
+    "WORK\\work\\feel\\phone\\settings.gradle.kts",
+    "WORK\\work\\feel\\phone\\app\\build.gradle.kts",
+    "WORK\\work\\feel\\phone\\app\\src\\main\\AndroidManifest.xml",
+    "WORK\\work\\feel\\phone\\app\\src\\main\\java\\lab\\round\\Controls.kt",
+    "WORK\\work\\feel\\phone\\app\\src\\main\\java\\lab\\round\\Feedback.kt",
+    "WORK\\work\\feel\\phone\\app\\src\\main\\java\\lab\\round\\MainActivity.kt",
+    "WORK\\work\\feel\\phone\\app\\src\\main\\java\\lab\\round\\MenuPhoto.kt",
+    "WORK\\work\\feel\\phone\\app\\src\\main\\java\\lab\\round\\Product.kt",
+    "WORK\\work\\feel\\phone\\app\\src\\main\\res\\drawable\\branch.xml",
+    "WORK\\work\\feel\\phone\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher.xml",
+    "WORK\\work\\feel\\phone\\app\\src\\main\\res\\values\\theme.xml"
+  ],
+  "checked_reports": [
+    "WORK\\work\\feel\\logs\\phone-debugCompileClasspath.txt",
+    "WORK\\work\\feel\\logs\\phone-debugRuntimeClasspath.txt",
+    "WORK\\work\\feel\\logs\\phone-releaseCompileClasspath.txt",
+    "WORK\\work\\feel\\logs\\phone-releaseRuntimeClasspath.txt"
+  ],
+  "incomplete": false,
+  "limitations": "Lexical scan only; aliases, dynamically constructed coordinates, skipped paths, report provenance and configuration coverage require manual review."
+}

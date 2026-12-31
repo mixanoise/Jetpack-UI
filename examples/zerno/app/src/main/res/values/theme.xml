@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Зерно</string>
+    <color name="paper">#FCF8F1</color>
+    <color name="leaf">#304833</color>
+    <style name="Theme.Zerno" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:colorAccent">@color/leaf</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:navigationBarColor">@color/paper</item>
+    </style>
+</resources>

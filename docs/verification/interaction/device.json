@@ -1,0 +1,94 @@
+{
+  "phone": "RMX5056",
+  "api": 36,
+  "variant": "debug",
+  "version": "1.1",
+  "version_code": 3,
+  "application_id": "local.zerno.coffee.preview",
+  "sha256": "fec1564de4af9b39a1cf5e5c38c5af1b3dfe9b02bdfcab218c5bf49a4e008822",
+  "certificate_sha256": "2c88211ecd6d27bfbb6c84f3c26ef62e7b23043db106f8816af675cbdfd4d2c4",
+  "reinstall_in_place": true,
+  "unchanged_app_id_and_first_install": true,
+  "unchanged_data_directories": true,
+  "launch": [
+    "Starting: Intent { cmp=local.zerno.coffee.preview/lab.round.MainActivity }",
+    "Status: ok",
+    "LaunchState: COLD",
+    "Activity: local.zerno.coffee.preview/lab.round.MainActivity",
+    "TotalTime: 709",
+    "WaitTime: 718",
+    "Complete"
+  ],
+  "build2": {
+    "model": "RMX5056",
+    "api": 36,
+    "package": "local.zerno.coffee.preview",
+    "mode": "read-only app diagnostics during use; no input injection",
+    "animator_scale": "1.0",
+    "haptic_feedback_enabled": "1",
+    "number_of_matching_log_lines": 31,
+    "statuses": {
+      "ignored_unsupported": 9,
+      "finished": 22
+    },
+    "feedback_codes": {
+      "4": 9,
+      "16": 5,
+      "26": 17
+    },
+    "usage": {
+      "TOUCH": 31
+    },
+    "frame_summary": [
+      "Total frames rendered: 1342",
+      "Janky frames: 57 (4.25%)",
+      "50th percentile: 9ms",
+      "90th percentile: 14ms",
+      "95th percentile: 27ms",
+      "99th percentile: 73ms",
+      "Number Missed Vsync: 6",
+      "Number Slow UI thread: 56",
+      "Number Slow bitmap uploads: 0",
+      "Number Slow issue draw commands: 20",
+      "Number Frame deadline missed: 57"
+    ],
+    "codes_by_status": {
+      "4": {
+        "ignored_unsupported": 9
+      },
+      "16": {
+        "finished": 5
+      },
+      "26": {
+        "finished": 17
+      }
+    }
+  },
+  "build3": {
+    "completed_after_install": {
+      "16": {
+        "finished": 3
+      },
+      "26": {
+        "finished": 19
+      }
+    },
+    "gfx": [
+      "Total frames rendered: 835",
+      "Janky frames: 42 (5.03%)",
+      "50th percentile: 9ms",
+      "90th percentile: 17ms",
+      "95th percentile: 29ms",
+      "99th percentile: 81ms",
+      "Number Slow UI thread: 42",
+      "Number Slow bitmap uploads: 0",
+      "Number Frame deadline missed: 42"
+    ]
+  },
+  "app_only_smoke": {
+    "scripted_touches": 0,
+    "completed": false,
+    "stop_reason": "The default empty menu is no longer active"
+  },
+  "limits": "System-level completion does not identify each action or establish perceived feedback. Live sessions are not a benchmark."
+}

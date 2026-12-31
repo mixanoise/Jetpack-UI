@@ -1,0 +1,8 @@
+# Keep the same Android wrapper entry points usable on Unix and Windows.
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+# Preserve reference bytes checked by the interaction and study reports.
+*.webp binary
+*.mp4 binary
+*.png binary
+*.jar binary

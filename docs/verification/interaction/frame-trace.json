@@ -1,0 +1,104 @@
+{
+  "app": "local.zerno.coffee.preview",
+  "scope": "Last unflagged frames retained by Android. Gaps by intended vsync only. Action attribution unavailable.",
+  "windows": [
+    {
+      "all": {
+        "frames": 120,
+        "finish_after_deadline": 6,
+        "presentation_work_ms": {
+          "p50": 8.91,
+          "p95": 22.29,
+          "max": 33.91
+        },
+        "ui_ms": {
+          "p50": 2.92,
+          "p95": 4.5,
+          "max": 20.69
+        },
+        "before_input_ms": {
+          "p50": 0.88,
+          "p95": 4.43,
+          "max": 17.4
+        },
+        "draw_ms": {
+          "p50": 1.82,
+          "p95": 3.06,
+          "max": 9.22
+        }
+      },
+      "first_after_gap_ge_500ms": {
+        "frames": 4,
+        "finish_after_deadline": 4,
+        "presentation_work_ms": {
+          "p50": 28.19,
+          "p95": 33.91,
+          "max": 33.91
+        },
+        "ui_ms": {
+          "p50": 18.12,
+          "p95": 20.69,
+          "max": 20.69
+        },
+        "before_input_ms": {
+          "p50": 1.91,
+          "p95": 9.35,
+          "max": 9.35
+        },
+        "draw_ms": {
+          "p50": 8.27,
+          "p95": 9.22,
+          "max": 9.22
+        }
+      },
+      "gap_le_50ms": {
+        "frames": 114,
+        "finish_after_deadline": 2,
+        "presentation_work_ms": {
+          "p50": 8.82,
+          "p95": 18.02,
+          "max": 29.04
+        },
+        "ui_ms": {
+          "p50": 2.89,
+          "p95": 4.32,
+          "max": 19.89
+        },
+        "before_input_ms": {
+          "p50": 0.87,
+          "p95": 4.43,
+          "max": 17.4
+        },
+        "draw_ms": {
+          "p50": 1.81,
+          "p95": 2.92,
+          "max": 7.44
+        }
+      },
+      "other_gap": {
+        "frames": 1,
+        "finish_after_deadline": 0,
+        "presentation_work_ms": {
+          "p50": 9.49,
+          "p95": 9.49,
+          "max": 9.49
+        },
+        "ui_ms": {
+          "p50": 2.64,
+          "p95": 2.64,
+          "max": 2.64
+        },
+        "before_input_ms": {
+          "p50": 0.85,
+          "p95": 0.85,
+          "max": 0.85
+        },
+        "draw_ms": {
+          "p50": 1.82,
+          "p95": 1.82,
+          "max": 1.82
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+Starting a Gradle Daemon, 4 incompatible and 1 stopped Daemons could not be reused, use --status for details
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :app:generateDebugUnitTestConfig UP-TO-DATE
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+
+> Task :app:compileDebugUnitTestKotlin
+w: file:///WORK/work/feel/android/app/src/test/java/BaselineTest.kt:53:29 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///WORK/work/feel/android/app/src/test/java/ControlsTest.kt:46:25 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///WORK/work/feel/android/app/src/test/java/MotionFramesTest.kt:53:29 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///WORK/work/feel/android/app/src/test/java/OverlayTest.kt:55:29 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///WORK/work/feel/android/app/src/test/java/TransferTest.kt:57:29 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///WORK/work/feel/android/app/src/test/java/Trial.kt:38:29 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :app:testDebugUnitTest
+
+BaselineTest > film STANDARD_OUT
+    EXTRA animatorEnabled=true
+    EXTRA timeline filter changed px early=0 late=0 tail=0 cues=0
+    EXTRA timeline open changed px early=0 late=0 tail=0 cues=0
+    EXTRA timeline milk changed px early=0 late=0 tail=0 cues=0
+    EXTRA timeline volume changed px early=0 late=0 tail=0 cues=0
+    EXTRA timeline add changed px early=0 late=0 tail=0 cues=0
+    EXTRA timeline more changed px early=0 late=0 tail=0 cues=0
+    EXTRA timeline less changed px early=0 late=0 tail=0 cues=0
+    EXTRA timeline back changed px early=0 late=0 tail=0 cues=0
+    EXTRA timeline empty changed px early=0 late=0 tail=0 cues=0
+    EXTRA prior build, identical event order, count=125 immediate or partial=[filter 0/0/0, open 0/0/0, milk 0/0/0, volume 0/0/0, add 0/0/0, more 0/0/0, less 0/0/0, back 0/0/0, empty 0/0/0]
+
+BaselineTest > film PASSED
+
+BatchPreviews > render STANDARD_OUT
+    PREVIEW_DIR shots\preview-9095524434694844651
+    SNAP example Home0 draw_ms=122 total_ms=371
+    SNAP example Home1 draw_ms=27 total_ms=266
+    SNAP example Detail0 draw_ms=20 total_ms=251
+    SNAP example Detail1 draw_ms=17 total_ms=255
+    BATCH example duration_ms=1154 overall_ms=1198
+
+BatchPreviews > render PASSED
+
+BehaviorTest > draftSavedAndRestoredWithoutReplayingEffect STANDARD_OUT
+    EXTRA draft and saved instance restore | no replay
+
+BehaviorTest > draftSavedAndRestoredWithoutReplayingEffect PASSED
+
+BehaviorTest > stableStepCentersAndPricing STANDARD_OUT
+    EXTRA stepper 1..101 stable centers, 3720 to 4320 to 3720, one effect each
+
+BehaviorTest > stableStepCentersAndPricing PASSED
+
+BehaviorTest > disabledFeedbackAndSingleReducer STANDARD_OUT
+    EXTRA sample sink requested once for actual change, disabled sink silent
+
+BehaviorTest > disabledFeedbackAndSingleReducer PASSED
+
+BehaviorTest > cancellationAndOnlyAcceptedEffects STANDARD_OUT
+    EXTRA accepted cues [SELECT, SELECT, SELECT, ADD, STEP, STEP, REMOVE] | no duplicates, cancel or outside effect
+
+BehaviorTest > cancellationAndOnlyAcceptedEffects PASSED
+
+BehaviorTest > sameMinus STANDARD_OUT
+    EXTRA second tap minus overlap protected and two intentional steps accepted
+
+BehaviorTest > sameMinus PASSED
+
+BehaviorTest > interruptedNavigationAndSelection STANDARD_OUT
+    EXTRA reversal and rapid choices, only current actions and price
+
+BehaviorTest > interruptedNavigationAndSelection PASSED
+
+BehaviorTest > samePlus STANDARD_OUT
+    EXTRA second tap plus overlap protected and two intentional steps accepted
+
+BehaviorTest > samePlus PASSED
+
+BehaviorTest > sameCenter STANDARD_OUT
+    EXTRA second tap center overlap protected and two intentional steps accepted
+
+BehaviorTest > sameCenter PASSED
+
+ControlsTest > dark STANDARD_OUT
+    EXTRA dark/secondary changedPx=135644
+    EXTRA dark/choice changedPx=135640
+    EXTRA dark/chosen changedPx=135644
+    EXTRA dark/primary changedPx=135644
+    EXTRA dark/toggle changedPx=127298
+    EXTRA dark/motion changedPx=29120
+    EXTRA cancelled, selected, reduced motion, disabled during touch OK dark
+
+ControlsTest > dark PASSED
+
+ControlsTest > light STANDARD_OUT
+    EXTRA light/secondary changedPx=135644
+    EXTRA light/choice changedPx=135640
+    EXTRA light/chosen changedPx=135644
+    EXTRA light/primary changedPx=135644
+    EXTRA light/toggle changedPx=127294
+    EXTRA light/motion changedPx=29120
+    EXTRA cancelled, selected, reduced motion, disabled during touch OK light
+
+ControlsTest > light PASSED
+
+FlowTest > keyboardFocus STANDARD_OUT
+    EXTRA Semantics focus independent of selection OK
+
+FlowTest > keyboardFocus PASSED
+
+FlowTest > hotOatAndReturn STANDARD_OUT
+    EXTRA two-oat layoutsChecked=19
+    EXTRA real-touch filter/oat/size/reprice/double/back/remove/reset OK
+
+FlowTest > hotOatAndReturn PASSED
+
+FlowTest > largeTypeAndRtl STANDARD_OUT
+    EXTRA RTL-home layoutsChecked=17
+    EXTRA RTL-editor layoutsChecked=17
+    EXTRA RTL-added layoutsChecked=20
+    EXTRA RTL-return layoutsChecked=20
+    EXTRA RTL compact interaction OK
+
+FlowTest > largeTypeAndRtl PASSED
+
+FlowTest > directEntry STANDARD_OUT
+    EXTRA direct-entry active detail and return OK
+
+FlowTest > directEntry PASSED
+
+MotionFramesTest > componentContactAndThumb STANDARD_OUT
+    EXTRA quick down-up contact 40873 px | stable hit bounds | moving thumb 39484/39117
+
+MotionFramesTest > componentContactAndThumb PASSED
+
+MotionFramesTest > reductionDuringMotion STANDARD_OUT
+    EXTRA reduced frame=1 changes=0 accepted=2 plus=0
+    EXTRA reduced frame=2 changes=105356 accepted=2 plus=1
+    EXTRA reduced frame=3 changes=105356 accepted=2 plus=1
+    EXTRA reduced frame=4 changes=105356 accepted=2 plus=1
+    EXTRA reduced frame=5 changes=105356 accepted=2 plus=1
+    EXTRA reduced frame=6 changes=105356 accepted=2 plus=1
+    EXTRA reduced frame=7 changes=105356 accepted=2 plus=1
+    EXTRA reduced frame=8 changes=105356 accepted=2 plus=1
+    EXTRA noMotion mismatch=0 bbox=none stop=105356 cues=[SELECT, ADD]
+    EXTRA reduced runtime switch | no residual motion, still-visible hold, cancel, commit
+
+MotionFramesTest > reductionDuringMotion PASSED
+
+MotionFramesTest > film STANDARD_OUT
+    EXTRA animatorEnabled=true
+    EXTRA timeline filter changed px early=8134 late=8062 tail=0 cues=1
+    EXTRA timeline open changed px early=104171 late=257682 tail=0 cues=1
+    EXTRA timeline milk changed px early=43950 late=35010 tail=0 cues=2
+    EXTRA timeline volume changed px early=46493 late=46511 tail=0 cues=3
+    EXTRA timeline add changed px early=80756 late=102431 tail=0 cues=4
+    EXTRA timeline more changed px early=3484 late=2467 tail=0 cues=5
+    EXTRA timeline less changed px early=3308 late=2392 tail=0 cues=6
+    EXTRA timeline back changed px early=75073 late=75789 tail=0 cues=6
+    EXTRA timeline empty changed px early=13992 late=27348 tail=0 cues=7
+    EXTRA real native frames 125 all local transitions observed
+
+MotionFramesTest > film PASSED
+
+OverlayTest > returnPhotoLeavesControlsClear STANDARD_OUT
+    EXTRA back visible header frame=32 delta=0
+    EXTRA back visible header frame=64 delta=0
+    EXTRA back visible header frame=96 delta=0
+
+OverlayTest > returnPhotoLeavesControlsClear PASSED
+
+OverlayTest > coldMenuKeyboard STANDARD_OUT
+    EXTRA keyboard focus transfer after replacement detail=false cold=true
+
+OverlayTest > coldMenuKeyboard PASSED
+
+OverlayTest > menuKeyboard STANDARD_OUT
+    EXTRA keyboard focus transfer after replacement detail=false cold=false
+
+OverlayTest > menuKeyboard PASSED
+
+OverlayTest > retargetWhileUpdatingVolume STANDARD_OUT
+    EXTRA volume size400 at 32 marks=[0, 738]
+    EXTRA volume size400 at 64 marks=[0, 737]
+    EXTRA volume size400 at 96 marks=[0, 728]
+    EXTRA volume size300 at 32 marks=[737, 0]
+    EXTRA volume size300 at 64 marks=[732, 0]
+    EXTRA volume size300 at 96 marks=[785, 0]
+    EXTRA volume size400 at 32 marks=[0, 737]
+    EXTRA volume size400 at 64 marks=[0, 734]
+    EXTRA volume size400 at 96 marks=[0, 785]
+
+OverlayTest > retargetWhileUpdatingVolume PASSED
+
+OverlayTest > editorKeyboard STANDARD_OUT
+    EXTRA keyboard focus transfer after replacement detail=true cold=false
+
+OverlayTest > editorKeyboard PASSED
+
+OverlayTest > receiptReadsAlone STANDARD_OUT
+    EXTRA isolated summary в корзине 1 чашка капучино по 400 мл, овсяное молоко, итого 360 ₽
+    EXTRA isolated summary в корзине 2 чашки капучино по 400 мл, овсяное молоко, итого 720 ₽
+    EXTRA isolated summary в корзине 2 чашки капучино по 400 мл, овсяное молоко, итого 720 ₽
+
+OverlayTest > receiptReadsAlone PASSED
+
+TransferTest > platformRequests STANDARD_OUT
+    EXTRA Android view request spy API35, type sequence=[26, 16, 26, 26, 26, 16]
+
+TransferTest > platformRequests PASSED
+
+TransferTest > zeroDurationInSandbox STANDARD_OUT
+    EXTRA Robolectric system animator scale=0, first changed frame=2 identical through rest
+
+TransferTest > zeroDurationInSandbox PASSED
+
+TransferTest > shiftCompactAndSilent STANDARD_OUT
+    EXTRA Shift compact RTL, restoration, muted, layouts=6
+
+TransferTest > shiftCompactAndSilent PASSED
+
+TransferTest > shiftRealSequence STANDARD_OUT
+    EXTRA fresh Shift brief: rowPx=73667 progressPx=1419 no cancelled cue, request values=[true, true, true, false, true, false]
+
+TransferTest > shiftRealSequence PASSED
+
+Trial > order STANDARD_OUT
+    SNAP regular Home0 1053
+    SNAP regular Detail0 1927
+    SNAP regular Detail1 2738
+    SNAP regular Home1 3763
+
+Trial > order PASSED
+
+Trial > compact STANDARD_OUT
+    SNAP compact Home0 308
+    SNAP compact Detail0 599
+    SNAP compact Detail1 838
+    SNAP compact Home1 1163
+
+Trial > compact PASSED
+
+BUILD SUCCESSFUL in 3m 45s
+26 actionable tasks: 5 executed, 21 up-to-date
+Elapsed: 226065

@@ -1,0 +1,9 @@
+{
+  "width": 1272,
+  "height": 1304,
+  "duration": 8.352,
+  "steps": 10,
+  "checks": "play pause seek step speed all 10 events 5 widths",
+  "errors": [],
+  "remote": []
+}

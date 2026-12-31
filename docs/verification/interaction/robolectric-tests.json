@@ -1,0 +1,157 @@
+[
+  {
+    "class": "lab.round.BaselineTest",
+    "test": "film",
+    "time_s": 84.66
+  },
+  {
+    "class": "lab.round.BatchPreviews",
+    "test": "render",
+    "time_s": 1.265
+  },
+  {
+    "class": "lab.round.BehaviorTest",
+    "test": "draftSavedAndRestoredWithoutReplayingEffect",
+    "time_s": 1.025
+  },
+  {
+    "class": "lab.round.BehaviorTest",
+    "test": "stableStepCentersAndPricing",
+    "time_s": 1.616
+  },
+  {
+    "class": "lab.round.BehaviorTest",
+    "test": "disabledFeedbackAndSingleReducer",
+    "time_s": 0.125
+  },
+  {
+    "class": "lab.round.BehaviorTest",
+    "test": "cancellationAndOnlyAcceptedEffects",
+    "time_s": 0.471
+  },
+  {
+    "class": "lab.round.BehaviorTest",
+    "test": "sameMinus",
+    "time_s": 0.214
+  },
+  {
+    "class": "lab.round.BehaviorTest",
+    "test": "interruptedNavigationAndSelection",
+    "time_s": 0.424
+  },
+  {
+    "class": "lab.round.BehaviorTest",
+    "test": "samePlus",
+    "time_s": 0.293
+  },
+  {
+    "class": "lab.round.BehaviorTest",
+    "test": "sameCenter",
+    "time_s": 0.219
+  },
+  {
+    "class": "lab.round.ControlsTest",
+    "test": "dark",
+    "time_s": 4.789
+  },
+  {
+    "class": "lab.round.ControlsTest",
+    "test": "light",
+    "time_s": 3.743
+  },
+  {
+    "class": "lab.round.FlowTest",
+    "test": "keyboardFocus",
+    "time_s": 0.146
+  },
+  {
+    "class": "lab.round.FlowTest",
+    "test": "hotOatAndReturn",
+    "time_s": 0.459
+  },
+  {
+    "class": "lab.round.FlowTest",
+    "test": "largeTypeAndRtl",
+    "time_s": 0.442
+  },
+  {
+    "class": "lab.round.FlowTest",
+    "test": "directEntry",
+    "time_s": 0.152
+  },
+  {
+    "class": "lab.round.MotionFramesTest",
+    "test": "componentContactAndThumb",
+    "time_s": 0.251
+  },
+  {
+    "class": "lab.round.MotionFramesTest",
+    "test": "reductionDuringMotion",
+    "time_s": 1.092
+  },
+  {
+    "class": "lab.round.MotionFramesTest",
+    "test": "film",
+    "time_s": 36.257
+  },
+  {
+    "class": "lab.round.OverlayTest",
+    "test": "returnPhotoLeavesControlsClear",
+    "time_s": 1.537
+  },
+  {
+    "class": "lab.round.OverlayTest",
+    "test": "coldMenuKeyboard",
+    "time_s": 0.169
+  },
+  {
+    "class": "lab.round.OverlayTest",
+    "test": "menuKeyboard",
+    "time_s": 0.121
+  },
+  {
+    "class": "lab.round.OverlayTest",
+    "test": "retargetWhileUpdatingVolume",
+    "time_s": 2.931
+  },
+  {
+    "class": "lab.round.OverlayTest",
+    "test": "editorKeyboard",
+    "time_s": 0.12
+  },
+  {
+    "class": "lab.round.OverlayTest",
+    "test": "receiptReadsAlone",
+    "time_s": 0.185
+  },
+  {
+    "class": "lab.round.TransferTest",
+    "test": "platformRequests",
+    "time_s": 0.096
+  },
+  {
+    "class": "lab.round.TransferTest",
+    "test": "zeroDurationInSandbox",
+    "time_s": 0.325
+  },
+  {
+    "class": "lab.round.TransferTest",
+    "test": "shiftCompactAndSilent",
+    "time_s": 0.219
+  },
+  {
+    "class": "lab.round.TransferTest",
+    "test": "shiftRealSequence",
+    "time_s": 0.71
+  },
+  {
+    "class": "lab.round.Trial",
+    "test": "order",
+    "time_s": 3.873
+  },
+  {
+    "class": "lab.round.Trial",
+    "test": "compact",
+    "time_s": 1.226
+  }
+]

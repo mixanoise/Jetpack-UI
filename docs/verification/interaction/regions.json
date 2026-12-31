@@ -1,0 +1,1379 @@
+{
+  "filter": {
+    "previous": {
+      "status": "REVIEW_REQUIRED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        25,
+        135,
+        600,
+        236
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 1,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 2,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 3,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 4,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 0,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    },
+    "film": {
+      "status": "OBSERVED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        25,
+        135,
+        600,
+        236
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 8062
+        },
+        {
+          "index": 1,
+          "from_start": 7753,
+          "from_end": 7585
+        },
+        {
+          "index": 2,
+          "from_start": 8134,
+          "from_end": 8062
+        },
+        {
+          "index": 3,
+          "from_start": 8216,
+          "from_end": 7052
+        },
+        {
+          "index": 4,
+          "from_start": 8114,
+          "from_end": 180
+        },
+        {
+          "index": 5,
+          "from_start": 8063,
+          "from_end": 67
+        },
+        {
+          "index": 6,
+          "from_start": 8063,
+          "from_end": 21
+        },
+        {
+          "index": 7,
+          "from_start": 8062,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 8062,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 8062,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    }
+  },
+  "open": {
+    "previous": {
+      "status": "REVIEW_REQUIRED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        20,
+        75,
+        615,
+        558
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 1,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 2,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 3,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 4,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 10,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 11,
+          "from_start": 0,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    },
+    "film": {
+      "status": "OBSERVED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        20,
+        75,
+        615,
+        558
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 257702
+        },
+        {
+          "index": 1,
+          "from_start": 80714,
+          "from_end": 257702
+        },
+        {
+          "index": 2,
+          "from_start": 104171,
+          "from_end": 257682
+        },
+        {
+          "index": 3,
+          "from_start": 154325,
+          "from_end": 257633
+        },
+        {
+          "index": 4,
+          "from_start": 198671,
+          "from_end": 257577
+        },
+        {
+          "index": 5,
+          "from_start": 226517,
+          "from_end": 257322
+        },
+        {
+          "index": 6,
+          "from_start": 243512,
+          "from_end": 256573
+        },
+        {
+          "index": 7,
+          "from_start": 252756,
+          "from_end": 252934
+        },
+        {
+          "index": 8,
+          "from_start": 256711,
+          "from_end": 193562
+        },
+        {
+          "index": 9,
+          "from_start": 257702,
+          "from_end": 0
+        },
+        {
+          "index": 10,
+          "from_start": 257702,
+          "from_end": 0
+        },
+        {
+          "index": 11,
+          "from_start": 257702,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    }
+  },
+  "milk": {
+    "previous": {
+      "status": "REVIEW_REQUIRED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        20,
+        680,
+        616,
+        800
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 1,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 2,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 3,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 4,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 0,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    },
+    "film": {
+      "status": "OBSERVED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        20,
+        680,
+        616,
+        800
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 43078
+        },
+        {
+          "index": 1,
+          "from_start": 43946,
+          "from_end": 41844
+        },
+        {
+          "index": 2,
+          "from_start": 43950,
+          "from_end": 35010
+        },
+        {
+          "index": 3,
+          "from_start": 43786,
+          "from_end": 27158
+        },
+        {
+          "index": 4,
+          "from_start": 43667,
+          "from_end": 6298
+        },
+        {
+          "index": 5,
+          "from_start": 43315,
+          "from_end": 21100
+        },
+        {
+          "index": 6,
+          "from_start": 43080,
+          "from_end": 1482
+        },
+        {
+          "index": 7,
+          "from_start": 43078,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 43078,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 43078,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    }
+  },
+  "volume": {
+    "previous": {
+      "status": "REVIEW_REQUIRED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        540,
+        820,
+        610,
+        1095
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 1,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 2,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 3,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 4,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 0,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    },
+    "film": {
+      "status": "OBSERVED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        540,
+        820,
+        610,
+        1095
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 5284
+        },
+        {
+          "index": 1,
+          "from_start": 5284,
+          "from_end": 4616
+        },
+        {
+          "index": 2,
+          "from_start": 5276,
+          "from_end": 5273
+        },
+        {
+          "index": 3,
+          "from_start": 5283,
+          "from_end": 4537
+        },
+        {
+          "index": 4,
+          "from_start": 5285,
+          "from_end": 136
+        },
+        {
+          "index": 5,
+          "from_start": 5284,
+          "from_end": 17
+        },
+        {
+          "index": 6,
+          "from_start": 5284,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 5284,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 5284,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 5284,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    }
+  },
+  "add": {
+    "previous": {
+      "status": "REVIEW_REQUIRED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        20,
+        1090,
+        616,
+        1290
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 1,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 2,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 3,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 4,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 10,
+          "from_start": 0,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    },
+    "film": {
+      "status": "OBSERVED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        20,
+        1090,
+        616,
+        1290
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 86137
+        },
+        {
+          "index": 1,
+          "from_start": 58445,
+          "from_end": 86132
+        },
+        {
+          "index": 2,
+          "from_start": 64452,
+          "from_end": 86127
+        },
+        {
+          "index": 3,
+          "from_start": 73868,
+          "from_end": 86076
+        },
+        {
+          "index": 4,
+          "from_start": 79987,
+          "from_end": 85967
+        },
+        {
+          "index": 5,
+          "from_start": 83314,
+          "from_end": 85638
+        },
+        {
+          "index": 6,
+          "from_start": 85101,
+          "from_end": 4676
+        },
+        {
+          "index": 7,
+          "from_start": 85942,
+          "from_end": 3760
+        },
+        {
+          "index": 8,
+          "from_start": 86137,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 86137,
+          "from_end": 0
+        },
+        {
+          "index": 10,
+          "from_start": 86137,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    }
+  },
+  "more": {
+    "previous": {
+      "status": "REVIEW_REQUIRED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        340,
+        1180,
+        610,
+        1285
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 1,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 2,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 3,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 4,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 0,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    },
+    "film": {
+      "status": "OBSERVED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        340,
+        1180,
+        610,
+        1285
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [
+        1,
+        2,
+        3
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 3485
+        },
+        {
+          "index": 1,
+          "from_start": 3459,
+          "from_end": 2991
+        },
+        {
+          "index": 2,
+          "from_start": 3484,
+          "from_end": 2467
+        },
+        {
+          "index": 3,
+          "from_start": 3485,
+          "from_end": 2105
+        },
+        {
+          "index": 4,
+          "from_start": 3485,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 3485,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 3485,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 3485,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    }
+  },
+  "less": {
+    "previous": {
+      "status": "REVIEW_REQUIRED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        340,
+        1180,
+        610,
+        1285
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 1,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 2,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 3,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 4,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 0,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    },
+    "film": {
+      "status": "OBSERVED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        340,
+        1180,
+        610,
+        1285
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [
+        1,
+        2,
+        3
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 3318
+        },
+        {
+          "index": 1,
+          "from_start": 3283,
+          "from_end": 2839
+        },
+        {
+          "index": 2,
+          "from_start": 3308,
+          "from_end": 2392
+        },
+        {
+          "index": 3,
+          "from_start": 3318,
+          "from_end": 2153
+        },
+        {
+          "index": 4,
+          "from_start": 3318,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 3318,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 3318,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 3318,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    }
+  },
+  "back": {
+    "previous": {
+      "status": "REVIEW_REQUIRED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        25,
+        254,
+        310,
+        545
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 1,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 2,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 3,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 4,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 10,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 11,
+          "from_start": 0,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    },
+    "film": {
+      "status": "OBSERVED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        25,
+        254,
+        310,
+        545
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 75827
+        },
+        {
+          "index": 1,
+          "from_start": 69451,
+          "from_end": 75822
+        },
+        {
+          "index": 2,
+          "from_start": 75073,
+          "from_end": 75789
+        },
+        {
+          "index": 3,
+          "from_start": 75690,
+          "from_end": 75713
+        },
+        {
+          "index": 4,
+          "from_start": 75769,
+          "from_end": 75449
+        },
+        {
+          "index": 5,
+          "from_start": 75821,
+          "from_end": 74926
+        },
+        {
+          "index": 6,
+          "from_start": 75799,
+          "from_end": 73469
+        },
+        {
+          "index": 7,
+          "from_start": 75802,
+          "from_end": 67054
+        },
+        {
+          "index": 8,
+          "from_start": 75824,
+          "from_end": 32164
+        },
+        {
+          "index": 9,
+          "from_start": 75827,
+          "from_end": 0
+        },
+        {
+          "index": 10,
+          "from_start": 75827,
+          "from_end": 0
+        },
+        {
+          "index": 11,
+          "from_start": 75827,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    }
+  },
+  "empty": {
+    "previous": {
+      "status": "REVIEW_REQUIRED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        0,
+        1080,
+        636,
+        1304
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 1,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 2,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 3,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 4,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 5,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 6,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 7,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 0,
+          "from_end": 0
+        },
+        {
+          "index": 10,
+          "from_start": 0,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    },
+    "film": {
+      "status": "OBSERVED",
+      "expect": "motion",
+      "size": [
+        636,
+        1304
+      ],
+      "box": [
+        0,
+        1080,
+        636,
+        1304
+      ],
+      "min_pixels": 3,
+      "channel_tolerance": 0,
+      "stable_last_pair": true,
+      "interior_distinct_from_both_ends": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "from_start": 0,
+          "from_end": 40068
+        },
+        {
+          "index": 1,
+          "from_start": 3816,
+          "from_end": 37524
+        },
+        {
+          "index": 2,
+          "from_start": 13992,
+          "from_end": 27348
+        },
+        {
+          "index": 3,
+          "from_start": 26712,
+          "from_end": 14628
+        },
+        {
+          "index": 4,
+          "from_start": 34344,
+          "from_end": 6996
+        },
+        {
+          "index": 5,
+          "from_start": 37524,
+          "from_end": 3816
+        },
+        {
+          "index": 6,
+          "from_start": 39432,
+          "from_end": 1272
+        },
+        {
+          "index": 7,
+          "from_start": 40068,
+          "from_end": 0
+        },
+        {
+          "index": 8,
+          "from_start": 40068,
+          "from_end": 0
+        },
+        {
+          "index": 9,
+          "from_start": 40068,
+          "from_end": 0
+        },
+        {
+          "index": 10,
+          "from_start": 40068,
+          "from_end": 0
+        }
+      ],
+      "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."
+    }
+  }
+}
