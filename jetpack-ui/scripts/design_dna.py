@@ -27,13 +27,7 @@ def integer(v, low, high):
     require(type(v) is int and low <= v <= high, "invalid integer")
 
 def token_roles():
-    result = set()
-    for category, roles in (("colors", theme.COLOR_ROLES), ("status", theme.EXT_ROLES),
-                            ("typography", theme.TYPE_ROLES), ("spacing", theme.SPACING),
-                            ("shapes", theme.SHAPES), ("elevation", theme.ELEVATION),
-                            ("motion", theme.MOTION)):
-        result.update(category + "." + role for role in roles)
-    return result
+    return theme.token_roles()
 
 def fingerprint(*docs):
     canonical = json.dumps(docs, sort_keys=True, separators=(",", ":"), ensure_ascii=False, allow_nan=False)
@@ -95,6 +89,9 @@ def compare(profile, screen, contract, tokens):
     check_patterns(screen["patterns"], 12)
     roles = token_roles()
     conflicts, review = [], []
+    extra_patterns = sorted(set(screen["patterns"]) - set(profile["patterns"]))
+    if extra_patterns:
+        review.append("screen patterns outside profile: " + ", ".join(extra_patterns))
     if screen["product_id"] != profile["product_id"] or screen["dna_revision"] != profile["revision"]:
         conflicts.append("product or revision mismatch")
     for key in ("direction", "signature"):

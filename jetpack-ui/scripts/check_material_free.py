@@ -54,7 +54,8 @@ def scan(root, reports=()):
                 checked.append(str(p))
     status = 'findings' if findings else 'incomplete' if problems else 'clean_in_scanned_scope'
     return dict(status=status, findings=findings, problems=problems, scanned_files=scanned,
-                checked_reports=checked, limitations='Lexical scan only; aliases, dynamically constructed coordinates, skipped paths, report provenance and configuration coverage require manual review.')
+                checked_reports=checked, incomplete=bool(problems),
+                limitations='Lexical scan only; aliases, dynamically constructed coordinates, skipped paths, report provenance and configuration coverage require manual review.')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

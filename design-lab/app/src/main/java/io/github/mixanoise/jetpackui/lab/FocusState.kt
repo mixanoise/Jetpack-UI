@@ -28,3 +28,11 @@ fun addTask(tasks: List<FocusTask>, id: String, rawTitle: String): List<FocusTas
 
 fun toggleTask(tasks: List<FocusTask>, id: String): List<FocusTask> =
     tasks.map { if (it.id == id) it.copy(completed = !it.completed) else it }
+
+fun restoreTasks(fields: List<String>): List<FocusTask> {
+    if (fields.isEmpty() || fields.size % 3 != 0) return sampleTasks
+    return fields.chunked(3).map { FocusTask(it[0], it[1], it[2].toBoolean()) }
+}
+
+fun restoreFilter(name: String): TaskFilter =
+    TaskFilter.entries.find { it.name == name } ?: TaskFilter.All

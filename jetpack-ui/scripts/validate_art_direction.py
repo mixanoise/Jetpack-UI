@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 from find_patterns import load_catalog
+from generate_theme import token_roles
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAINS = {"composition", "color", "type", "surface", "motion"}
@@ -75,6 +76,7 @@ def validate(plan):
         require(decision["owner"] == owners[domain], f"{domain}: conflicting owner")
         nonempty(decision["decision"], domain)
         texts(decision["token_roles"], 1, 12, "token roles")
+        require(set(decision["token_roles"]) <= token_roles(), f"{domain}: unknown token role")
     catalogue = {row["id"] for row in load_catalog()}
     patterns = plan["patterns"]
     require(isinstance(patterns, list) and len(patterns) <= 6, "at most six selected patterns")

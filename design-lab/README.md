@@ -8,14 +8,15 @@ It is a hand-authored smoke-test app, not a scored benchmark or evidence of skil
 Open this directory in Android Studio (keep the sibling jetpack-ui directory).
 Pinned initial environment: JDK 17, Android SDK 35, AGP 8.7.3, Gradle 8.9,
 Kotlin 2.0.21 and Compose BOM 2024.12.01. These are chosen reproducibility
-pins, not claims of latest versions. No Gradle wrapper binary is bundled yet.
-Use a verified Gradle 8.9 installation and Android SDK platform 35.
+pins, not claims of latest versions. Use the bundled Gradle Wrapper and
+Android SDK platform 35.
 
 ```sh
 cd design-lab
-gradle :app:assembleDebug :app:testDebugUnitTest :app:verifyMaterialFree
+./gradlew :app:assembleDebug :app:testDebugUnitTest :app:verifyMaterialFree
+# Windows: gradlew.bat :app:assembleDebug :app:testDebugUnitTest :app:verifyMaterialFree
 # With an emulator/device attached:
-gradle :app:connectedDebugAndroidTest
+./gradlew :app:connectedDebugAndroidTest
 ```
 
 The app compiles four source examples directly from the sibling skill via a Sync

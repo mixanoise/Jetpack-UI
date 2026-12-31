@@ -1,6 +1,6 @@
 # Component Library — Foundation only
 
-Reuse the host design system first. Do not import Material 2/3, their icons, ripples or adaptive libraries. Use Foundation interaction primitives and custom visual states. The bundled `../examples/AppComponents.kt` contains six starter implementations, not a complete production kit. Copy together with the generated `AppTheme.kt` or adapt token access to the project. No pinned dependency versions; use compatible Runtime/UI/Foundation versions in the host.
+Reuse the host design system first. Do not import Material 2/3, their icons, ripples or adaptive libraries. Use Foundation interaction primitives and custom visual states. The bundled `../examples/AppComponents.kt` contains seven starter implementations, not a complete production kit. Copy together with the generated `AppTheme.kt` or adapt token access to the project. No pinned dependency versions; use compatible Runtime/UI/Foundation versions in the host.
 
 ## Catalog and contracts
 
@@ -8,6 +8,7 @@ Reuse the host design system first. Do not import Material 2/3, their icons, rip
 |---|---|---|
 | Text | BasicText | semantic styles, scaling, overflow by context |
 | Button | clickable, Box | enabled, disabled, pressed, focus, loading gate, role |
+| Choice | selectable, Box | selected state, RadioButton role, pressed, focus |
 | Card | Column/Box | passive by default; explicit action if interactive |
 | Toggle | toggleable | state hoisted, Switch role, visible selected state |
 | Field | BasicTextField | label, error, focus, IME, selection, enabled, accessibility |
@@ -20,7 +21,7 @@ Reuse the host design system first. Do not import Material 2/3, their icons, rip
 | Charts | Canvas / layout | textual data alternative, labels, units and contrast |
 | Sheet / snackbar | custom layout or Popup | dismissal, focus, insets, timeout and recovery |
 
-The first six have code examples; remaining rows are implementation contracts only. Extend when requested. Use resource strings in a real project, make controls at least 48 dp where constraints permit and avoid competing click targets. Never use color alone for status. Implement pressed, focused and disabled feedback deliberately if using `indication = null`. Do not add fake loading states or assume button feedback prevents duplicate network actions: enforce event gating in the state owner.
+The first seven have code examples; remaining rows are implementation contracts only. Extend when requested. Use resource strings in a real project, make controls at least 48 dp where constraints permit and avoid competing click targets. Never use color alone for status. Implement pressed, focused and disabled feedback deliberately if using `indication = null`. Do not add fake loading states or assume button feedback prevents duplicate network actions: enforce event gating in the state owner.
 
 ## Integration and QA
 

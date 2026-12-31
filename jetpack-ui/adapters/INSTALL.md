@@ -9,7 +9,7 @@ Supported clients: **Claude Code and Codex only**. Use the complete `jetpack-ui/
 
 ## Managed local installation (recommended)
 
-From a reviewed checkout of the repository, Python 3.9+:
+From a reviewed checkout of the repository, Python 3.9+. Use `python3`, or `python` on Windows when `python3` is unavailable:
 
 ```sh
 python3 tools/manage_skill.py plan /path/to/project --client codex
@@ -42,7 +42,7 @@ mkdir -p /path/to/project/.agents/skills
 cp -R jetpack-ui /path/to/project/.agents/skills/
 ```
 
-Do not install duplicate copies in a client's discovery paths. Refresh the client as documented. The installed directory must contain SKILL.md, references, assets, schemas, examples, scripts and tests. No Android Gradle changes are required to install the skill.
+Do not install duplicate copies in a client's discovery paths. Refresh the client as documented. The installed directory must contain SKILL.md, references, assets, schemas, examples, scripts and tests. Tests travel with the skill for integrity and maintainer checks; SKILL.md does not load the manual acceptance corpus unless a release or evaluation task asks for it. No Android Gradle changes are required to install the skill.
 
 Optional native role templates: see [SUBAGENTS.md](SUBAGENTS.md). Installing the skill alone does not install subagents.
 

@@ -1,6 +1,6 @@
 # Design Intelligence: preliminary critique and evidence-aware scoring
 
-This is a pre-delivery design review, not the future full Visual Critic module. Use the short review for all design/build/redesign tasks; use the scoring rubric for substantial screens, comparison tasks or when requested. For reference reproduction prioritize fidelity in the aesthetic/originality dimensions, not novelty. For an audit do not change files unless requested.
+This is a short pre-delivery design review. Use it for all design/build/redesign tasks; use the scoring rubric for substantial screens, comparison tasks or when requested. For substantial audits, evidence registers and controlled iteration, apply [Visual Critic](visual-critic.md). For reference reproduction prioritize fidelity in the aesthetic/originality dimensions, not novelty. For an audit do not change files unless requested.
 
 ## Review sequence
 

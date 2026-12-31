@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Corrects documentation drift: 173 manual acceptance scenarios, Visual Critic as a shipped module, changelog order, and Windows `python` fallback.
+- Tightens contract validators: known token roles, screen patterns reviewed against the profile, and complete gate-owner reports before DECLARED_PASS.
+- Adds Gradle Wrapper 8.9 to Design Lab and the benchmark starter, lexical Material scans in Android CI, and a workflow that prepares GitHub benchmark bundles without claiming model results.
+- Records MIT licensing plus contribution and security reporting notes.
+
 ## 3.0.0 — Integrated Release
 
 - Integrates the full 20-stage architecture, keeps all 370 pattern specifications, 19 art directions (7 base and 12 advanced), eight DNA axes, nine agent roles, 18 native templates and the living design system.
@@ -97,6 +104,11 @@ Renamed to Jetpack-UI; skill identifier `jetpack-ui`, sample Kotlin package `io.
 - Adds optional portable JSON graph, schema, example, Python validator, ten unit tests and twelve manual scenarios.
 - Integrates UX review into core and QA; Android and multi-agent execution remain unverified.
 
+## 1.3.0 — Custom design system / Component Library
+- Exclude Material 3 and Material 2. Replace the theme generator with custom immutable classes and CompositionLocal providers; retain token schema 1.0.
+- Add six Foundation starter components, catalog contracts and acceptance scenarios.
+- Update active design guidance and add static regression checks. Android compilation and UI testing remain pending.
+
 ## 1.2.0 — Design System Engine
 
 - Adds resolved JSON token schema, example light/dark palette, 15 typography styles and spacing/shape/elevation/motion tokens.
@@ -116,8 +128,3 @@ Renamed to Jetpack-UI; skill identifier `jetpack-ui`, sample Kotlin package `io.
 ## 1.0.0 — Core Architecture
 
 - Initial portable Agent Skills package, native Compose guidance, task modes, adaptive/accessibility and QA references.
-
-## 1.3.0 — Custom design system / Component Library
-- Exclude Material 3 and Material 2. Replace the theme generator with custom immutable classes and CompositionLocal providers; retain token schema 1.0.
-- Add six Foundation starter components, catalog contracts and acceptance scenarios.
-- Update active design guidance and add static regression checks. Android compilation and UI testing remain pending.

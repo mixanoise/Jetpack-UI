@@ -592,7 +592,7 @@
     ],
     "recipe": "Search, selected count, done; toggleable",
     "avoid": "Selection lost by search",
-    "verify": "Selection persists"
+    "verify": "Selected contacts remain selected after search"
   },
   {
     "id": "SCR-055",
@@ -680,7 +680,7 @@
     ],
     "recipe": "Theme, preview, motion; selectable",
     "avoid": "Reset unrelated preferences",
-    "verify": "Selection persists"
+    "verify": "Theme choice remains selected after leaving the screen"
   },
   {
     "id": "SCR-063",
@@ -812,7 +812,7 @@
     ],
     "recipe": "One logical input, resend, confirm; BasicTextField",
     "avoid": "Six inaccessible inputs",
-    "verify": "Paste works"
+    "verify": "Pasted verification code fills the field"
   },
   {
     "id": "SCR-075",

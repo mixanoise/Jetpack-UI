@@ -59,4 +59,8 @@ class GuardTests(unittest.TestCase):
     def test_precise_namespace(self):
         self.put('App.kt','import androidx.compose.materiality.Widget'); self.check()
     def test_findings_even_if_incomplete(self):
-        self.put('App.kt','import androidx.compose.material3.*'); self.check('findings',[])
+        self.put('App.kt','import androidx.compose.material3.*')
+        result = self.check('findings', [])
+        self.assertTrue(result['findings'])
+        self.assertTrue(result['problems'])
+        self.assertTrue(result['incomplete'])

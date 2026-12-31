@@ -15,7 +15,7 @@ BASE = {
     "design": {"scope", "design", "accessibility"},
     "build": {"scope", "build", "material_free", "visual", "accessibility", "interaction"},
     "redesign": {"scope", "design", "build", "material_free", "visual", "accessibility", "interaction"},
-    "audit": {"scope"},
+    "audit": {"scope", "visual", "accessibility"},
 }
 ROLES = {"orchestrator", "art-director", "ux-architect", "ui-designer",
          "compose-engineer", "motion-designer", "accessibility-expert",
@@ -75,15 +75,17 @@ def validate(run):
         texts(report["findings"], 0, 100, "findings")
         for gid, gate in gate_map(report["gates"], role).items():
             require(role in GATE_OWNERS[gid], "gate outside role ownership")
-            reports.setdefault(gid, []).append(gate)
+            reports.setdefault(gid, []).append((role, gate))
     require(set(reports) <= set(final), "specialist gate omitted from final ledger")
     for gid, gate in final.items():
         peers = reports.get(gid, [])
-        if any(p["status"] == "FAIL" for p in peers):
+        statuses = [row[1]["status"] for row in peers]
+        if any(status == "FAIL" for status in statuses):
             require(gate["status"] == "FAIL", "failed specialist gate cannot be overridden")
-        if gid != "scope" and gate["status"] == "PASS":
-            require(any(p["status"] == "PASS" for p in peers), "PASS lacks specialist report")
-            require(not any(p["status"] == "NOT_RUN" for p in peers), "PASS masks incomplete specialist check")
+        if gate["status"] == "PASS":
+            reported = {role for role, _ in peers}
+            require(GATE_OWNERS[gid] <= reported, "PASS lacks reports from every gate owner")
+            require(all(status == "PASS" for status in statuses), "PASS masks incomplete specialist check")
     failed = sorted(g for g, row in final.items() if row["status"] == "FAIL")
     pending = sorted(g for g in required if final[g]["status"] != "PASS")
     status = "BLOCKED" if failed or run["blockers"] else "INCOMPLETE" if pending else "DECLARED_PASS"

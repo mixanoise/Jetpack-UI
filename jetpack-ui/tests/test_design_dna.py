@@ -131,6 +131,13 @@ class DesignDnaTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.compare()
 
+    def test_screen_patterns_outside_profile(self):
+        self.profile["approval"] = "approved"
+        self.screen["patterns"] = ["SCR-001", "SCR-002"]
+        result = self.compare()
+        self.assertEqual(result["status"], "REVIEW_REQUIRED")
+        self.assertTrue(any("outside profile" in item for item in result["review"]))
+
     def test_signature_conflict(self):
         self.screen["signature"][0] = "Different signature"
         self.assertEqual(self.compare()["status"], "CONFLICT")

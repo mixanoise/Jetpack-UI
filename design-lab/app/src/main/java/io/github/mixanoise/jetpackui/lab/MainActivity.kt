@@ -38,7 +38,7 @@ class MainActivity : ComponentActivity() {
 
 private val tasksSaver = listSaver<List<FocusTask>, String>(
     save = { tasks -> tasks.flatMap { listOf(it.id, it.title, it.completed.toString()) } },
-    restore = { fields -> fields.chunked(3).map { FocusTask(it[0], it[1], it[2].toBoolean()) } }
+    restore = { fields -> restoreTasks(fields) }
 )
 
 @Composable
@@ -72,14 +72,14 @@ fun FocusLab() {
                             Preferences(theme, { theme = it }, reducedMotion, { reducedMotion = it })
                         }
                         Column(Modifier.weight(1.4f)) {
-                            TaskPanel(tasks, TaskFilter.valueOf(filter), { filter = it.name }, draft, { draft = it },
+                            TaskPanel(tasks, restoreFilter(filter), { filter = it.name }, draft, { draft = it },
                                 { tasks = addTask(tasks, UUID.randomUUID().toString(), draft); draft = ""; filter = TaskFilter.All.name },
                                 { tasks = toggleTask(tasks, it) })
                         }
                     }
                 } else {
                     Summary(tasks, reducedMotion)
-                    TaskPanel(tasks, TaskFilter.valueOf(filter), { filter = it.name }, draft, { draft = it },
+                    TaskPanel(tasks, restoreFilter(filter), { filter = it.name }, draft, { draft = it },
                         { tasks = addTask(tasks, UUID.randomUUID().toString(), draft); draft = ""; filter = TaskFilter.All.name },
                         { tasks = toggleTask(tasks, it) })
                     Preferences(theme, { theme = it }, reducedMotion, { reducedMotion = it })
@@ -126,8 +126,8 @@ private fun TaskPanel(tasks: List<FocusTask>, filter: TaskFilter, onFilter: (Tas
         AppText("Your tasks", style = t.headlineSmall)
         Column(verticalArrangement = Arrangement.spacedBy(s.xs)) {
             TaskFilter.entries.forEach { item ->
-                AppButton("Show ${item.name.lowercase()}" + if (filter == item) " (selected)" else "",
-                    onClick = { onFilter(item) }, secondary = filter != item, modifier = Modifier.fillMaxWidth())
+                AppChoice("Show ${item.name.lowercase()}" + if (filter == item) " (selected)" else "",
+                    selected = filter == item, onClick = { onFilter(item) }, modifier = Modifier.fillMaxWidth())
             }
         }
         AppCard(Modifier.fillMaxWidth()) {
@@ -151,8 +151,8 @@ private fun Preferences(theme: String, onTheme: (String) -> Unit, reduced: Boole
     Column(verticalArrangement = Arrangement.spacedBy(s.sm)) {
         AppText("Appearance", style = AppTokens.typography.titleLarge)
         listOf("System", "Light", "Dark").forEach { option ->
-            AppButton("$option theme" + if (theme == option) " (selected)" else "", { onTheme(option) },
-                secondary = theme != option, modifier = Modifier.fillMaxWidth())
+            AppChoice("$option theme" + if (theme == option) " (selected)" else "",
+                selected = theme == option, onClick = { onTheme(option) }, modifier = Modifier.fillMaxWidth())
         }
         AppToggleRow("Reduce motion", reduced, onReduced, Modifier.fillMaxWidth())
     }

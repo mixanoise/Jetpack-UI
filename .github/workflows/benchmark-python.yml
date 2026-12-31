@@ -6,6 +6,13 @@ on:
       - 'jetpack-ui/**'
       - 'tools/**'
       - 'design-lab/design/**'
+      - 'README.md'
+      - 'RELEASE.md'
+      - 'RELEASE-NOTES.md'
+      - 'LICENSE'
+      - 'CONTRIBUTING.md'
+      - 'SECURITY.md'
+      - 'docs/**'
       - '.github/workflows/benchmark-python.yml'
   pull_request:
     paths:
@@ -13,6 +20,13 @@ on:
       - 'jetpack-ui/**'
       - 'tools/**'
       - 'design-lab/design/**'
+      - 'README.md'
+      - 'RELEASE.md'
+      - 'RELEASE-NOTES.md'
+      - 'LICENSE'
+      - 'CONTRIBUTING.md'
+      - 'SECURITY.md'
+      - 'docs/**'
       - '.github/workflows/benchmark-python.yml'
   workflow_dispatch:
 permissions:

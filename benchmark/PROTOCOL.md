@@ -6,7 +6,7 @@ Supported clients: Claude Code and Codex, native Agent Skills only. Freeze one c
 
 Implementation gates:
 - native_material_free: inspect Kotlin imports and actual resolved Gradle compile/runtime dependencies for relevant variants, including transitive dependencies. No Material 2/3, material icons/ripple/adaptive, classic Android Material or WebView substitute. Use identical independent inspection in both arms; the skill's dependency script can be used by the evaluator for both. Static scan alone is not a pass.
-- compile: run the same project build command, e.g. `./gradlew :app:assembleDebug` (adjust to actual project); save exit status and log. Missing Gradle/SDK is NOT_RUN.
+- compile: run the same project build command, e.g. `./gradlew :app:assembleDebug` or `gradlew.bat :app:assembleDebug` (adjust to actual project); save exit status and log. Missing Gradle/SDK is NOT_RUN.
 - render: launch the actual app, capture the task viewport, inspect text, layout and visible states. Preview alone is insufficient for the interaction gate.
 - interaction: exercise all task-specific actions and error/recovery paths using instrumented tests or reproducible manual steps; include Back, cancellation and state restoration where relevant.
 - accessibility: check required contrast, 48dp interactive targets, semantics/TalkBack, focus order and large text on actual UI. Check chart alternatives and gestures where relevant. Report exact limits of checks; if required checks are unavailable, NOT_RUN.

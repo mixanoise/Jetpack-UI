@@ -13,5 +13,5 @@ class MaterialFreeTests(unittest.TestCase):
         self.assertNotIn('MaterialTheme(',text)
     def test_component_examples(self):
         text=(ROOT/'examples/AppComponents.kt').read_text()
-        for name in ('AppText','AppButton','AppCard','AppToggleRow','AppField','AppEmptyState'):
+        for name in ('AppText','AppButton','AppChoice','AppCard','AppToggleRow','AppField','AppEmptyState'):
             self.assertRegex(text,rf'fun {name}\(')

@@ -39,16 +39,25 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.9'
       - uses: android-actions/setup-android@v3
         with:
           packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
       - name: Verify both Android projects
         run: |
-          (cd design-lab && gradle --no-daemon :app:assembleDebug :app:testDebugUnitTest :app:verifyMaterialFree)
-          (cd benchmark/starter && gradle --no-daemon :app:assembleDebug :app:verifyMaterialFree)
+          chmod +x design-lab/gradlew benchmark/starter/gradlew
+          (cd design-lab && ./gradlew --no-daemon :app:assembleDebug :app:testDebugUnitTest :app:verifyMaterialFree)
+          (cd benchmark/starter && ./gradlew --no-daemon :app:assembleDebug :app:verifyMaterialFree)
+          set +e
+          python jetpack-ui/scripts/check_material_free.py design-lab/app/src
+          lab=$?
+          python jetpack-ui/scripts/check_material_free.py jetpack-ui/examples
+          examples=$?
+          python jetpack-ui/scripts/check_material_free.py benchmark/starter/app/src
+          starter=$?
+          set -e
+          test "$lab" -eq 2
+          test "$examples" -eq 2
+          test "$starter" -eq 2
       - name: Package exact version
         run: |
           mkdir dist

@@ -281,7 +281,7 @@
     ],
     "recipe": "One BasicTextField with slot decoration",
     "avoid": "Six independent focuses",
-    "verify": "Paste works"
+    "verify": "Pasted code is accepted as one value"
   },
   {
     "id": "CMP-027",
@@ -798,7 +798,7 @@
     ],
     "recipe": "Dialog selectable list and commit",
     "avoid": "Dismiss commits",
-    "verify": "Cancel restores"
+    "verify": "Cancel restores the previous choice"
   },
   {
     "id": "CMP-074",
@@ -963,7 +963,7 @@
     ],
     "recipe": "Anchored drag + visible alternative",
     "avoid": "Accidental delete",
-    "verify": "Cancel restores"
+    "verify": "Cancel restores the row without deleting"
   },
   {
     "id": "CMP-089",

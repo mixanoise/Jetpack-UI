@@ -3,10 +3,12 @@ on:
   push:
     paths:
       - 'benchmark/starter/**'
+      - 'jetpack-ui/scripts/check_material_free.py'
       - '.github/workflows/benchmark-starter.yml'
   pull_request:
     paths:
       - 'benchmark/starter/**'
+      - 'jetpack-ui/scripts/check_material_free.py'
       - '.github/workflows/benchmark-starter.yml'
   workflow_dispatch:
 permissions:
@@ -21,12 +23,21 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-python@v5
         with:
-          gradle-version: '8.9'
+          python-version: '3.11'
       - uses: android-actions/setup-android@v3
         with:
           packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
       - name: Build and resolve dependencies
         working-directory: benchmark/starter
-        run: gradle --no-daemon :app:assembleDebug :app:verifyMaterialFree
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon :app:assembleDebug :app:verifyMaterialFree
+      - name: Lexical Material-free source scan
+        run: |
+          set +e
+          python jetpack-ui/scripts/check_material_free.py benchmark/starter/app/src
+          code=$?
+          set -e
+          test "$code" -eq 2

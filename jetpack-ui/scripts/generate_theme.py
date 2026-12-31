@@ -14,6 +14,15 @@ SPACING = 'none xs sm md lg xl xxl screenGap touchTarget'.split()
 ELEVATION = 'none low medium high'.split()
 MOTION = 'instant fast normal slow'.split()
 PAIRS = [(r, 'on'+r[0].upper()+r[1:]) for r in ('primary','primaryContainer','secondary','secondaryContainer','tertiary','tertiaryContainer','error','errorContainer','background','surface','surfaceVariant','success','successContainer','warning','warningContainer')] + [('inverseSurface','inverseOnSurface'),('inverseSurface','inversePrimary')] + [(r,'onSurface') for r in COLOR_ROLES if r.startswith('surfaceContainer') or r in ('surfaceDim','surfaceBright')]
+
+def token_roles():
+    result = set()
+    for category, roles in (("colors", COLOR_ROLES), ("status", EXT_ROLES),
+                            ("typography", TYPE_ROLES), ("spacing", SPACING),
+                            ("shapes", SHAPES), ("elevation", ELEVATION),
+                            ("motion", MOTION)):
+        result.update(category + "." + role for role in roles)
+    return result
 KEYWORDS = set('as break class continue do else false for fun if in interface is null object package return super this throw true try typealias typeof val var when while by catch constructor delegate dynamic field file finally get import init param property receiver set setparam where actual abstract annotation companion const crossinline data enum expect external final infix inline inner internal lateinit noinline open operator out override private protected public reified sealed suspend tailrec vararg value context'.split())
 
 def exact(obj, keys, where):
