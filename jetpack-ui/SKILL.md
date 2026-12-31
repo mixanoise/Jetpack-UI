@@ -2,7 +2,7 @@
 name: jetpack-ui
 description: Design, implement, audit, and redesign native Android UI with Kotlin and Jetpack Compose. Use for Android UI/UX, custom Material-free design systems, screens, components, navigation, adaptive layout, accessibility, motion, visual critique, or screenshot-to-Compose implementation.
 metadata:
-  version: '2.4.0'
+  version: '2.5.0'
   language: 'en'
 ---
 
@@ -35,6 +35,7 @@ Select Design, Build, Redesign, Design System, Reference to Code (faithful, insp
 | Audit / substantial build review | [Visual critic](references/visual-critic.md), [design critique](references/design-critique.md), [audit format](references/visual-audit-format.md) |
 | Native implementation | [Compose engineering](references/compose-engineering.md), [component library](references/component-library.md), [adaptive and accessibility](references/adaptive-accessibility.md) |
 | Substantial implementation / performance | [Engineering performance](references/engineering-performance.md), [layout and tests](references/engineering-layout-testing.md), [dependency guard](references/dependency-guard.md) |
+| Local tooling and quality checks | [Tooling and automation](references/tooling-automation.md) |
 | Delivery and API verification | [Workflow and QA](references/workflow-qa.md), [official sources](references/sources.md) |
 
 ## Workflow
@@ -53,6 +54,7 @@ For substantial tasks, optionally coordinate relevant specialist roles; keep sma
 
 Run from the skill directory with Python 3.9+ (or a compatible available runtime); use absolute paths for target files when needed. Inspect scripts before executing; never overwrite existing project files without permission. All core workflows have manual alternatives.
 
+- Tooling: `python3 scripts/ui_tools.py --help`; contrast, palette, inventory, heuristic lint and component/preview scaffolds. `python3 scripts/quality_runner.py --help` for bundled contract checks and optional source/report inputs.
 - Agent ledger: `python3 scripts/validate_agent_run.py examples/agent-run.json`; checks declarations, not actual agent execution.
 - Design DNA: `python3 scripts/design_dna.py validate examples/DESIGN-DNA.json --art examples/art-direction-contract.json --tokens examples/design-tokens.json`; [brief](assets/design-dna-brief.md).
 - Art direction: `python3 scripts/validate_art_direction.py examples/art-direction-contract.json`; [advanced brief](assets/advanced-art-direction-brief.md).

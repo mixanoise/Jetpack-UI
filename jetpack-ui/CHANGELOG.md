@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5.0 — Tooling & Automation
+
+- Adds contrast/palette analysis, project inventory, lexical Compose review, three component wrapper generators with optional Preview scaffolds, and a read-only quality runner for eight example contracts and optional project scans.
+- Adds 22 automated tests and 10 manual acceptance scenarios. Existing token compiler, dependency and screenshot tools retained.
+- Removes full debug ui-tooling from Design Lab and neutral starter because it introduces transitive Material; keeps the strict Gradle graph guard and Preview annotations. Interactive IDE Preview is not guaranteed.
+- Claude Code and Codex only; no production-ready claims from local tooling.
+
+
 ## 2.4.0 — Multi-Agent Architecture
 
 - Adds nine roles, 18 optional native templates, bounded delegation, single-writer ownership and a review ledger validator.
