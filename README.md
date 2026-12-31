@@ -1,7 +1,5 @@
 # Jetpack-UI
 
-![Jetpack-UI — Design with intent. Build natively.](docs/images/jetpack-ui.svg)
-
 **A design and engineering skill for Codex.** Build native Android interfaces with their own visual identity, without defaulting to Material.
 
 [Install](#installation) · [Workflow](#how-it-works) · [Capabilities](#capabilities) · [Documentation](#documentation)
