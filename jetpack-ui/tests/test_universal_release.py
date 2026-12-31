@@ -14,7 +14,7 @@ class UniversalReleaseTests(unittest.TestCase):
         self.assertLessEqual(len(name), 64)
         description = re.search(r'^description: (.+)$', header, re.M).group(1)
         self.assertTrue(0 < len(description) <= 1024)
-        self.assertIn("version: '2.0.0'", header)
+        self.assertIn("version: '2.0.1'", header)
         self.assertLess(len(text.splitlines()), 500)
 
     def test_core_references_resolve(self):
@@ -37,11 +37,14 @@ class UniversalReleaseTests(unittest.TestCase):
             with self.subTest(path=p):
                 json.loads(p.read_text(encoding='utf-8'))
 
-    def test_fallback_constraints(self):
-        text = (ROOT/'adapters/UNIVERSAL-PROMPT.md').read_text(encoding='utf-8')
-        for phrase in ('no Material 2/3','read-only','NOT RUN','CompositionLocal','Without vision'):
-            self.assertIn(phrase, text)
-        self.assertNotIn('scripts/', text)
+    def test_supported_clients(self):
+        install = (ROOT/'adapters/INSTALL.md').read_text(encoding='utf-8')
+        rows = re.findall(r'^\| (Claude Code|Codex) \|', install, re.M)
+        self.assertEqual(set(rows), {'Claude Code', 'Codex'})
+        self.assertEqual(len(rows), 2)
+        self.assertIn('.claude/skills/jetpack-ui/', install)
+        self.assertIn('.agents/skills/jetpack-ui/', install)
+        self.assertFalse((ROOT/'adapters/UNIVERSAL-PROMPT.md').exists())
 
     def test_module_coverage(self):
         text = (ROOT/'SKILL.md').read_text(encoding='utf-8')
@@ -49,7 +52,7 @@ class UniversalReleaseTests(unittest.TestCase):
             self.assertIn(f'references/{name}.md', text)
 
     def test_release_files(self):
-        for name in ('README.md','CHANGELOG.md','adapters/INSTALL.md','adapters/UNIVERSAL-PROMPT.md','tests/universal-release.md'):
+        for name in ('README.md','CHANGELOG.md','adapters/INSTALL.md','tests/universal-release.md'):
             self.assertTrue((ROOT/name).is_file(), name)
 
     def test_no_symlinks(self):

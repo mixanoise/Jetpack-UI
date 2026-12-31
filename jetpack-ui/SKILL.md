@@ -2,7 +2,7 @@
 name: jetpack-ui
 description: Design, implement, audit, and redesign native Android UI with Kotlin and Jetpack Compose. Use for Android UI/UX, custom Material-free design systems, screens, components, navigation, adaptive layout, accessibility, motion, visual critique, or screenshot-to-Compose implementation.
 metadata:
-  version: '2.0.0'
+  version: '2.0.1'
   language: 'en'
 ---
 
@@ -59,4 +59,4 @@ JSON validators check contracts, not actual UI behavior. Kotlin examples are sta
 
 ## Capability fallback
 
-No mandatory network, shell, MCP, model provider or image tool. Without project access, deliver integration-ready snippets and assumptions; without vision, request descriptions or work from known measurements; without a build/render/device, mark corresponding checks NOT RUN. Without supporting files, apply the core rules and say what could not be consulted. See [platform usage](adapters/INSTALL.md) and the standalone [universal prompt](adapters/UNIVERSAL-PROMPT.md) for non-Skills hosts.
+No mandatory network, shell, MCP, model provider or image tool. Without project access, deliver integration-ready snippets and assumptions; without vision, request descriptions or work from known measurements; without a build/render/device, mark corresponding checks NOT RUN. Without supporting files, apply the core rules and say what could not be consulted. Supported clients: Claude Code and Codex. See [installation](adapters/INSTALL.md).

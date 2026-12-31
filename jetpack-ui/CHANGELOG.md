@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1 — Supported client scope
+
+- Restricts supported targets to Claude Code and Codex, using native Agent Skills.
+- Removes the standalone prompt from the current package and narrows acceptance tests and benchmark preparation.
+- Preserves the design/engineering modules and Material-free constraints. Live client validation remains pending.
+
 ## Repository integration
 
 Renamed to Jetpack-UI; skill identifier `jetpack-ui`, sample Kotlin package `io.github.mixanoise.jetpackui.designsystem`. Skill functionality remains at version 2.0.0.

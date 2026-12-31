@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 BENCH = ROOT / "benchmark"
 PILOT = ("T01", "T06", "T11", "T15", "T22", "T27")
+CLIENT_PATHS = {"claude-code": ".claude/skills/jetpack-ui", "codex": ".agents/skills/jetpack-ui"}
 IGNORED = shutil.ignore_patterns("__pycache__", "*.pyc", ".git", ".gradle", "build", "local.properties", ".idea", ".venv")
 
 def tree_hash(root):
@@ -26,23 +27,22 @@ def tree_hash(root):
             h.update(rel.as_posix().encode() + b"\0" + hashlib.sha256(path.read_bytes()).digest())
     return h.hexdigest()
 
-def prepare(destination, model, client, mode, environment, seed=2026):
+def prepare(destination, model, client, client_version, environment, seed=2026):
     destination = destination.resolve()
     if destination == ROOT or ROOT in destination.parents:
         raise ValueError("choose an output directory outside the repository")
-    if mode not in {"native", "prompt"}:
-        raise ValueError("unknown activation mode")
-    if not all(isinstance(v, str) and v.strip() for v in (model, client, environment)):
-        raise ValueError("model, client and environment are required")
+    if client not in CLIENT_PATHS:
+        raise ValueError("supported clients: claude-code, codex")
+    if not all(isinstance(v, str) and v.strip() for v in (model, client_version, environment)):
+        raise ValueError("model, client version and environment are required")
     destination.mkdir(parents=True, exist_ok=False)
     skill = ROOT / "jetpack-ui"
     starter = BENCH / "starter"
-    fallback = skill / "adapters" / "UNIVERSAL-PROMPT.md"
     metadata = {
-        "model": model, "client": client, "mode": mode, "environment": environment,
+        "model": model, "client": client, "client_version": client_version,
+        "mode": "native", "skill_path": CLIENT_PATHS[client], "environment": environment,
         "starter_sha256_tree": tree_hash(starter),
         "skill_sha256_tree": tree_hash(skill),
-        "fallback_sha256": hashlib.sha256(fallback.read_bytes()).hexdigest(),
         "fixtures_sha256_tree": tree_hash(BENCH / "fixtures"),
         "tasks_sha256_tree": tree_hash(BENCH / "tasks"),
         "manifest_sha256": hashlib.sha256((BENCH / "tasks.json").read_bytes()).hexdigest(),
@@ -72,18 +72,15 @@ def prepare(destination, model, client, mode, environment, seed=2026):
         if tid != "T27":
             shutil.copytree(starter, folder / "android", ignore=IGNORED)
         if run["arm"] == "skill":
-            if mode == "native":
-                shutil.copytree(skill, folder / "jetpack-ui", ignore=IGNORED)
-            else:
-                shutil.copy2(fallback, folder / "ACTIVATION.md")
+            shutil.copytree(skill, folder / CLIENT_PATHS[client], ignore=IGNORED)
     return metadata
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("destination", type=Path)
     parser.add_argument("--model", required=True)
-    parser.add_argument("--client", required=True)
-    parser.add_argument("--mode", choices=("native", "prompt"), required=True)
+    parser.add_argument("--client", choices=tuple(CLIENT_PATHS), required=True)
+    parser.add_argument("--client-version", required=True)
     parser.add_argument("--environment", required=True)
     parser.add_argument("--seed", type=int, default=2026)
     args = parser.parse_args()

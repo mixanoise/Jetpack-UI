@@ -1,20 +1,20 @@
 # Jetpack-UI
 
-Universal AI design skill for native Android interfaces with Kotlin and Jetpack Compose. **No Material 2 or Material 3.**
+AI design skill for Claude Code and Codex for native Android interfaces with Kotlin and Jetpack Compose. **No Material 2 or Material 3.**
 
-Универсальный AI-скилл для дизайна и реализации нативных Android-интерфейсов на Compose Foundation, UI, Runtime и Animation.
+AI-скилл для Claude Code и Codex для дизайна и реализации нативных Android-интерфейсов на Compose Foundation, UI, Runtime и Animation.
 
 ## Repository layout
 
 | Directory | Purpose | Version |
 |---|---|---|
-| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, UX, components, motion, audit, engineering | 2.0.0 |
+| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, UX, components, motion, audit, engineering | 2.0.1 |
 | [benchmark/](benchmark/) | 30 evaluation tasks, 5 fixtures, blind review protocol and scoring CLI | 1.0.0 |
 | [design-lab/](design-lab/) | Android integration sandbox, Focus Lab demo and device test plan | 0.1.0 |
 
 ## Installation
 
-Clone this repository and install the entire `jetpack-ui/` directory using the target client's skill discovery path. See [installation](jetpack-ui/adapters/INSTALL.md), [SKILL.md](jetpack-ui/SKILL.md) and [standalone prompt](jetpack-ui/adapters/UNIVERSAL-PROMPT.md).
+Clone this repository and install the entire `jetpack-ui/` directory using the target client's skill discovery path. See [installation](jetpack-ui/adapters/INSTALL.md) and [SKILL.md](jetpack-ui/SKILL.md). Only Claude Code and Codex are supported targets; live acceptance is pending.
 
 ```sh
 git clone https://github.com/mixanoise/Jetpack-UI.git
@@ -22,6 +22,9 @@ cd Jetpack-UI
 # Example for Codex in a target project:
 mkdir -p /path/to/project/.agents/skills
 cp -R jetpack-ui /path/to/project/.agents/skills/
+# Or Claude Code:
+mkdir -p /path/to/project/.claude/skills
+cp -R jetpack-ui /path/to/project/.claude/skills/
 ```
 
 ## Tests
@@ -37,6 +40,6 @@ Some image comparison tests require Pillow. See [benchmark instructions](benchma
 
 Open [design-lab/](design-lab/) as a Gradle project in Android Studio. It is a hand-built integration smoke test, not a blind benchmark result. See its README for pinned tools and commands.
 
-## Cross-platform pilot
+## Claude Code and Codex pilot
 
 See [benchmark/cross-platform/](benchmark/cross-platform/) for the isolated six-task paired pilot and [benchmark/starter/](benchmark/starter/) for the neutral Android starter. Real model runs remain NOT_RUN.
