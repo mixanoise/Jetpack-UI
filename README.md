@@ -1,5 +1,9 @@
 # Jetpack-UI
 
+![Jetpack-UI — design with intent, build natively](docs/images/jetpack-ui.svg)
+
+<sub>Illustrative interface concept, not a device screenshot.</sub>
+
 **A design and engineering skill for native Android UI.**
 
 For Claude Code and Codex · Kotlin / Jetpack Compose · Material-free
@@ -30,26 +34,9 @@ The skill reads the task and the existing project first. It then loads the
 relevant design and engineering references rather than putting the entire
 knowledge base into every conversation.
 
-```mermaid
-flowchart TD
-    A["Claude Code / Codex"] --> B["Jetpack-UI · SKILL.md"]
-    P["Project code, tokens and Design DNA"] --> B
-    B --> C["Understand the task and choose a mode"]
-    C --> D["UX, art direction and pattern selection"]
-    D --> E["Design specification and component states"]
-    E --> F{"Implementation requested?"}
-    F -->|Yes| G["Native Kotlin / Compose"]
-    F -->|No| H["Design proposal or read-only audit"]
-    G --> I["Quality checks"]
-    H --> I
-    I --> J{"Blocking issues?"}
-    J -->|Yes| K{"Can fix within scope and budget?"}
-    K -->|Yes| R["Refine"]
-    R --> I
-    K -->|No| L["Deliver result and verification ledger"]
-    J -->|No| L
-    L -.->|"Authorized design changes"| P
-```
+![Jetpack-UI workflow: brief and project context, design, implementation or audit, quality checks and delivery](docs/images/workflow.svg)
+
+**In short:** understand the brief → design the UI → implement if requested → check the result → refine within scope or deliver with evidence.
 
 Small changes stay with a single agent. Larger tasks can use specialist
 subagents to review the design and implementation. Unavailable tools, missing
@@ -109,23 +96,9 @@ your theme.
 
 ### Optional specialist agents
 
-```mermaid
-flowchart TD
-    O["Design Orchestrator"]
-    O --> AD["Art Director"]
-    O --> UX["UX Architect"]
-    AD --> UI["UI Designer"]
-    UX --> UI
-    UI --> M["Motion Designer"]
-    UI --> E["Compose Engineer"]
-    M --> E
-    E --> V["Visual Critic"]
-    E --> A["Accessibility Expert"]
-    E --> P["Performance Expert"]
-    V --> Q["Quality Gate · Orchestrator"]
-    A --> Q
-    P --> Q
-```
+![Nine specialist roles coordinated by the Design Orchestrator](docs/images/agents.svg)
+
+Design and UX specialists inform the UI specification; the engineer implements when authorized, then visual, accessibility and performance specialists review the result.
 
 The main session remains responsible for scope and acceptance. Only the
 authorized implementation role edits assigned files. Reviews use the same
