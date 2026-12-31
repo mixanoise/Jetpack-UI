@@ -10,6 +10,7 @@ Universal AI design skill for native Android interfaces with Kotlin and Jetpack 
 |---|---|---|
 | [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, UX, components, motion, audit, engineering | 2.0.0 |
 | [benchmark/](benchmark/) | 30 evaluation tasks, 5 fixtures, blind review protocol and scoring CLI | 1.0.0 |
+| [design-lab/](design-lab/) | Android integration sandbox, Focus Lab demo and device test plan | 0.1.0 |
 
 ## Installation
 
@@ -31,3 +32,7 @@ python3 -m unittest discover -s benchmark/tests -p 'test_*.py'
 ```
 
 Some image comparison tests require Pillow. See [benchmark instructions](benchmark/README.md). Android compilation, device testing and cross-platform model benchmarking remain separate validation tasks. No completed comparative model runs are claimed.
+
+## Android Design Lab
+
+Open [design-lab/](design-lab/) as a Gradle project in Android Studio. It is a hand-built integration smoke test, not a blind benchmark result. See its README for pinned tools and commands.
