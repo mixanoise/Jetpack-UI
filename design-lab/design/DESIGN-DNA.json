@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "product_id": "focus-lab",
+  "revision": 1,
+  "approval": "draft",
+  "traits": {
+    "minimalism": 75,
+    "expressiveness": 35,
+    "geometry": 65,
+    "density": 45,
+    "contrast": 75,
+    "dynamism": 25,
+    "emotion": 40,
+    "asymmetry": 20
+  },
+  "direction": {
+    "primary": "functionalism",
+    "supporting": {
+      "id": "organic",
+      "domains": [
+        "surface"
+      ],
+      "reason": "Use the existing softened surface geometry while preserving clear grouping."
+    }
+  },
+  "signature": [
+    "Show task progress before the task controls in compact layout.",
+    "Preserve explicit text labels for task and theme controls.",
+    "Reuse existing semantic green palette and shape family."
+  ],
+  "decisions": {
+    "composition": {
+      "owner": "functionalism",
+      "decision": "Intro, progress, task list and appearance settings; at 700dp content width use the existing two-column layout, otherwise stack.",
+      "token_roles": [
+        "spacing.xl",
+        "spacing.lg",
+        "spacing.md"
+      ]
+    },
+    "color": {
+      "owner": "functionalism",
+      "decision": "Use the existing semantic light/dark palette, primary container for progress, and labeled states.",
+      "token_roles": [
+        "colors.background",
+        "colors.onBackground",
+        "colors.primary",
+        "colors.onPrimary",
+        "colors.primaryContainer",
+        "colors.onPrimaryContainer"
+      ]
+    },
+    "type": {
+      "owner": "functionalism",
+      "decision": "Keep the existing headline, body and label roles; no invented font.",
+      "token_roles": [
+        "typography.headlineLarge",
+        "typography.headlineMedium",
+        "typography.bodyMedium",
+        "typography.labelLarge"
+      ]
+    },
+    "surface": {
+      "owner": "organic",
+      "decision": "Use existing medium and large corners and grouped surfaces rather than introducing new shapes.",
+      "token_roles": [
+        "shapes.medium",
+        "shapes.large",
+        "colors.surfaceContainer",
+        "colors.onSurface"
+      ]
+    },
+    "motion": {
+      "owner": "functionalism",
+      "decision": "Animate visual progress using normal duration; actual state and range semantics update immediately; snap with the local reduce-motion preference.",
+      "token_roles": [
+        "motion.normal",
+        "motion.instant"
+      ]
+    }
+  },
+  "patterns": [
+    "SCR-011",
+    "LAY-047",
+    "CMP-062",
+    "CMP-021",
+    "MOT-007"
+  ],
+  "locked_roles": [
+    "colors.primary",
+    "colors.onPrimary",
+    "spacing.touchTarget",
+    "motion.instant"
+  ],
+  "rationale": "Retrospective draft inferred from existing Focus Lab source; no user approval or device evidence."
+}

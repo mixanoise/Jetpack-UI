@@ -1,6 +1,6 @@
-Current target: jetpack-ui v2.5.0, native Agent Skills for Claude Code and Codex.
+Current target: jetpack-ui v2.6.0, native Agent Skills for Claude Code and Codex.
 Source directory: ../jetpack-ui/
-For experiments, record the exact installed source tree SHA-256 and repository commit via cross-platform/prepare.py. No fixed ZIP checksum is claimed for v2.5.0.
+For experiments, record the exact installed source tree SHA-256 and repository commit via cross-platform/prepare.py. No fixed ZIP checksum is claimed for v2.6.0.
 
 Historical v2.0.0 archive (not the current benchmark target):
 SHA-256: 2d54becb3693ef443886597413e7e880aa56df5a08e7f96eef3784881a0d1a23

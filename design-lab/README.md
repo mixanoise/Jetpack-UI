@@ -36,3 +36,7 @@ Full `ui-tooling` 1.7.6 pulls Material transitively and is intentionally omitted
 is not promised in this configuration. Use actual emulator/device rendering.
 No dependency exclusions or weakened verification rules are used. Recheck the
 resolved graph on every dependency change.
+
+## Living design context
+
+The [design directory](design/) records a retrospective draft of Focus Lab, not an approved visual baseline. From repository root, run `python3 jetpack-ui/scripts/living_design.py check design-lab`. Expect REVIEW_REQUIRED until the profile and real visual evidence are reviewed. The token snapshot must match the shared skill token source.

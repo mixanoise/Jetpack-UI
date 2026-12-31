@@ -8,7 +8,7 @@ AI-скилл для Claude Code и Codex для дизайна и реализ�
 
 | Directory | Purpose | Version |
 |---|---|---|
-| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, 370 pattern specifications, UX, components, motion, audit, engineering | 2.5.0 |
+| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, 370 pattern specifications, UX, components, motion, audit, engineering | 2.6.0 |
 | [benchmark/](benchmark/) | 30 evaluation tasks, 5 fixtures, blind review protocol and scoring CLI | 1.0.0 |
 | [design-lab/](design-lab/) | Android integration sandbox, Focus Lab demo and device test plan | 0.1.0 |
 
@@ -63,3 +63,7 @@ Optional nine-role workflow and native templates for Claude Code and Codex: [arc
 ## Tooling & Automation
 
 [Local tooling](jetpack-ui/references/tooling-automation.md): contrast, palette, project inventory, lexical Compose review, component/preview scaffolds and a bundled quality runner. Real Android and device checks remain separate.
+
+## Living Design System
+
+[Project-owned design context](jetpack-ui/references/living-design-system.md) provides explicit initialization, revision planning/recording, screen declarations and baseline hash checks. Both supported clients read the same local files. No autonomous memory or visual certification is implied.

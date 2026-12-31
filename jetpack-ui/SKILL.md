@@ -2,7 +2,7 @@
 name: jetpack-ui
 description: Design, implement, audit, and redesign native Android UI with Kotlin and Jetpack Compose. Use for Android UI/UX, custom Material-free design systems, screens, components, navigation, adaptive layout, accessibility, motion, visual critique, or screenshot-to-Compose implementation.
 metadata:
-  version: '2.5.0'
+  version: '2.6.0'
   language: 'en'
 ---
 
@@ -25,6 +25,7 @@ Select Design, Build, Redesign, Design System, Reference to Code (faithful, insp
 |---|---|
 | New design / redesign | [Visual design](references/visual-design.md), [art direction](references/art-direction.md), [layout](references/layout-intelligence.md), [color and typography](references/color-typography.md) |
 | Complex multi-role work / independent reviews | [Multi-agent architecture](references/multi-agent-architecture.md) |
+| Project-owned design context / revision and screen registry | [Living design system](references/living-design-system.md) |
 | Persistent product identity / cross-screen consistency | [Design DNA engine](references/design-dna-engine.md) |
 | Substantial art direction / style blends | [Advanced art director](references/advanced-art-director.md) |
 | Pattern selection for substantial design/build | [Design pattern library](references/design-pattern-library.md) |
@@ -42,7 +43,7 @@ Select Design, Build, Redesign, Design System, Reference to Code (faithful, insp
 
 For substantial tasks, optionally coordinate relevant specialist roles; keep small tasks single-agent. Use native delegation only if available and authorized, otherwise use sequential role review and disclose it. Parent owns scope and final gates; one authorized writer, fresh review snapshot, no permission escalation. See the multi-agent architecture.
 
-1. **Understand.** Identify audience, main job, content, primary action, constraints, assets, targets and deliverable. Inspect project instructions, modules, version catalog, existing UI primitives, state, navigation and tests before editing. For substantial UI work read the project's design/DESIGN-DNA.json if present; preserve approved identity and record conflicts. Infer safe reversible defaults; ask only for missing decisions that materially alter the outcome. Record assumptions.
+1. **Understand.** Identify audience, main job, content, primary action, constraints, assets, targets and deliverable. Inspect project instructions, modules, version catalog, existing UI primitives, state, navigation and tests before editing. For substantial UI work read the project's design/DESIGN-DNA.json if present and its living design context when available; reuse registered components, decisions and screen declarations. Preserve approved identity, record conflicts, and never initialize or record revisions in audit-only scope. Infer safe reversible defaults; ask only for missing decisions that materially alter the outcome. Record assumptions.
 2. **Plan UX.** For substantial tasks, map entry, success, Back, cancel, errors, retry and state restoration. Choose information hierarchy and meaningful screen states (loading, content, empty, error, offline, permission, disabled, submitting, success as applicable). Preserve existing navigation or justify changes. Use action-specific labels and recoverable error copy.
 3. **Design.** For unconstrained substantial designs, consider two distinct directions and choose by task, brand and audience; present alternatives only if useful. For substantial open briefs use the advanced art director: choose one primary direction, optionally one supporting influence with explicit domain ownership; preserve faithful references. Select relevant design patterns for substantial work; reuse existing project patterns first and do not override a faithful reference. Define a clear focal point, realistic content, consistent alignment, spacing and typography. Avoid default-looking component piles, excess pills, nested cards, arbitrary gradients, shadows and borders. No single aesthetic is mandatory. For faithful reference tasks preserve original structure and explain deviations needed for native behavior/accessibility. Record source dimensions, content bounds, known density, colors, geometry, typography, assets and unknowns. Never infer exact font or convert px to dp without scale evidence; never flatten a screenshot into fake UI.
 4. **System.** Reuse existing semantic tokens and components. For a new system define light/dark colors, typography, spacing, shapes, elevation, motion and interaction states. Use custom themes, not MaterialTheme; do not silently apply dynamic color. Components need explicit state, semantics, focus, feedback and appropriate touch targets. Use the existing theme if compatible. Design DNA preferences never override accessibility or automatically rewrite tokens; propose a draft when a persistent profile is requested.
@@ -54,6 +55,7 @@ For substantial tasks, optionally coordinate relevant specialist roles; keep sma
 
 Run from the skill directory with Python 3.9+ (or a compatible available runtime); use absolute paths for target files when needed. Inspect scripts before executing; never overwrite existing project files without permission. All core workflows have manual alternatives.
 
+- Living design: `python3 scripts/living_design.py check /path/to/project`; explicit initialization and revision recording only with authorization, see living design system reference.
 - Tooling: `python3 scripts/ui_tools.py --help`; contrast, palette, inventory, heuristic lint and component/preview scaffolds. `python3 scripts/quality_runner.py --help` for bundled contract checks and optional source/report inputs.
 - Agent ledger: `python3 scripts/validate_agent_run.py examples/agent-run.json`; checks declarations, not actual agent execution.
 - Design DNA: `python3 scripts/design_dna.py validate examples/DESIGN-DNA.json --art examples/art-direction-contract.json --tokens examples/design-tokens.json`; [brief](assets/design-dna-brief.md).

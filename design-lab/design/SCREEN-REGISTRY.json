@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "product_id": "focus-lab",
+  "screens": [
+    {
+      "id": "focus-home",
+      "declaration": "SCREENS/focus-home.json",
+      "baselines": []
+    }
+  ]
+}

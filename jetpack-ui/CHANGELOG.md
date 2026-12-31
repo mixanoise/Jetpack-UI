@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.6.0 — Living Design System
+
+- Adds project-owned design context, explicit initialization, read-only drift checks, revision planning and exclusive snapshot recording.
+- Adds screen registry schema, example, 20 automated tests and 12 manual acceptance scenarios. Baseline bytes and declared context checked, not visual quality or authenticated approval.
+- Preserves Claude Code and Codex-only support and strict Material-free scope.
+
+
 ## 2.5.0 — Tooling & Automation
 
 - Adds contrast/palette analysis, project inventory, lexical Compose review, three component wrapper generators with optional Preview scaffolds, and a read-only quality runner for eight example contracts and optional project scans.
