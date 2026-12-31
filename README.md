@@ -43,9 +43,11 @@ flowchart TD
     G --> I["Quality checks"]
     H --> I
     I --> J{"Blocking issues?"}
-    J -->|"Yes · within scope and budget"| K["Refine or report blockers"]
-    K --> I
-    J -->|No| L["Deliver result and verification ledger"]
+    J -->|Yes| K{"Can fix within scope and budget?"}
+    K -->|Yes| R["Refine"]
+    R --> I
+    K -->|No| L["Deliver result and verification ledger"]
+    J -->|No| L
     L -.->|"Authorized design changes"| P
 ```
 
