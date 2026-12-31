@@ -1,128 +1,70 @@
 # Jetpack-UI
 
-![Jetpack-UI — design with intent, build natively](docs/images/jetpack-ui.svg)
+![Jetpack-UI — Design with intent. Build natively.](docs/images/jetpack-ui.svg)
 
-<sub>Illustrative interface concept, not a device screenshot.</sub>
+**A design and engineering skill for Claude Code and Codex.** Build native Android interfaces with their own visual identity, without defaulting to Material.
 
-**A design and engineering skill for native Android UI.**
+[Install](#installation) · [Workflow](#how-it-works) · [Capabilities](#capabilities) · [Documentation](#documentation)
 
-For Claude Code and Codex · Kotlin / Jetpack Compose · Material-free
+[![Python CI](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml/badge.svg?branch=main)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml)
+[![Android CI](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml/badge.svg?branch=main)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml)
 
-[Get started](#getting-started) · [How it works](#how-it-works) · [Capabilities](#capabilities) · [Documentation](#documentation)
-
-[![CI](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml/badge.svg?branch=main)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml)
-[![Android](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml/badge.svg?branch=main)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml)
-
----
-
-Jetpack-UI is for people who want AI-assisted Android development without
-giving every app the same look. It helps an agent reason about the product,
-establish a visual direction, design the interactions, and implement the result
-in Compose.
-
-It works with the design system you already have. If you're starting from
-scratch, it can help you build one. The underlying approach is deliberately
-native: Compose Foundation, UI, Runtime and Animation, with custom components
-and semantic tokens instead of Material 2 or Material 3.
-
-Jetpack-UI is an **Agent Skill**, not an Android library or a Gradle plugin.
-Install it in your coding agent, not in your app's dependencies.
+Jetpack-UI is an Agent Skill, not an Android library. It gives your coding agent a structured way to make design decisions, work with your existing components, and implement UI in Kotlin using Compose Foundation, UI, Runtime and Animation. No Material 2 or Material 3.
 
 ## How it works
 
-The skill reads the task and the existing project first. It then loads the
-relevant design and engineering references rather than putting the entire
-knowledge base into every conversation.
+![Workflow: project context and brief, skill, design, native implementation or audit, quality checks and delivery](docs/images/workflow.svg)
 
-![Jetpack-UI workflow: brief and project context, design, implementation or audit, quality checks and delivery](docs/images/workflow.svg)
-
-**In short:** understand the brief → design the UI → implement if requested → check the result → refine within scope or deliver with evidence.
-
-Small changes stay with a single agent. Larger tasks can use specialist
-subagents to review the design and implementation. Unavailable tools, missing
-renders and unrun tests are reported explicitly, not treated as successful checks.
-An audit never modifies the project, and a design-only request doesn't require code.
+The agent reads your project before proposing changes. It retrieves only the guidance it needs, respects existing behavior and design decisions, and checks the result against the task. Small changes stay with a single agent; larger tasks may use specialist reviews.
 
 ## Capabilities
 
-| Area | What Jetpack-UI brings to a project |
+| Area | What's included |
 | :--- | :--- |
-| [Visual design](jetpack-ui/references/visual-design.md) | Screen hierarchy, composition, responsive layouts, typography and color. |
-| [Art direction](jetpack-ui/references/advanced-art-director.md) | Distinct visual directions, controlled style blending and coherent product identity. |
-| [Pattern library](jetpack-ui/references/design-pattern-library.md) | 370 searchable specifications for screens, layouts, components, interactions, motion, navigation and charts. |
-| [Design system](jetpack-ui/references/design-system-engine.md) | Custom light/dark tokens, reusable component contracts and Kotlin theme generation. |
-| [UX architecture](jetpack-ui/references/ux-intelligence.md) | Navigation, forms, loading and empty states, errors, recovery and state restoration. |
-| [Compose engineering](jetpack-ui/references/compose-engineering.md) | Native Kotlin implementation, state ownership, adaptive layouts, insets, IME and performance review. |
-| [Motion](jetpack-ui/references/motion-engine.md) | Meaningful transitions, gestures, interruption and reduced-motion behavior. |
-| [Reference to code](jetpack-ui/references/reference-intelligence.md) | Analyze a screenshot or design reference and translate it into native UI without flattening it into an image. |
-| [Visual review](jetpack-ui/references/visual-critic.md) | Evidence-based critique, accessibility review and prioritized fixes. |
-| [Living design system](jetpack-ui/references/living-design-system.md) | Persistent identity, token revisions, screen registry and visual baseline records. |
+| **Design** | Art direction, composition, typography, color, reference interpretation and visual critique. |
+| **Patterns** | 370 searchable specifications for screens, components, layouts, navigation, motion and data visualization. |
+| **Design system** | Custom semantic tokens, reusable component contracts, light/dark themes and a Kotlin token compiler. |
+| **UX** | User flows, navigation, state handling, accessibility, adaptive layouts and recovery paths. |
+| **Engineering** | Native Compose implementation, motion, state ownership, performance and dependency checks. |
+| **Product identity** | Eight Design DNA preferences, screen registry, token revisions and visual baseline records. |
 
-The pattern catalog contains implementation guidance and acceptance criteria,
-not 370 prebuilt widgets. The Kotlin examples are starting points for your
-own design system.
+The pattern library is implementation guidance, not a collection of 370 compiled widgets. The skill adapts to your product instead of imposing a single aesthetic.
 
-### A consistent visual identity
+### Specialist roles
 
-Design DNA records eight independent design preferences: minimalism,
-expressiveness, geometry, information density, contrast, dynamism, emotion and
-asymmetry. Together with art direction and semantic tokens, these preferences
-help the agent make consistent decisions across screens without locking every
-screen into the same layout.
+![Optional multi-agent architecture: nine specialist roles and quality gate](docs/images/agents.svg)
 
-For projects that opt in, the [Living Design System](jetpack-ui/references/living-design-system.md)
-keeps that context in ordinary version-controlled files:
+Nine roles, with optional native configurations for both clients. The main session owns the task and final acceptance; only an authorized implementation role edits assigned files. When delegation is unavailable, the same workflow runs sequentially.
+
+[Architecture](jetpack-ui/references/multi-agent-architecture.md) · [Install subagents](jetpack-ui/adapters/SUBAGENTS.md)
+
+### Design that survives a new session
+
+The optional [Living Design System](jetpack-ui/references/living-design-system.md) stores the product's identity in its own repository. Both Claude Code and Codex can pick up the same decisions from ordinary project files.
 
 ```text
-your-android-project/
-└── design/
-    ├── DESIGN-DNA.json
-    ├── ART-DIRECTION.json
-    ├── TOKENS.json
-    ├── DESIGN-SYSTEM.md
-    ├── COMPONENTS.md
-    ├── PATTERNS.md
-    ├── DESIGN-DECISIONS.md
-    ├── SCREEN-REGISTRY.json
-    ├── SCREENS/
-    ├── REVISIONS/
-    └── VISUAL-BASELINES/
+design/
+├── DESIGN-DNA.json
+├── ART-DIRECTION.json
+├── TOKENS.json
+├── DESIGN-SYSTEM.md
+├── COMPONENTS.md
+├── PATTERNS.md
+├── DESIGN-DECISIONS.md
+├── SCREEN-REGISTRY.json
+├── SCREENS/
+├── REVISIONS/
+└── VISUAL-BASELINES/
 ```
 
-A new session can pick up the same decisions whether you open the project in
-Claude Code or Codex. Approved identity changes require review; the tools
-detect inconsistencies in the saved declarations rather than silently rewriting
-your theme.
+## Installation
 
-### Optional specialist agents
-
-![Nine specialist roles coordinated by the Design Orchestrator](docs/images/agents.svg)
-
-Design and UX specialists inform the UI specification; the engineer implements when authorized, then visual, accessibility and performance specialists review the result.
-
-The main session remains responsible for scope and acceptance. Only the
-authorized implementation role edits assigned files. Reviews use the same
-project snapshot and Design DNA. If native delegation is unavailable, the
-main agent can follow the same workflow sequentially.
-
-See [multi-agent architecture](jetpack-ui/references/multi-agent-architecture.md)
-and [subagent installation](jetpack-ui/adapters/SUBAGENTS.md). Installing the
-skill does not automatically install the optional agents.
-
-## Getting started
-
-You'll need Claude Code or Codex and a local Android project. Python 3.9+
-is required for the managed installer and optional scripts, but not for the
-core skill instructions.
-
-Clone the repository and review its contents:
+Clone the repository and review the skill. The optional managed installer requires Python 3.9+.
 
 ```bash
 git clone https://github.com/mixanoise/Jetpack-UI.git
 cd Jetpack-UI
 ```
-
-Run the appropriate command from the repository root:
 
 **Claude Code**
 
@@ -136,67 +78,28 @@ python3 tools/manage_skill.py install /path/to/project --client claude-code
 python3 tools/manage_skill.py install /path/to/project --client codex
 ```
 
-| Client | Project skill path | Invoke |
+| Client | Project directory | Invoke |
 | :--- | :--- | :--- |
 | Claude Code | `.claude/skills/jetpack-ui/` | `/jetpack-ui` |
 | Codex | `.agents/skills/jetpack-ui/` | `$jetpack-ui` |
 
-Open the target project in your client and confirm that the skill is discovered.
-You can also ask the agent to use Jetpack-UI by name.
+Open the target project and confirm skill discovery. For a managed update, review the new checkout and repeat the install command with `--update`. The installer preserves a backup and refuses locally modified or unmanaged installations.
 
-<details>
-<summary>Updating an existing installation</summary>
+[Manual installation and recovery](jetpack-ui/adapters/INSTALL.md)
 
-Review the new checkout first, then use the same command with `--update`:
+## Usage
 
-```bash
-python3 tools/manage_skill.py install /path/to/project --client codex --update
-```
+Ask naturally, with the constraints that matter to your app:
 
-Use `--client claude-code` for Claude Code. The installer refuses unmanaged or
-locally modified copies and preserves a backup when updating a managed install.
-Use `plan` instead of `install` to inspect the proposed operation without
-writing files. There is no automatic network update.
+> Use Jetpack-UI to build a finance dashboard. Keep our existing tokens and components. Include empty, loading and error states.
 
-For manual installation, recovery or optional agents, read the
-[installation guide](jetpack-ui/adapters/INSTALL.md).
+> Recreate this reference in native Compose. Preserve the hierarchy, make the layout adaptive, and document any uncertain details.
 
-</details>
+> Audit this screen for hierarchy, accessibility and state handling. Don't edit files.
 
-## What to ask
+## Local tools
 
-You don't need a special prompt format. Describe the outcome and the constraints
-that matter to your app. A few useful starting points:
-
-> Design a personal finance dashboard in Compose. Use our existing colors and
-> typography, with a restrained editorial layout. Plan the loading, empty and
-> error states before implementing it.
-
-> Recreate this reference as native Compose UI. Keep the layout faithful, make
-> it responsive, and tell me which details cannot be determined from the image.
-
-> Audit the current settings screen for hierarchy, accessibility and state
-> handling. Don't modify any files. Prioritize the issues that affect real users.
-
-> Read our Design DNA and add a new screen that feels like part of the existing
-> product. Reuse the current components and explain any necessary exceptions.
-
-## Local toolkit
-
-The Python tools are optional. They operate locally and are useful both for
-agent-assisted work and ordinary development.
-
-| Tool | Purpose |
-| :--- | :--- |
-| `generate_theme.py` | Validate design tokens and generate Kotlin theme code. |
-| `find_patterns.py` | Retrieve a small set of relevant patterns by ID, keyword or tag. |
-| `ui_tools.py` | Contrast, palette extraction, project inventory, heuristic lint and component/Preview scaffolds. |
-| `check_material_free.py` | Inspect source and supplied dependency reports for forbidden Material references. |
-| `compare_reference_images.py` | Compare aligned captures using pixel diagnostics. |
-| `design_dna.py` / `living_design.py` | Validate identity and review declared design changes. |
-| `quality_runner.py` / `validate_agent_run.py` | Run contract checks and validate the agent review ledger. |
-
-For example, from the repository root:
+Optional Python utilities support pattern lookup, theme generation, contrast, palette extraction, component scaffolds, project inventory, dependency inspection, screenshot comparison and contract validation.
 
 ```bash
 python3 jetpack-ui/scripts/find_patterns.py --query "finance dashboard" --limit 5
@@ -204,46 +107,18 @@ python3 jetpack-ui/scripts/ui_tools.py contrast '#17231B' '#F6FAF7'
 python3 jetpack-ui/scripts/living_design.py check /path/to/project
 ```
 
-See the [tooling reference](jetpack-ui/references/tooling-automation.md) for
-the full commands and their limitations. Image operations optionally use Pillow.
-Static checks and pixel metrics are not substitutes for a real Android build
-or an accessibility review.
+[Tooling reference](jetpack-ui/references/tooling-automation.md)
 
-## Project status
+## Status
 
-The 3.0.0 source package integrates the planned architecture. The repository
-includes a real Android smoke-test app (Focus Lab), a neutral benchmark starter,
-and a 30-task evaluation suite.
+Version 3.0.0 integrates the planned skill modules. The integration CI passed 245 Python tests; the Design Lab and neutral starter also passed their Android build and resolved dependency checks on earlier commits. Real device visuals, live client delegation and paired model benchmarks remain unverified. The source package is a release candidate.
 
-| Validation | Status |
-| :--- | :--- |
-| Python regressions, installer and packaging | [245 tests passed on the 3.0.0 integration commit](https://github.com/mixanoise/Jetpack-UI/actions/runs/52904065508) |
-| Design Lab Android build and resolved Material-free graph | [Passed on 2.6.0](https://github.com/mixanoise/Jetpack-UI/actions/runs/52903379230) |
-| Neutral Benchmark Starter build and dependency graph | [Passed on 2.5.0](https://github.com/mixanoise/Jetpack-UI/actions/runs/52902128278) |
-| Live client activation and native delegation | Not yet verified |
-| Device visuals and accessibility acceptance | Not yet verified |
-| Blind Claude Code / Codex benchmark | Not yet run |
-
-The 3.0.0 integration build is available as a
-[CI artifact](https://github.com/mixanoise/Jetpack-UI/actions/runs/52904065508).
-A separate [prerelease workflow](.github/workflows/release-candidate.yml)
-rechecks the exact release commit before publication. See [release notes](RELEASE-NOTES.md)
-for current limitations.
+[CI results](https://github.com/mixanoise/Jetpack-UI/actions/runs/52904065508) · [Release notes](RELEASE-NOTES.md) · [Benchmark](benchmark/)
 
 ## Documentation
 
-| Start here | Contents |
-| :--- | :--- |
-| [SKILL.md](jetpack-ui/SKILL.md) | Entry point and core workflow |
-| [Installation](jetpack-ui/adapters/INSTALL.md) | Managed and manual setup |
-| [References](jetpack-ui/references/) | Design and engineering guidance |
-| [Examples](jetpack-ui/examples/) | Kotlin starters and example contracts |
-| [Design Lab](design-lab/) | Android smoke-test app and device QA plan |
-| [Benchmark](benchmark/) | Tasks, evaluation protocol and paired pilot |
-| [Release guide](RELEASE.md) | Packaging, checksums and publication |
-| [Changelog](jetpack-ui/CHANGELOG.md) | Version history |
+[Skill entry point](jetpack-ui/SKILL.md) · [Design and engineering references](jetpack-ui/references/) · [Kotlin examples](jetpack-ui/examples/) · [Design Lab](design-lab/) · [Release guide](RELEASE.md) · [Changelog](jetpack-ui/CHANGELOG.md)
 
 ---
 
-Jetpack-UI is built around a simple idea: the interface should feel like your
-product, not like the tool that generated it.
+*Build interfaces that feel like your product, not the tool that generated them.*
