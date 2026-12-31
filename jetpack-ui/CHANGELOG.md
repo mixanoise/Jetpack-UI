@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.0 — Design DNA Engine
+
+- Adds eight independent preference axes with low/mid/high guidance, persistent versioned identity and explicit approval status.
+- Adds profile and screen declaration schemas, examples, brief, read-only validator/comparator, 22 automated tests and 12 manual scenarios.
+- Reuses art-direction and token validators, maps existing semantic roles and detects declared identity drift. No automatic token rewrite or visual quality claim.
+- Preserves all 370 patterns and Material-free constraints; only Claude Code and Codex are supported targets.
+
 ## 2.2.0 — Advanced Art Director
 
 - Adds 12 operational art directions, controlled domain ownership for style blends, anti-template checks and pattern mapping.

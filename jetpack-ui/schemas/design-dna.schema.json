@@ -1,0 +1,356 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Jetpack-UI Design DNA 1.0",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "product_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "approval": {
+      "enum": [
+        "draft",
+        "approved"
+      ]
+    },
+    "traits": {
+      "type": "object",
+      "properties": {
+        "minimalism": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "expressiveness": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "geometry": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "density": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "contrast": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "dynamism": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "emotion": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "asymmetry": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "minimalism",
+        "expressiveness",
+        "geometry",
+        "density",
+        "contrast",
+        "dynamism",
+        "emotion",
+        "asymmetry"
+      ],
+      "additionalProperties": false
+    },
+    "direction": {
+      "type": "object",
+      "properties": {
+        "primary": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "supporting": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "domains": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "composition",
+                      "color",
+                      "type",
+                      "surface",
+                      "motion"
+                    ]
+                  },
+                  "minItems": 1,
+                  "maxItems": 2,
+                  "uniqueItems": true
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "id",
+                "domains",
+                "reason"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "primary",
+        "supporting"
+      ],
+      "additionalProperties": false
+    },
+    "signature": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 3,
+      "maxItems": 5,
+      "uniqueItems": true
+    },
+    "decisions": {
+      "type": "object",
+      "properties": {
+        "composition": {
+          "type": "object",
+          "properties": {
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(colors|status|typography|spacing|shapes|elevation|motion)\\.[A-Za-z][A-Za-z0-9]*$"
+              },
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "additionalProperties": false
+        },
+        "color": {
+          "type": "object",
+          "properties": {
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(colors|status|typography|spacing|shapes|elevation|motion)\\.[A-Za-z][A-Za-z0-9]*$"
+              },
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "additionalProperties": false
+        },
+        "type": {
+          "type": "object",
+          "properties": {
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(colors|status|typography|spacing|shapes|elevation|motion)\\.[A-Za-z][A-Za-z0-9]*$"
+              },
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "additionalProperties": false
+        },
+        "surface": {
+          "type": "object",
+          "properties": {
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(colors|status|typography|spacing|shapes|elevation|motion)\\.[A-Za-z][A-Za-z0-9]*$"
+              },
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "additionalProperties": false
+        },
+        "motion": {
+          "type": "object",
+          "properties": {
+            "owner": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^(colors|status|typography|spacing|shapes|elevation|motion)\\.[A-Za-z][A-Za-z0-9]*$"
+              },
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "composition",
+        "color",
+        "type",
+        "surface",
+        "motion"
+      ],
+      "additionalProperties": false
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(SCR|LAY|CMP|INT|MOT|NAV|DAT)-[0-9]{3}$"
+      },
+      "minItems": 0,
+      "maxItems": 6,
+      "uniqueItems": true
+    },
+    "locked_roles": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(colors|status|typography|spacing|shapes|elevation|motion)\\.[A-Za-z][A-Za-z0-9]*$"
+      },
+      "minItems": 1,
+      "maxItems": 30,
+      "uniqueItems": true
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "version",
+    "product_id",
+    "revision",
+    "approval",
+    "traits",
+    "direction",
+    "signature",
+    "decisions",
+    "patterns",
+    "locked_roles",
+    "rationale"
+  ],
+  "additionalProperties": false
+}

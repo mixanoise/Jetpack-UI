@@ -8,7 +8,7 @@ AI-скилл для Claude Code и Codex для дизайна и реализ�
 
 | Directory | Purpose | Version |
 |---|---|---|
-| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, 370 pattern specifications, UX, components, motion, audit, engineering | 2.2.0 |
+| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, 370 pattern specifications, UX, components, motion, audit, engineering | 2.3.0 |
 | [benchmark/](benchmark/) | 30 evaluation tasks, 5 fixtures, blind review protocol and scoring CLI | 1.0.0 |
 | [design-lab/](design-lab/) | Android integration sandbox, Focus Lab demo and device test plan | 0.1.0 |
 
@@ -51,3 +51,7 @@ See [pattern guidance](jetpack-ui/references/design-pattern-library.md). The sev
 ## Advanced Art Director
 
 See [advanced art direction](jetpack-ui/references/advanced-art-director.md) for 12 additional artistic directions, controlled blends and task-first selection of patterns. Contracts are planning artefacts, not visual validation.
+
+## Design DNA
+
+See [Design DNA Engine](jetpack-ui/references/design-dna-engine.md) for persistent versioned identity, token-role mapping, and read-only screen declaration checks. The supplied profile is illustrative and draft, not visual approval.

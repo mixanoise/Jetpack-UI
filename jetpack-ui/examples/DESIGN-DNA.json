@@ -1,0 +1,91 @@
+{
+  "version": "1.0",
+  "product_id": "finance-demo",
+  "revision": 1,
+  "approval": "draft",
+  "traits": {
+    "minimalism": 80,
+    "expressiveness": 45,
+    "geometry": 80,
+    "density": 55,
+    "contrast": 75,
+    "dynamism": 30,
+    "emotion": 25,
+    "asymmetry": 20
+  },
+  "direction": {
+    "primary": "swiss",
+    "supporting": {
+      "id": "luxury",
+      "domains": [
+        "surface"
+      ],
+      "reason": "Restrained matte surfaces can support a calm brand without changing numeric hierarchy."
+    }
+  },
+  "signature": [
+    "Align all transaction values on one edge.",
+    "Use spacing before borders.",
+    "Reserve accent for primary actions and explicitly labeled states."
+  ],
+  "decisions": {
+    "composition": {
+      "owner": "swiss",
+      "decision": "Balance first; period control and trend second; recent transactions third. Reflow on narrow widths.",
+      "token_roles": [
+        "spacing.screenGap",
+        "spacing.xl"
+      ]
+    },
+    "color": {
+      "owner": "swiss",
+      "decision": "Use neutral surfaces and semantic action/status pairs; verify both themes.",
+      "token_roles": [
+        "colors.background",
+        "colors.onBackground",
+        "colors.primary",
+        "colors.onPrimary",
+        "status.success"
+      ]
+    },
+    "type": {
+      "owner": "swiss",
+      "decision": "Aligned amounts, role-based typography, tabular figures only if supported.",
+      "token_roles": [
+        "typography.displaySmall",
+        "typography.bodyLarge",
+        "typography.labelLarge"
+      ]
+    },
+    "surface": {
+      "owner": "luxury",
+      "decision": "Flat matte groups with a restrained corner family; no nested cards.",
+      "token_roles": [
+        "colors.surface",
+        "colors.onSurface",
+        "shapes.medium"
+      ]
+    },
+    "motion": {
+      "owner": "swiss",
+      "decision": "Immediate state semantics, short value feedback, static reduced-motion alternative.",
+      "token_roles": [
+        "motion.fast",
+        "motion.instant"
+      ]
+    }
+  },
+  "patterns": [
+    "SCR-001",
+    "LAY-003",
+    "DAT-030"
+  ],
+  "locked_roles": [
+    "colors.primary",
+    "colors.onPrimary",
+    "typography.bodyLarge",
+    "spacing.touchTarget",
+    "motion.instant"
+  ],
+  "rationale": "Illustrative profile for the existing finance contract; values are design preferences, not measured qualities."
+}

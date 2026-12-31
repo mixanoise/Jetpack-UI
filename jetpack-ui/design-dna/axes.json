@@ -1,0 +1,58 @@
+[
+  {
+    "id": "minimalism",
+    "label": "Минимализм",
+    "low": "Layered richness when content benefits; group meaningfully.",
+    "mid": "Balanced density of decoration and information.",
+    "high": "Remove nonfunctional ornament and redundant containers; never hide essential labels."
+  },
+  {
+    "id": "expressiveness",
+    "label": "Выразительность",
+    "low": "Quiet hierarchy with modest focal contrast.",
+    "mid": "One recognizable visual signature.",
+    "high": "Strong focal typography or graphic identity in selected areas; keep controls familiar."
+  },
+  {
+    "id": "geometry",
+    "label": "Геометричность",
+    "low": "Content-led soft forms and flowing groups.",
+    "mid": "Coherent shape family and aligned elements.",
+    "high": "Disciplined grid, repeated proportions and crisp geometric grouping; permit reflow."
+  },
+  {
+    "id": "density",
+    "label": "Плотность контента",
+    "low": "Generous spacing, fewer concurrent items; avoid excessive empty chrome.",
+    "mid": "Moderate grouping and information density.",
+    "high": "Compact meaningful rows and progressive disclosure; keep 48dp targets and readable text."
+  },
+  {
+    "id": "contrast",
+    "label": "Контрастность",
+    "low": "Restrained visual emphasis while preserving required contrast.",
+    "mid": "Clear hierarchy and semantic foreground pairs.",
+    "high": "Pronounced focal hierarchy and distinct surfaces; avoid competing accents."
+  },
+  {
+    "id": "dynamism",
+    "label": "Динамичность",
+    "low": "Static layout with immediate necessary feedback.",
+    "mid": "Short purposeful state transitions.",
+    "high": "Selective expressive transitions with interruption, system scale and reduced-motion alternatives."
+  },
+  {
+    "id": "emotion",
+    "label": "Эмоциональность",
+    "low": "Neutral direct language and restrained imagery.",
+    "mid": "Human but task-focused voice.",
+    "high": "Distinctive supportive voice and meaningful imagery; avoid manipulation and distraction."
+  },
+  {
+    "id": "asymmetry",
+    "label": "Асимметрия",
+    "low": "Predictable aligned structures.",
+    "mid": "Occasional offset or varied proportions.",
+    "high": "Asymmetric editorial emphasis within responsive constraints; retain logical reading order."
+  }
+]
