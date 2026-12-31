@@ -59,7 +59,7 @@ design/
 
 ## Installation
 
-Clone the repository and review the skill. The optional managed installer requires Python 3.9+.
+Clone the repository and review the skill. The optional managed installer requires Python 3.9+. Use `python3` on macOS/Linux and `python` on Windows when `python3` is not on PATH.
 
 ```bash
 git clone https://github.com/mixanoise/Jetpack-UI.git
@@ -111,13 +111,13 @@ python3 jetpack-ui/scripts/living_design.py check /path/to/project
 
 ## Status
 
-Version 3.0.0 integrates the planned skill modules. The integration CI passed 245 Python tests; the Design Lab and neutral starter also passed their Android build and resolved dependency checks on earlier commits. Real device visuals, live client delegation and paired model benchmarks remain unverified. The source package is a release candidate.
+Version 3.0.0 integrates the planned skill modules. Python regressions, the Design Lab and the neutral starter are checked in GitHub Actions. Real device visuals, live client delegation and paired model benchmarks remain unverified. The source package is a release candidate.
 
 [CI results](https://github.com/mixanoise/Jetpack-UI/actions/runs/52904065508) · [Release notes](RELEASE-NOTES.md) · [Benchmark](benchmark/)
 
 ## Documentation
 
-[Skill entry point](jetpack-ui/SKILL.md) · [Design and engineering references](jetpack-ui/references/) · [Kotlin examples](jetpack-ui/examples/) · [Design Lab](design-lab/) · [Release guide](RELEASE.md) · [Changelog](jetpack-ui/CHANGELOG.md)
+[Skill entry point](jetpack-ui/SKILL.md) · [Design and engineering references](jetpack-ui/references/) · [Kotlin examples](jetpack-ui/examples/) · [Design Lab](design-lab/) · [Release guide](RELEASE.md) · [Changelog](jetpack-ui/CHANGELOG.md) · [License](LICENSE)
 
 ---
 

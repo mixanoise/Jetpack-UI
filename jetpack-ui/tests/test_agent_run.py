@@ -105,16 +105,54 @@ class AgentRunTests(unittest.TestCase):
         self.run["blockers"] = ["unresolved dependency"]
         self.assertEqual(agent.validate(self.run)["status"], "BLOCKED")
 
-    def test_declared_pass_not_approval(self):
+    def complete_reports(self):
         for gate in self.run["final_gates"]:
             gate.update(status="PASS", evidence=["synthetic test evidence"])
         for report in self.run["reports"]:
             for gate in report["gates"]:
                 gate.update(status="PASS", evidence=["synthetic test evidence"])
+        self.run["reports"].extend([
+            {
+                "role": "orchestrator",
+                "task_id": self.run["task_id"],
+                "snapshot": self.run["review_snapshot"],
+                "dna_fingerprint": self.run["dna_fingerprint"],
+                "changed_files": [],
+                "findings": [],
+                "gates": [{"id": "scope", "status": "PASS", "evidence": ["synthetic test evidence"]}],
+            },
+            {
+                "role": "compose-engineer",
+                "task_id": self.run["task_id"],
+                "snapshot": self.run["review_snapshot"],
+                "dna_fingerprint": self.run["dna_fingerprint"],
+                "changed_files": [],
+                "findings": [],
+                "gates": [{"id": "material_free", "status": "PASS", "evidence": ["synthetic test evidence"]}],
+            },
+        ])
+
+    def test_declared_pass_not_approval(self):
+        self.complete_reports()
         result = agent.validate(self.run)
         self.assertEqual(result["status"], "DECLARED_PASS")
         self.assertFalse(result["release_approved"])
         self.assertFalse(result["independent_review_verified"])
+
+    def test_scope_pass_requires_orchestrator(self):
+        self.run["required_gates"] = ["scope", "visual", "accessibility"]
+        self.run["final_gates"] = [
+            {"id": "scope", "status": "PASS", "evidence": ["self declared"]},
+            {"id": "visual", "status": "NOT_RUN", "evidence": []},
+            {"id": "accessibility", "status": "NOT_RUN", "evidence": []},
+        ]
+        self.run["reports"] = []
+        self.reject()
+
+    def test_partial_owner_pass_rejected(self):
+        self.complete_reports()
+        self.run["reports"] = [report for report in self.run["reports"] if report["role"] != "compose-engineer"]
+        self.reject()
 
 if __name__ == "__main__":
     unittest.main()

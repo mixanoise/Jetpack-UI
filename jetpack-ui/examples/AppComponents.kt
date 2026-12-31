@@ -7,6 +7,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsFocusedAsState
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.BasicTextField
@@ -43,6 +44,25 @@ fun AppButton(label: String, onClick: () -> Unit, modifier: Modifier = Modifier,
         .clip(shape).background(bg)
         .then(if (focused) Modifier.border(2.dp, fg, shape) else if (!enabled) Modifier.border(1.dp, fg, shape) else Modifier)
         .clickable(interactionSource = interactions, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+        .padding(horizontal = s.lg, vertical = s.sm), contentAlignment = Alignment.Center) {
+        AppText(label, style = AppTokens.typography.labelLarge, color = fg)
+    }
+}
+
+@Composable
+fun AppChoice(label: String, selected: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true) {
+    val c = AppTokens.colors
+    val s = AppTokens.spacing
+    val shape = AppTokens.shapes.medium
+    val interactions = remember { MutableInteractionSource() }
+    val pressed by interactions.collectIsPressedAsState()
+    val focused by interactions.collectIsFocusedAsState()
+    val bg = if (selected && !pressed) c.primary else c.secondaryContainer
+    val fg = if (selected && !pressed) c.onPrimary else c.onSecondaryContainer
+    Box(modifier.defaultMinSize(minWidth = s.touchTarget, minHeight = s.touchTarget)
+        .clip(shape).background(bg)
+        .then(if (focused) Modifier.border(2.dp, fg, shape) else if (!enabled) Modifier.border(1.dp, fg, shape) else Modifier)
+        .selectable(selected = selected, enabled = enabled, role = Role.RadioButton, interactionSource = interactions, indication = null, onClick = onClick)
         .padding(horizontal = s.lg, vertical = s.sm), contentAlignment = Alignment.Center) {
         AppText(label, style = AppTokens.typography.labelLarge, color = fg)
     }

@@ -75,6 +75,10 @@ class ArtDirectionTests(unittest.TestCase):
         self.plan["decisions"]["type"]["token_roles"] = [" "]
         self.reject()
 
+    def test_unknown_token_role(self):
+        self.plan["decisions"]["color"]["token_roles"] = ["colors.not_a_real_role"]
+        self.reject()
+
     def test_duplicate_attribute(self):
         self.plan["attributes"][1] = self.plan["attributes"][0]
         self.reject()

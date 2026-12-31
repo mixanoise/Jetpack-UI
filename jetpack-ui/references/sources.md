@@ -16,7 +16,6 @@ Prefer project-local dependency information and official documentation for versi
 - Android mobile accessibility design: https://developer.android.com/design/ui/mobile/guides/foundations/accessibility
 - Android app accessibility and contrast guidance: https://developer.android.com/guide/topics/ui/accessibility/apps
 
-- Custom design systems in Compose: https://developer.android.com/develop/ui/compose/designsystems/custom
 - CompositionLocal: https://developer.android.com/develop/ui/compose/compositionlocal
 
 - Android navigation: https://developer.android.com/guide/navigation

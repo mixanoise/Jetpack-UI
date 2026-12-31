@@ -23,4 +23,9 @@ class FocusStateTest {
         assertEquals(sampleTasks, addTask(sampleTasks, "1", "Duplicate"))
         assertEquals(sampleTasks, addTask(sampleTasks, "4", "x".repeat(81)))
     }
+    @Test fun restoreRejectsCorruptSave() {
+        assertEquals(sampleTasks, restoreTasks(listOf("1", "Only two")))
+        assertEquals(TaskFilter.All, restoreFilter("missing"))
+        assertEquals(TaskFilter.Done, restoreFilter("Done"))
+    }
 }

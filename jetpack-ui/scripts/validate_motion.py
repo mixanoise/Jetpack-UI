@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Validate the portable motion contract; does not run Compose or measure motion."""
 import argparse
 import json

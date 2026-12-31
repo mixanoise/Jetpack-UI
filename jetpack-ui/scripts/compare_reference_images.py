@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Diagnostic pixel comparison. Optional Pillow; no resize, crop or writes."""
 import argparse
 import json

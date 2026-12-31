@@ -15,5 +15,7 @@ until actual client/device acceptance is complete.
 Known limitations: pattern specs are not 370 compiled widgets. Full IDE Preview
 tooling is not included because of Material dependencies. Live client discovery,
 native delegation, real device visuals/accessibility and comparative model
-benchmarks are not yet established. No production readiness or measured quality
-uplift is claimed. Check the workflow results for the actual released commit.
+benchmarks are not yet established. GitHub can prepare pilot bundles and run
+Design Lab instrumented tests, but it does not score a blind model comparison.
+No production readiness or measured quality uplift is claimed. Check the
+workflow results for the actual released commit.

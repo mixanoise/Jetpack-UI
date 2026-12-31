@@ -4,11 +4,13 @@ on:
     paths:
       - 'design-lab/**'
       - 'jetpack-ui/examples/**'
+      - 'jetpack-ui/scripts/check_material_free.py'
       - '.github/workflows/design-lab.yml'
   pull_request:
     paths:
       - 'design-lab/**'
       - 'jetpack-ui/examples/**'
+      - 'jetpack-ui/scripts/check_material_free.py'
       - '.github/workflows/design-lab.yml'
   workflow_dispatch:
 permissions:
@@ -23,21 +25,31 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-python@v5
         with:
-          gradle-version: '8.9'
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+          python-version: '3.11'
+      - uses: android-actions/setup-android@v3
         with:
           packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
       - name: Verify build environment
         run: |
           command -v sdkmanager
           java -version
-          gradle --version
+          chmod +x design-lab/gradlew
+          design-lab/gradlew --version
       - name: Build, state tests and resolved dependency guard
         working-directory: design-lab
-        run: gradle --no-daemon :app:assembleDebug :app:testDebugUnitTest :app:verifyMaterialFree
+        run: ./gradlew --no-daemon :app:assembleDebug :app:testDebugUnitTest :app:verifyMaterialFree
+      - name: Lexical Material-free source scan
+        run: |
+          set +e
+          python jetpack-ui/scripts/check_material_free.py design-lab/app/src
+          src=$?
+          python jetpack-ui/scripts/check_material_free.py jetpack-ui/examples
+          examples=$?
+          set -e
+          test "$src" -eq 2
+          test "$examples" -eq 2
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -46,3 +58,27 @@ jobs:
             design-lab/app/build/outputs/apk/debug/
             design-lab/app/build/test-results/testDebugUnitTest/
           if-no-files-found: warn
+  instrumented:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          chmod +x design-lab/gradlew
+      - name: Run connected Design Lab tests
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          script: cd design-lab && ./gradlew --no-daemon :app:connectedDebugAndroidTest

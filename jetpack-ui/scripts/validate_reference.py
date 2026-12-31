@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Validate the reference analysis contract; does not inspect images."""
 import argparse
 import json
