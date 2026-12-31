@@ -30,11 +30,13 @@ def run_check(name, script, args, incomplete_codes=()):
     except (OSError, subprocess.TimeoutExpired) as exc:
         return {"id": name, "status": "INCOMPLETE", "exit_code": None, "command": cmd, "error": str(exc)}
 
-def run(project=None, reports=(), ledger=None):
+def run(project=None, reports=(), ledger=None, renders=None):
     checks = [run_check(*entry) for entry in CHECKS]
     if ledger is not None:
-        checks.append(run_check("declared_agent_ledger", "validate_agent_run.py",
-                                [str(Path(ledger).absolute())], (2,)))
+        args = [str(Path(ledger).absolute())]
+        if renders is not None:
+            args += ["--renders", str(Path(renders).absolute())]
+        checks.append(run_check("declared_agent_ledger", "validate_agent_run.py", args, (2,)))
     if project is not None:
         root = Path(project).absolute()
         args = [str(root)]
@@ -58,10 +60,11 @@ def main():
     p.add_argument("--project", type=Path)
     p.add_argument("--report", type=Path, action="append", default=[])
     p.add_argument("--ledger",type=Path,help="Also validate the declared review snapshot and role reports")
+    p.add_argument("--renders", type=Path, help="Directory containing the ledger PNGs")
     a = p.parse_args()
     if a.report and a.project is None:
         p.error("--report requires --project")
-    result = run(a.project, a.report, a.ledger)
+    result = run(a.project, a.report, a.ledger, a.renders)
     print(json.dumps(result, indent=2, ensure_ascii=True))
     return {"FAIL":1, "INCOMPLETE":2, "CHECKS_PASS":0}[result["status"]]
 

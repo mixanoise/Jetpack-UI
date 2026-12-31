@@ -18,7 +18,8 @@ ANSI_SGR = re.compile(r"\x1b\[[0-9;:]*m")
 BAD_CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
 SKIP = {"build", "out", "node_modules", "__pycache__"}
 BRANCH = re.compile(r"^[\s|]*(?:\+|\\)---\s*(.*)$")
-COORD = re.compile(r"(?:[A-Za-z0-9_][\w.-]*:[\w.-]+(?::[^\s:]+|\s+->\s+\S+)|project\s+:[\w.:-]*)(?:\s|$)")
+PROJECT = r"""project\s+(?P<q>['"]?):(?:[\w.-]+(?::[\w.-]+)*)?(?P=q)"""
+COORD = re.compile(r"(?:[A-Za-z0-9_][\w.-]*:[\w.-]+(?::[^\s:]+|\s+->\s+\S+)|" + PROJECT + r")(?:\s|$)")
 UNRESOLVED = re.compile(r'(?im)\bFAILED\b|\bUNRESOLVED\b|\(n\)|could not resolve|could not find')
 
 def report_issue(content):

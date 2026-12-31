@@ -42,6 +42,13 @@ class FrameChecks(unittest.TestCase):
                        [self.a,self.a,self.c,self.c]):
             self.assertEqual(inspect(series, self.box)["status"], "REVIEW_REQUIRED")
 
+    def test_atomic_change_requires_two_values_and_no_hybrids(self):
+        for frames in ([self.a, self.c, self.c, self.c], [self.a, self.a, self.c, self.c]):
+            self.assertEqual(inspect(frames, self.box, expect="atomic")["status"], "OBSERVED")
+        for frames in ([self.a]*4, self.seq, [self.a, self.c, self.a, self.c, self.c],
+                       [self.a, self.a, self.a, self.c], [self.a, self.c, self.b, self.c, self.c]):
+            self.assertEqual(inspect(frames, self.box, expect="atomic")["status"], "REVIEW_REQUIRED")
+
     def test_press_can_return_to_start(self):
         self.assertEqual(inspect([self.a,self.b,self.a,self.a], self.box)["status"], "OBSERVED")
 
@@ -83,6 +90,14 @@ class FrameChecks(unittest.TestCase):
         for seq in ([self.a]*3,[self.a]*33,self.seq+[self.make(1,size=(6,6))],
                     self.seq+[self.make(1,mode="RGBA")],self.seq+[self.make(1,ext="jpg")]):
             with self.assertRaises(ValueError): inspect(seq,self.box)
+
+    def test_atomic_is_available_from_the_cli(self):
+        for frames, code in (([self.a, self.a, self.c, self.c], 0), (self.seq, 2)):
+            result = subprocess.run([sys.executable, "-B", str(ROOT/"scripts/inspect_motion_frames.py"),
+                "--expect", "atomic", "--box", "0", "0", "3", "3", *map(str, frames)],
+                capture_output=True, text=True)
+            self.assertEqual(result.returncode, code, result.stderr)
+            self.assertEqual(json.loads(result.stdout)["expect"], "atomic")
 
     def test_cli_exit_and_read_only(self):
         before = {p:p.read_bytes() for p in self.root.iterdir()}

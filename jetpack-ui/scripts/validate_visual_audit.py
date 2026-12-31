@@ -32,7 +32,7 @@ def exact_keys(obj, keys, label):
 
 def summarize(report):
     exact_keys(report, ('version', 'scope', 'subject', 'context', 'criteria', 'gates', 'findings'), 'report')
-    require(type(report['version']) is int and report['version'] == 1, 'version must be 1')
+    require(type(report['version']) is int and report['version'] in (1, 2), 'version must be 1 or 2')
     scope = report['scope']
     require(scope in ('design', 'build'), 'invalid scope')
     require(nonempty(report['subject']), 'subject required')
@@ -59,9 +59,10 @@ def summarize(report):
             weighted += w*c['rating']/4
         else:
             require(c['rating'] is None and c['basis'] == 'none', f'{name}: unrated must use null/none')
-    exact_keys(report['gates'], GATES, 'gates')
+    gates = GATES + (('identity',) if report['version'] == 2 else ())
+    exact_keys(report['gates'], gates, 'gates')
     statuses = []
-    for name in GATES:
+    for name in gates:
         g = report['gates'][name]
         exact_keys(g, ('status', 'basis', 'evidence'), name)
         s = g['status']
@@ -71,7 +72,9 @@ def summarize(report):
         require((s == 'NA') == na, f'{name}: NA inconsistent with scope')
         if s in ('PASS', 'FAIL'):
             require(g['basis'] in BASES, f'{name}: observed evidence basis required')
-            if s == 'PASS' and scope == 'build':
+            if s == 'PASS' and name == 'identity':
+                require(g['basis'] == 'render', 'identity PASS needs rendered evidence')
+            elif s == 'PASS' and scope == 'build':
                 require(g['basis'] in (('render', 'test') if name == 'visual' else ('test',)), f'{name}: insufficient basis for PASS')
         else:
             require(g['basis'] == 'none', f'{name}: unrun gate requires none')

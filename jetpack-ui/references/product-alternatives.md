@@ -21,3 +21,13 @@ Use for original screens with design freedom, redesigns of the workflow, multipl
 Look at each pair at reduced scale, first without reading the copy, then at phone size. Check the dominant region, the path through the data and what the main control operates on. If removing labels, accent and borders reveals the same body structure, recompose the affected body around a different decision. Never introduce extra taps, hidden key facts, smaller touch targets or artwork to hit a difference target. In an independent benchmark preserve the original output and report misses before any labelled revision. The evaluator alone compares submissions once both are frozen.
 
 Verify the claimed improvement in a real state change and on return. Count only observable differences such as a newly visible total, fewer visits or an unambiguous target. Distinguish a design hypothesis from measured performance. A different silhouette alone earns no quality claim. Use the [craft review](product-craft.md) and [Visual Critic](visual-critic.md) for review. In comparisons report a concise decision for each screen with the applied pattern IDs, visible benefit and checks actually run. Keep that evidence out of the interface and respect code-only requests.
+
+## Working area and related decisions
+
+For a large change start with [Product signature](product-signature.md). Use the available width and height after persistent insets. These are prompts for trials. Measure actual content before choosing panes. The tool's dp thresholds are candidate filters, never fixed implementation rules. Filter by actual available dp. At large font scales remeasure labels and actions within each candidate before deciding which panes fit. With no width it withholds multi-pane suggestions. Inspect unused facts.
+
+    python3 scripts/product_options.py monitor configure --fact canvas --fact paired-values --width-dp 393 --height-dp 852
+    python3 scripts/product_options.py review --fact inspect --fact multiple-objects --fact independent-scroll --fact dense --width-dp 1200
+    python3 scripts/product_options.py review --fact inspect --width-dp 640 --height-dp 320 --font-scale 1.5
+
+Keep each fact local to the decision it describes. With independent objects, test whether each view really needs its own selection, focus and scroll. With a live surface test the unobscured region. Use find_patterns.py for relevant mechanics outside the shortlist.

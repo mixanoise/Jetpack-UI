@@ -13,8 +13,8 @@ MAX_PIXELS = 20_000_000
 def inspect(paths, box, expect="motion", tolerance=0, minimum=1):
     """Use a first frame, one or more interior frames and two expected settled frames."""
     from PIL import Image, ImageChops
-    if expect not in ("motion", "still"):
-        raise ValueError("Expected motion or still")
+    if expect not in ("motion", "still", "atomic"):
+        raise ValueError("Expected motion, still or atomic")
     if not 4 <= len(paths) <= 32:
         raise ValueError("Use 4 to 32 ordered captures, including two at rest")
     if len(box) != 4 or not all(type(x) is int for x in box):
@@ -62,18 +62,25 @@ def inspect(paths, box, expect="motion", tolerance=0, minimum=1):
               if min(row["from_start"], row["from_end"]) >= minimum]
     settled = changes[-2]["from_end"] < minimum
     unchanged = all(item["from_start"] < minimum for item in changes)
-    observed = settled and (bool(middle) if expect == "motion" else unchanged)
+    # In a changing reading, earlier frames must match the old value and later ones
+    # the final value. A hybrid frame or a return to old digits requires inspection.
+    first_final = next(row["index"] for row in changes if row["from_end"] < minimum)
+    atomic = changes[0]["from_end"] >= minimum and all(
+        row["from_start" if row["index"] < first_final else "from_end"] < minimum
+        for row in changes
+    )
+    observed = settled and {"motion": bool(middle), "still": unchanged, "atomic": atomic}[expect]
     return {"status": "OBSERVED" if observed else "REVIEW_REQUIRED", "expect": expect,
             "size": list(size), "box": list(box), "min_pixels": minimum,
             "channel_tolerance": tolerance, "stable_last_pair": settled,
-            "interior_distinct_from_both_ends": middle, "frames": changes,
+            "first_final_index": first_final, "interior_distinct_from_both_ends": middle, "frames": changes,
             "interpretation": "Local pixel differences only. Inspect timing, meaning, legibility and input separately."}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--box", nargs=4, required=True, type=int, metavar=("LEFT","TOP","RIGHT","BOTTOM"))
-    parser.add_argument("--expect", choices=("motion","still"), default="motion")
+    parser.add_argument("--expect", choices=("motion","still","atomic"), default="motion")
     parser.add_argument("--tolerance", type=int, default=0)
     parser.add_argument("--min-pixels", type=int, default=1)
     parser.add_argument("frames", type=Path, nargs="+")

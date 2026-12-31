@@ -306,6 +306,44 @@
     },
     "verification": {
       "const": "NOT_RUN"
+    },
+    "application": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rule",
+        "subject",
+        "interaction",
+        "retained_state",
+        "verification"
+      ],
+      "properties": {
+        "rule": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "subject": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "interaction": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "retained_state": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "verification": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        }
+      }
     }
   },
   "required": [

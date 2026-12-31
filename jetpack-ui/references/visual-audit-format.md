@@ -1,4 +1,4 @@
-# Portable visual audit report format (1.0)
+# Portable visual audit report format (1 and 2)
 
 See `../schemas/visual-audit.schema.json` and `../examples/visual-audit.json`. The optional Python validator uses only the standard library and never analyzes images or Kotlin. Agent must gather and verify evidence separately. Run from skill root:
 
@@ -17,3 +17,5 @@ Criteria use the fixed seven IDs/weights in the schema. Status is `RATED`, `NOT_
 Findings require stable ID, severity (`critical`, `high`, `medium`, `low`), status (`observed`, `suspected`, `resolved`), location, evidence, impact, fix and verification. `resolved` requires actual recheck evidence; suspected critical blocks readiness until resolved or ruled out. High unresolved findings are conservatively held for review in the automated summary, even if an owner may separately accept an exception. No automatic acceptance of an exception.
 
 Score is the sum of weight × rating / 4 divided by rated weight, expressed as a percentage. Coverage is rated weight divided by applicable weight, also expressed as a percentage. Rounding occurs only for display. Readiness is a **report-based** status: BLOCKED for failed gates or unresolved critical findings, INCOMPLETE for pending checks, unrated applicable criteria or unresolved high findings, otherwise REVIEW_COMPLETE. It never certifies the software. No image comparison or actual runtime test is performed by this script.
+
+For an open identity review use integer version 2. The [unreviewed example](../examples/visual-audit-open.json) is intentionally incomplete. Add `gates.identity` using the same fields as the visual gate. It is required, never NA, and a PASS requires basis `render`. Identify the screen, state, relative capture and the recognizable action or consequence. Use NOT_RUN with basis none for missing evidence. The score cannot compensate for a failed gate. Version 1 remains for ordinary audits and fixed layouts. For an independent rendered comparison also use the [1.2 specialist record](multi-agent-architecture.md).

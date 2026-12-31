@@ -24,9 +24,9 @@
     }
   },
   "signature": [
-    "Align all transaction values on one edge.",
-    "Use spacing before borders.",
-    "Reserve accent for primary actions and explicitly labeled states."
+    "A selected period brackets the matching records and their total.",
+    "Keep the date and amount aligned to the selection when opening a record.",
+    "Restore the same period and row when leaving detail."
   ],
   "decisions": {
     "composition": {

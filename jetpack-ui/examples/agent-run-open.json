@@ -1,0 +1,77 @@
+{
+  "version": "1.2",
+  "task_id": "explorer-demo",
+  "scope": "redesign",
+  "execution_mode": "sequential",
+  "review_snapshot": "example-input-replace-with-the-actual-revision",
+  "dna_fingerprint": null,
+  "required_gates": [
+    "scope",
+    "design",
+    "build",
+    "material_free",
+    "visual",
+    "identity",
+    "accessibility",
+    "interaction",
+    "motion"
+  ],
+  "reports": [],
+  "final_gates": [
+    {
+      "id": "scope",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "design",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "build",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "material_free",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "visual",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "identity",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "accessibility",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "interaction",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "motion",
+      "status": "NOT_RUN",
+      "evidence": []
+    }
+  ],
+  "composition": {
+    "intent": "open",
+    "basis": "Rework how the selected time interval relates to an entry detail. Keep the existing accounting rules.",
+    "targets": [
+      "overview / selected interval",
+      "detail / selected entry"
+    ],
+    "observations": []
+  },
+  "blockers": []
+}

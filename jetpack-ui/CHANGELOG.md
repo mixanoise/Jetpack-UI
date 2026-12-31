@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased · product identity 2026-12-31.3
+
+- Separate product rules from each screen's application. Require independent visual evidence in an open redesign, including projects without a DNA fingerprint.
+- Compare structures and the related decision before implementation. Check the risky region early, including material rendering and lost information.
+- Route complex work by actual objects, comparison data, usable size, type scale and scroll ownership. Keep review available for locked layouts.
+- Add version 1.2 agent records with scoped PNG verification and a version 2 identity gate for visual reports. Preserve the previous formats for their original purpose.
+- Handle quoted Gradle project paths. Verify that a test clock uses the intended motion scale and that the capture includes real layer effects.
+- Match independent evidence across gates on large projects, reject duplicate images for different visual claims and preserve explicit motion reviews on small tasks.
+- Check for transient false readings with `--expect atomic`. Verify early return input, interrupted navigation and large-type persistence errors.
+- Distinguish motion planning from a separate post-render review. A review for a locked implementation leaves writing with its owner. Exercise incoming hidden controls, rapid return, stable hit areas and slow reversal.
+
 ## Unreleased · interaction review 2026-12-31.2
 
 - Distinguish a still capture from an interactive build. Include motion design by default on substantial interactive work and support explicit static routing.

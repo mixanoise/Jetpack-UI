@@ -22,6 +22,19 @@ class GuardTests(unittest.TestCase):
         self.assertEqual(r['status'], expected, r)
         return r
     def test_clean(self): self.check()
+    def test_project_paths(self):
+        for path in (":", ":core", "':core'", '":feature:maps-ui"', "':lib:n2' (*)"):
+            with self.subTest(path=path):
+                self.put('runtime.txt', '+--- project '+path)
+                self.check()
+    def test_damaged_project_path(self):
+        for path in ("'core'", "':core", '":core\'', "':core'junk", "'::bad'", ":bad:", "':ui' FAILED"):
+            with self.subTest(path=path):
+                self.put('runtime.txt', '+--- project '+path)
+                self.check('incomplete')
+    def test_quoted_module_cannot_hide_material(self):
+        self.put('runtime.txt', "+--- project ':core'\n|    \\--- androidx.compose.material3:material3:1.0")
+        self.check('findings')
     def test_no_report(self): self.check('incomplete', [])
     def test_material2_import(self):
         self.put('App.kt','import androidx.compose.material.Button'); self.check('findings')

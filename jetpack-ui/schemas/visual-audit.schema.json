@@ -5,7 +5,10 @@
   "properties": {
     "version": {
       "type": "integer",
-      "const": 1
+      "enum": [
+        1,
+        2
+      ]
     },
     "scope": {
       "enum": [
@@ -160,6 +163,9 @@
           "$ref": "#/$defs/gate"
         },
         "material_free": {
+          "$ref": "#/$defs/gate"
+        },
+        "identity": {
           "$ref": "#/$defs/gate"
         }
       },
@@ -706,6 +712,60 @@
                   }
                 }
               }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "version": {
+            "const": 2
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gates": {
+            "required": [
+              "identity"
+            ],
+            "properties": {
+              "identity": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "PASS"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "basis": {
+                      "const": "render"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "gates": {
+            "not": {
+              "required": [
+                "identity"
+              ]
             }
           }
         }

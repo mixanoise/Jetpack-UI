@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "scope": "build",
+  "subject": "Unreviewed transaction explorer",
+  "context": {
+    "screen_state": "overview / selected interval",
+    "viewport": "unknown",
+    "theme": "light",
+    "font_scale": "unknown",
+    "locale": "en",
+    "fixture": "sample account",
+    "renderer": "none",
+    "density": "unknown",
+    "insets": "unknown",
+    "keyboard": "unknown",
+    "revision": "unknown",
+    "input_mode": "unknown",
+    "screen_class": "unknown",
+    "direction": "unknown",
+    "capture_method": "unknown"
+  },
+  "criteria": {
+    "aesthetics": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No UI evidence collected yet."
+    },
+    "usability": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No UI evidence collected yet."
+    },
+    "hierarchy": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No UI evidence collected yet."
+    },
+    "system": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No UI evidence collected yet."
+    },
+    "engineering": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No UI evidence collected yet."
+    },
+    "brief_fit": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No UI evidence collected yet."
+    },
+    "accessibility": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No UI evidence collected yet."
+    }
+  },
+  "gates": {
+    "visual": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    },
+    "ux": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    },
+    "accessibility": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    },
+    "build": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    },
+    "material_free": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    },
+    "identity": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "Before review, render the selection and related entry detail, then test preservation of the selected context."
+    }
+  },
+  "findings": []
+}

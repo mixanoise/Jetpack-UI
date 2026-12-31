@@ -48,7 +48,9 @@ class DispatchTests(unittest.TestCase):
         self.assertFalse(p["spawned"])
         self.assertEqual(p["phases"],[["art-director","ux-architect"],["ui-designer"],
                                       ["motion-designer"],["compose-engineer"],
-                                      ["visual-critic","accessibility-expert","performance-expert"]])
+                                      ["visual-critic","accessibility-expert","performance-expert"],
+                                      ["motion-designer"]])
+        self.assertEqual(p["review_starts_at_phase"],5)
 
     def test_design_only_never_assigns_writer(self):
         self.assertNotIn("compose-engineer",sum(dispatch.plan("design")["phases"],[]))

@@ -13,7 +13,7 @@ Start with an existing project convention. Otherwise use one repeated, useful fo
 | Tap or hold | Outer target and readable label | Local depth, tone, inset edge or immediate focus | A scroll, release outside or cancellation clears contact and commits nothing |
 | Choose a segment or radio | Label columns and next target | One marker or track moves to measured bounds, selection and dependent values update together | A second choice retargets from the current position. Selecting the same value has no extra effect |
 | Edit a field | Caret, label, text selection, room for help | Stable focus outline, inline validation at a sensible point, keyboard action | Preserve input through errors and IME changes. Avoid shaking text and vibrating on every character |
-| Adjust a number | Both hit centers and unit | Show the new number immediately. Move the changed glyph or mark briefly in the input direction if useful | Rapid steps all count within limits. Keep 9 → 10, 99 → 100 and RTL reachable. Never read stale state from an old lambda |
+| Adjust a number | Both hit centers and unit | Present the new reading as a unit. A separate marker may move while the value stays legible | Rapid steps all count within limits. Keep 9 → 10, 99 → 100 and RTL reachable. Never read stale state from an old lambda |
 | Commit or submit | Point of regard and current data | A clear, persistent outcome, optionally shaped from the object just acted on | One accepted action, one result. Real pending and failure only. Recover or undo where appropriate |
 | Open and go Back | Origin, previous selection and scroll | A short spatial link or change of emphasis helps orientation | Preserve system Back. A reversal during entry must not leave two actionable trees |
 
@@ -64,11 +64,22 @@ For a server operation treat acceptance, success and failure separately. Provide
 
 ## Check the frames between screenshots
 
+For a speed, total, quantity or other actionable number, never show a hybrid of two readings. Render the whole current number and sign in one layout pass. Rolling independent digits can briefly turn 99 → 100 into 199. Avoid a crossfade between different labels in the same area. Use motion for the associated indicator, selected object or spatial relationship. Compare real pixels and the semantic value on 9 ↔ 10, 99 ↔ 100, missing ↔ available and estimated ↔ measured, where applicable. Include label changes, RTL and large text. A changing region can be wrong even when its endpoints pass.
+
+During navigation, ensure only one set of controls owns input. Tap again the moment the destination appears ready. A nearly settled spring can keep a hidden overlay intercepting touch. Test a replacement control, an interrupted close, an invalid action after loss of access, and a failed write below the fold. Keep the error near its source, visible and announced.
+
 At each stage examine the exact region that moves and its neighbors. Trace the path of a sliding outline across the text. Fade or mask intersecting strokes while preserving a clear selected state. Reveal secondary copy once its whole line fits. Keep a single visible selected marker while the next check draws. Avoid cropping content against a moving inner edge. Inspect reverse transitions separately. A shared photo must not cover an already interactive tab or focus ring. Try to operate that tab while the photo returns. Maintain contrast throughout the usable portion of the transition.
 
 When the focused control is replaced, move keyboard focus to a logical next action only when appropriate. Do not steal focus during touch or restoration. Ensure a direct visit to the confirmation communicates what changed, how many, and the current result. Keep step actions separate and avoid a chain of duplicate accessibility announcements.
 
 Use the motion catalogue for concrete mechanics. MOT-001 covers contact, MOT-003 through MOT-005 cover markers, MOT-008 handles counts, MOT-009 covers replacement, MOT-023 through MOT-025 cover navigation and measured tabs, MOT-029 covers success and MOT-030 covers motion reduction. Choose the relevant cases and run their checks.
+
+## Where successful end states can hide a failure
+
+- For replacement, fade, drawer and sheet transitions, pause immediately before the incoming command becomes visible. Try a coordinate tap where the hidden control would be. Check the active accessibility tree and keyboard focus. Raw unmerged descendants alone cannot establish that input is possible.
+- On return, try a real pointer tap at the first moment a control looks usable. A semantics action bypasses hit testing. Verify its effect once, then reverse the gesture slowly across the boundary and check both focus and wasted work. Sample the frame and the actual event against the same test clock.
+- Record the bounds of a fixed action during normal, longest, missing and estimated readings, including a line wrap at large text. A previous centre outside the new target is a reachability problem even when every individual target meets the size minimum.
+- If a switch makes values hypothetical, retain useful comparison and explicitly label the condition in both the rendered and spoken UI. Check it after a failed write or a quick change of mind.
 
 ## Evidence for the primary path
 

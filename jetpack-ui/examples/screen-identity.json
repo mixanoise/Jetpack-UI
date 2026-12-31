@@ -14,9 +14,9 @@
     }
   },
   "signature": [
-    "Align all transaction values on one edge.",
-    "Use spacing before borders.",
-    "Reserve accent for primary actions and explicitly labeled states."
+    "A selected period brackets the matching records and their total.",
+    "Keep the date and amount aligned to the selection when opening a record.",
+    "Restore the same period and row when leaving detail."
   ],
   "decisions": {
     "composition": {
@@ -72,5 +72,12 @@
   ],
   "token_overrides": {},
   "exceptions": [],
-  "verification": "NOT_RUN"
+  "verification": "NOT_RUN",
+  "application": {
+    "rule": "A selected period brackets the matching records and their total.",
+    "subject": "Spending timeline and ledger",
+    "interaction": "Move either boundary to filter the entries and their subtotal together.",
+    "retained_state": "Period endpoints and selected entry",
+    "verification": "Change a date, inspect a matching item, go back and compare both date boundaries and the subtotal."
+  }
 }

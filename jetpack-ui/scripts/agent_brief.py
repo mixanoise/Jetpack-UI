@@ -25,27 +25,34 @@ def instructions(role):
             "\nUse the relevant sections of the supplied skill, starting with "+refs+
             ".\nEligible gates - "+", ".join(r["gates"])+". "+OUTPUT)
 
-def plan(scope, *, open_layout=True, motion=None, performance=False, small=False, sequential=False):
+def plan(scope, *, open_layout=True, motion=None, performance=False, small=False, sequential=False, review=False):
     """Suggested dependencies for substantial work. Only the parent actually delegates."""
     if scope not in SCOPES:
         raise ValueError("Unknown scope")
+    explicit_motion = motion is True
     if motion is None:
         motion = scope in ("design", "build", "redesign")
     phases=[]
-    if sequential or small or (scope!="audit" and not open_layout):
+    direct = small or (scope != "audit" and not open_layout)
+    if sequential or (direct and not (review or performance or explicit_motion)):
         return {"owner":"orchestrator","scope":scope,"phases":phases,"spawned":False,
                 "review":"sequential" if sequential else "direct"}
-    if scope!="audit" and open_layout:
+    if scope!="audit" and not direct:
         phases += [["art-director","ux-architect"],["ui-designer"]]
-    if motion and scope!="audit":
+    if motion and scope!="audit" and not direct:
         phases.append(["motion-designer"])
-    if scope in ("build","redesign"):
+    if scope in ("build","redesign") and not direct:
         phases.append(["compose-engineer"])
     reviewers=["visual-critic","accessibility-expert"]
     if performance: reviewers.append("performance-expert")
-    if motion and scope=="audit": reviewers.append("motion-designer")
+    # A plan for a transition is not evidence of the actual intermediate frames.
+    if motion and (explicit_motion or review or not direct) and (scope != "design" or direct):
+        reviewers.append("motion-designer")
+    review_phase = len(phases) + 1
     phases.extend([reviewers[j:j+3] for j in range(0,len(reviewers),3)])
-    return {"owner":"orchestrator","scope":scope,"phases":phases,"spawned":False}
+    return {"owner":"orchestrator","scope":scope,"phases":phases,"spawned":False,
+            "identity_review": scope != "audit" and open_layout and not small,
+            "review_starts_at_phase": review_phase, "independent_review_requested": review}
 
 def handoff(role, scope, task, snapshot, inputs, writes=()):
     if scope not in SCOPES or role not in ROLES:
@@ -100,6 +107,7 @@ def main():
                       help="Brief requires still-only UI. A screenshot of runnable UI alone does not imply this.")
     pp.set_defaults(motion=None)
     pp.add_argument("--performance",action="store_true")
+    pp.add_argument("--review",action="store_true",help="Request reviewers even for a locked layout or direct fix")
     hh=sub.add_parser("handoff")
     hh.add_argument("role",choices=sorted(ROLES))
     hh.add_argument("--scope",choices=SCOPES,required=True)
@@ -110,7 +118,7 @@ def main():
     sub.add_parser("check")
     args=parser.parse_args()
     if args.cmd=="plan":
-        print(json.dumps(plan(args.scope,open_layout=not args.fixed,motion=args.motion,performance=args.performance,small=args.small,sequential=args.sequential),indent=2))
+        print(json.dumps(plan(args.scope,open_layout=not args.fixed,motion=args.motion,performance=args.performance,small=args.small,sequential=args.sequential,review=args.review),indent=2))
     elif args.cmd=="check":
         issues=check()
         print(json.dumps({"status":"FAIL" if issues else "CHECKED","issues":issues,"roles":len(ROLES),"spawned":False}))

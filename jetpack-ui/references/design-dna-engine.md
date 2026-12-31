@@ -61,3 +61,7 @@ pairs only. Render and Android checks remain NOT_RUN.
 ## Identity across multiple screens
 
 Store reusable decisions about typography, hierarchy, interaction and recognizable product details. Place the specific order of modules in the individual screen specification. Two screens can serve different decisions with different geometry while preserving identity. A new pattern is reviewable. An undocumented change to a protected decision is a conflict. Revisions are integers from 1 through 99999999, matching the eight-digit registry format. The comparison command returns 0 for MATCH, 1 for conflict or invalid data, and 2 for REVIEW_REQUIRED. Validation of a draft alone is a structural check.
+
+## Shared rule and local expression
+
+Keep identity decisions small and product-specific. A screen can add an optional `application` object, as in the screen-identity example. Quote one exact shared signature rule in `rule`, then describe `subject`, `interaction`, `retained_state` and the planned `verification`. The overview could mark a time range and its corresponding records. A detail page can carry the same date marker into the selected item and restore the source interval. It can have a different structure. Check the actual relationship in both renders, including a negative case in which the visual tokens match but the selected interval was lost. The application note never certifies that test, changes tokens or grants an exception. A real change to a shared decision still requires review.

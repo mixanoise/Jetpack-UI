@@ -78,7 +78,14 @@ def validate(profile, contract, tokens):
 @art.library_snapshot()
 def compare(profile, screen, contract, tokens):
     checked = validate(profile, contract, tokens)
-    art.fields(screen, SCREEN_FIELDS, "screen")
+    # Screen-specific expressions are additive. Rewriting a shared decision is still a deviation.
+    art.fields(screen, SCREEN_FIELDS | ({"application"} if isinstance(screen, dict) and "application" in screen else set()), "screen")
+    if "application" in screen:
+        expression = screen["application"]
+        art.fields(expression, {"rule", "subject", "interaction", "retained_state", "verification"}, "screen application")
+        for key, value in expression.items():
+            art.nonempty(value, key)
+        require(expression["rule"] in profile["signature"], "application must cite a shared rule")
     require(screen["version"] == "1.0", "unsupported screen version")
     slug(screen["screen_id"])
     slug(screen["product_id"])
