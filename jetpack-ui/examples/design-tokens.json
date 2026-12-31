@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.0",
+  "package": "io.github.mixanoise.jetpackui.designsystem",
+  "colors": {
+    "light": {
+      "primary": "#245C3E",
+      "onPrimary": "#FFFFFF",
+      "primaryContainer": "#C2EBD0",
+      "onPrimaryContainer": "#123D27",
+      "secondary": "#465D4F",
+      "onSecondary": "#FFFFFF",
+      "secondaryContainer": "#DCE9DF",
+      "onSecondaryContainer": "#25392D",
+      "tertiary": "#73521A",
+      "onTertiary": "#FFFFFF",
+      "tertiaryContainer": "#FBE3B6",
+      "onTertiaryContainer": "#382701",
+      "error": "#A22A26",
+      "onError": "#FFFFFF",
+      "errorContainer": "#FFDAD6",
+      "onErrorContainer": "#580F0B",
+      "background": "#F6FAF7",
+      "onBackground": "#17231B",
+      "surface": "#F6FAF7",
+      "onSurface": "#17231B",
+      "surfaceVariant": "#DFE9E1",
+      "onSurfaceVariant": "#39483E",
+      "outline": "#65776A",
+      "outlineVariant": "#B5C4B8",
+      "inverseSurface": "#26332A",
+      "inverseOnSurface": "#EEF5EF",
+      "inversePrimary": "#9FD7B5",
+      "surfaceTint": "#245C3E",
+      "scrim": "#000000",
+      "surfaceDim": "#D8E2DA",
+      "surfaceBright": "#FFFFFF",
+      "surfaceContainerLowest": "#FFFFFF",
+      "surfaceContainerLow": "#F0F5F1",
+      "surfaceContainer": "#E8EFEA",
+      "surfaceContainerHigh": "#E0E9E2",
+      "surfaceContainerHighest": "#D8E2DA",
+      "success": "#245C3E",
+      "onSuccess": "#FFFFFF",
+      "successContainer": "#C2EBD0",
+      "onSuccessContainer": "#123D27",
+      "warning": "#73521A",
+      "onWarning": "#FFFFFF",
+      "warningContainer": "#FBE3B6",
+      "onWarningContainer": "#382701"
+    },
+    "dark": {
+      "primary": "#9FD7B5",
+      "onPrimary": "#103724",
+      "primaryContainer": "#204D36",
+      "onPrimaryContainer": "#C2F3D2",
+      "secondary": "#BCCDC2",
+      "onSecondary": "#25382D",
+      "secondaryContainer": "#35483C",
+      "onSecondaryContainer": "#D8EBDE",
+      "tertiary": "#E8C38A",
+      "onTertiary": "#362804",
+      "tertiaryContainer": "#59441F",
+      "onTertiaryContainer": "#FFE4B0",
+      "error": "#FFB4AB",
+      "onError": "#530E0B",
+      "errorContainer": "#6E2420",
+      "onErrorContainer": "#FFDAD6",
+      "background": "#121714",
+      "onBackground": "#E4ECE6",
+      "surface": "#121714",
+      "onSurface": "#E4ECE6",
+      "surfaceVariant": "#35433A",
+      "onSurfaceVariant": "#C9D7CC",
+      "outline": "#A0AEA4",
+      "outlineVariant": "#56635A",
+      "inverseSurface": "#E4ECE6",
+      "inverseOnSurface": "#26332A",
+      "inversePrimary": "#245C3E",
+      "surfaceTint": "#9FD7B5",
+      "scrim": "#000000",
+      "surfaceDim": "#101512",
+      "surfaceBright": "#333D36",
+      "surfaceContainerLowest": "#101512",
+      "surfaceContainerLow": "#181E1A",
+      "surfaceContainer": "#1D241F",
+      "surfaceContainerHigh": "#28312B",
+      "surfaceContainerHighest": "#333D36",
+      "success": "#9FD7B5",
+      "onSuccess": "#103724",
+      "successContainer": "#204D36",
+      "onSuccessContainer": "#C2F3D2",
+      "warning": "#E8C38A",
+      "onWarning": "#362804",
+      "warningContainer": "#59441F",
+      "onWarningContainer": "#FFE4B0"
+    }
+  },
+  "typography": {
+    "displayLarge": {
+      "sizeSp": 57,
+      "lineHeightSp": 64,
+      "weight": 400,
+      "letterSpacingSp": -0.25
+    },
+    "displayMedium": {
+      "sizeSp": 45,
+      "lineHeightSp": 52,
+      "weight": 400,
+      "letterSpacingSp": 0
+    },
+    "displaySmall": {
+      "sizeSp": 36,
+      "lineHeightSp": 44,
+      "weight": 400,
+      "letterSpacingSp": 0
+    },
+    "headlineLarge": {
+      "sizeSp": 32,
+      "lineHeightSp": 40,
+      "weight": 400,
+      "letterSpacingSp": 0
+    },
+    "headlineMedium": {
+      "sizeSp": 28,
+      "lineHeightSp": 36,
+      "weight": 400,
+      "letterSpacingSp": 0
+    },
+    "headlineSmall": {
+      "sizeSp": 24,
+      "lineHeightSp": 32,
+      "weight": 400,
+      "letterSpacingSp": 0
+    },
+    "titleLarge": {
+      "sizeSp": 22,
+      "lineHeightSp": 28,
+      "weight": 500,
+      "letterSpacingSp": 0
+    },
+    "titleMedium": {
+      "sizeSp": 16,
+      "lineHeightSp": 24,
+      "weight": 500,
+      "letterSpacingSp": 0.15
+    },
+    "titleSmall": {
+      "sizeSp": 14,
+      "lineHeightSp": 20,
+      "weight": 500,
+      "letterSpacingSp": 0.1
+    },
+    "bodyLarge": {
+      "sizeSp": 16,
+      "lineHeightSp": 24,
+      "weight": 400,
+      "letterSpacingSp": 0.5
+    },
+    "bodyMedium": {
+      "sizeSp": 14,
+      "lineHeightSp": 20,
+      "weight": 400,
+      "letterSpacingSp": 0.25
+    },
+    "bodySmall": {
+      "sizeSp": 12,
+      "lineHeightSp": 16,
+      "weight": 400,
+      "letterSpacingSp": 0.4
+    },
+    "labelLarge": {
+      "sizeSp": 14,
+      "lineHeightSp": 20,
+      "weight": 500,
+      "letterSpacingSp": 0.1
+    },
+    "labelMedium": {
+      "sizeSp": 12,
+      "lineHeightSp": 16,
+      "weight": 500,
+      "letterSpacingSp": 0.5
+    },
+    "labelSmall": {
+      "sizeSp": 11,
+      "lineHeightSp": 16,
+      "weight": 500,
+      "letterSpacingSp": 0.5
+    }
+  },
+  "spacing": {
+    "none": 0,
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "xxl": 32,
+    "screenGap": 16,
+    "touchTarget": 48
+  },
+  "shapes": {
+    "extraSmall": 4,
+    "small": 8,
+    "medium": 12,
+    "large": 20,
+    "extraLarge": 28
+  },
+  "elevation": {
+    "none": 0,
+    "low": 1,
+    "medium": 3,
+    "high": 6
+  },
+  "motion": {
+    "instant": 0,
+    "fast": 120,
+    "normal": 240,
+    "slow": 400
+  }
+}

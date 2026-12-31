@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "scope": "build",
+  "subject": "Illustrative profile edit spec (not an actual audit)",
+  "context": {
+    "screen_state": "profile/edit",
+    "viewport": "unknown",
+    "theme": "light",
+    "font_scale": "unknown",
+    "locale": "en",
+    "fixture": "sample profile",
+    "renderer": "none"
+  },
+  "criteria": {
+    "aesthetics": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No actual UI evidence supplied."
+    },
+    "usability": {
+      "status": "RATED",
+      "rating": 2,
+      "basis": "spec",
+      "evidence": "Illustrative brief specifies save and cancel but not retry."
+    },
+    "hierarchy": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No actual UI evidence supplied."
+    },
+    "system": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No actual UI evidence supplied."
+    },
+    "engineering": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No actual UI evidence supplied."
+    },
+    "brief_fit": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No actual UI evidence supplied."
+    },
+    "accessibility": {
+      "status": "NOT_RUN",
+      "rating": null,
+      "basis": "none",
+      "evidence": "No actual UI evidence supplied."
+    }
+  },
+  "gates": {
+    "visual": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    },
+    "ux": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    },
+    "accessibility": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    },
+    "build": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    },
+    "material_free": {
+      "status": "NOT_RUN",
+      "basis": "none",
+      "evidence": "No application or runtime evidence supplied."
+    }
+  },
+  "findings": [
+    {
+      "id": "VC-001",
+      "severity": "high",
+      "status": "suspected",
+      "location": "Profile/save",
+      "evidence": "Illustrative brief omits network error recovery; implementation not inspected.",
+      "impact": "User may be unable to retry.",
+      "fix": "Define retry and preserve draft on failure.",
+      "verification": "Simulate failed save, then retry and verify draft is preserved."
+    }
+  ]
+}

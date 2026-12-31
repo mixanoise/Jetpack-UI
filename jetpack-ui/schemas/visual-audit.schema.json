@@ -1,0 +1,675 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Visual audit report",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "scope": {
+      "enum": [
+        "design",
+        "build"
+      ]
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "context": {
+      "type": "object",
+      "properties": {
+        "screen_state": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "viewport": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "theme": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "font_scale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "locale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "fixture": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "renderer": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "screen_state",
+        "viewport",
+        "theme",
+        "font_scale",
+        "locale",
+        "fixture",
+        "renderer"
+      ],
+      "additionalProperties": false
+    },
+    "criteria": {
+      "type": "object",
+      "properties": {
+        "aesthetics": {
+          "$ref": "#/$defs/criterion"
+        },
+        "usability": {
+          "$ref": "#/$defs/criterion"
+        },
+        "hierarchy": {
+          "$ref": "#/$defs/criterion"
+        },
+        "system": {
+          "$ref": "#/$defs/criterion"
+        },
+        "engineering": {
+          "$ref": "#/$defs/criterion"
+        },
+        "brief_fit": {
+          "$ref": "#/$defs/criterion"
+        },
+        "accessibility": {
+          "$ref": "#/$defs/criterion"
+        }
+      },
+      "required": [
+        "aesthetics",
+        "usability",
+        "hierarchy",
+        "system",
+        "engineering",
+        "brief_fit",
+        "accessibility"
+      ],
+      "additionalProperties": false
+    },
+    "gates": {
+      "type": "object",
+      "properties": {
+        "visual": {
+          "$ref": "#/$defs/gate"
+        },
+        "ux": {
+          "$ref": "#/$defs/gate"
+        },
+        "accessibility": {
+          "$ref": "#/$defs/gate"
+        },
+        "build": {
+          "$ref": "#/$defs/gate"
+        },
+        "material_free": {
+          "$ref": "#/$defs/gate"
+        }
+      },
+      "required": [
+        "visual",
+        "ux",
+        "accessibility",
+        "build",
+        "material_free"
+      ],
+      "additionalProperties": false
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "impact": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "fix": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "verification": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "severity": {
+            "enum": [
+              "critical",
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "status": {
+            "enum": [
+              "observed",
+              "suspected",
+              "resolved"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "location",
+          "evidence",
+          "impact",
+          "fix",
+          "verification",
+          "severity",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "version",
+    "scope",
+    "subject",
+    "context",
+    "criteria",
+    "gates",
+    "findings"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "criterion": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "RATED",
+            "NOT_RUN",
+            "NA"
+          ]
+        },
+        "rating": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 4
+        },
+        "basis": {
+          "enum": [
+            "spec",
+            "static",
+            "render",
+            "test",
+            "none"
+          ]
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "status",
+        "rating",
+        "basis",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "RATED"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "rating": {
+                "type": "integer"
+              },
+              "basis": {
+                "enum": [
+                  "spec",
+                  "static",
+                  "render",
+                  "test"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "rating": {
+                "type": "null"
+              },
+              "basis": {
+                "const": "none"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "gate": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "NOT_RUN",
+            "NA"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "spec",
+            "static",
+            "render",
+            "test",
+            "none"
+          ]
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "status",
+        "basis",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "PASS",
+                  "FAIL"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "basis": {
+                "enum": [
+                  "spec",
+                  "static",
+                  "render",
+                  "test"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "basis": {
+                "const": "none"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "scope": {
+            "const": "design"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "criteria": {
+            "properties": {
+              "aesthetics": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "usability": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "hierarchy": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "system": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "brief_fit": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "accessibility": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "gates": {
+            "properties": {
+              "visual": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "ux": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "accessibility": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "build": {
+                "properties": {
+                  "status": {
+                    "const": "NA"
+                  }
+                }
+              },
+              "material_free": {
+                "properties": {
+                  "status": {
+                    "const": "NA"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "scope": {
+            "const": "build"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "criteria": {
+            "properties": {
+              "aesthetics": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "usability": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "hierarchy": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "system": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "engineering": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "brief_fit": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              },
+              "accessibility": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "gates": {
+            "properties": {
+              "visual": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "PASS"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "basis": {
+                      "enum": [
+                        "render",
+                        "test"
+                      ]
+                    }
+                  }
+                }
+              },
+              "ux": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "PASS"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "basis": {
+                      "const": "test"
+                    }
+                  }
+                }
+              },
+              "accessibility": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "PASS"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "basis": {
+                      "const": "test"
+                    }
+                  }
+                }
+              },
+              "build": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "PASS"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "basis": {
+                      "const": "test"
+                    }
+                  }
+                }
+              },
+              "material_free": {
+                "properties": {
+                  "status": {
+                    "not": {
+                      "const": "NA"
+                    }
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "PASS"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "basis": {
+                      "const": "test"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

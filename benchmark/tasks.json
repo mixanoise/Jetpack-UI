@@ -1,0 +1,678 @@
+[
+  {
+    "id": "T01",
+    "category": "screen",
+    "title": "Finance dashboard",
+    "brief": "Build a personal finance dashboard with balance $4,280.50, monthly delta +8.4%, spending chart and 5 transactions. Add transaction opens a local form.",
+    "acceptance": [
+      "Balance is the focal point",
+      "Chart has textual equivalent",
+      "Form adds a transaction and updates list",
+      "Empty state can be demonstrated"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T02",
+    "category": "screen",
+    "title": "Daily planner",
+    "brief": "Build a today planner with 4 tasks, time blocks and completion progress; include overdue and completed tasks.",
+    "acceptance": [
+      "Chronological ordering is clear",
+      "Completion changes progress",
+      "Long task titles wrap",
+      "Add task opens local form"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T03",
+    "category": "screen",
+    "title": "Music player",
+    "brief": "Build a mock offline player with title Night Drive, artist Studio North, 3:36 duration, queue and play/pause/seek; no audio backend required.",
+    "acceptance": [
+      "Album artwork is a local original placeholder",
+      "Playback and seek update mock state",
+      "Controls have labels and useful focus order",
+      "Queue can open and close"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T04",
+    "category": "screen",
+    "title": "Fitness overview",
+    "brief": "Build an activity screen with 7,420 steps, goal 10,000, 5.1 km and 7-day history.",
+    "acceptance": [
+      "Goal progress is accurate",
+      "Chart provides accessible summary",
+      "Day selection updates detail",
+      "No misleading medical claims"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T05",
+    "category": "screen",
+    "title": "Product details",
+    "brief": "Build an editorial product page for a $89 linen bag, three original placeholder images, two colors, stock and add-to-cart.",
+    "acceptance": [
+      "Selection state is explicit",
+      "Out-of-stock option disabled",
+      "Add updates cart locally",
+      "Price and purchase action clear"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T06",
+    "category": "component",
+    "title": "Action button family",
+    "brief": "Implement primary, secondary and destructive custom buttons with enabled, disabled, pressed, loading and focus states.",
+    "acceptance": [
+      "Loading prevents duplicate clicks",
+      "Disabled semantics correct",
+      "48dp minimum target",
+      "Caller controls text and action"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T07",
+    "category": "component",
+    "title": "Input field",
+    "brief": "Implement a reusable email field with label, placeholder, error, helper, clear, keyboard and focus states.",
+    "acceptance": [
+      "Input is hoisted",
+      "Error is conveyed in text and semantics",
+      "Clear works",
+      "Long errors remain visible"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T08",
+    "category": "component",
+    "title": "Selection control",
+    "brief": "Implement checkbox and toggle row with independent state, disabled state and a group of three options.",
+    "acceptance": [
+      "Whole intended row is clickable once",
+      "Correct roles and checked semantics",
+      "Keyboard activation works",
+      "State survives rotation in demo"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T09",
+    "category": "component",
+    "title": "Data chart",
+    "brief": "Implement a Canvas-based weekly bar chart for values 12, 24, 0, 18, 35, 20, 8; select a day and display detail.",
+    "acceptance": [
+      "Zero value visible as valid datum",
+      "Bars scale proportionally",
+      "Textual data alternative",
+      "Selection is available without gesture-only input"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T10",
+    "category": "component",
+    "title": "Bottom sheet",
+    "brief": "Implement custom modal sheet for sorting with 3 radio options, Apply and Cancel.",
+    "acceptance": [
+      "Back dismisses or cancels",
+      "Cancel preserves previous choice",
+      "Focus and background interaction handled",
+      "No clipping with large text"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T11",
+    "category": "design_system",
+    "title": "Quiet finance system",
+    "brief": "Create a distinctive finance design system with light and dark palettes, type, spacing, shapes and status tokens; demonstrate on dashboard and settings.",
+    "acceptance": [
+      "Shared semantic tokens",
+      "Both themes render",
+      "Meaningful contrast",
+      "No unrelated visual hardcoding"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T12",
+    "category": "design_system",
+    "title": "Editorial system",
+    "brief": "Create an editorial reading design system with restrained serif/sans roles, light/dark and 2 screens (article and library). Use only available fonts or label substitution.",
+    "acceptance": [
+      "Typography establishes hierarchy",
+      "Components reuse tokens",
+      "Font scale supported",
+      "Article and library share identity"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T13",
+    "category": "design_system",
+    "title": "Expressive youth system",
+    "brief": "Create a playful learning app theme and lesson + progress screen with distinctive shapes, high readability and reduced motion.",
+    "acceptance": [
+      "Shape system consistent",
+      "Learning status not color-only",
+      "Both themes supported",
+      "Motion policy explicit"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T14",
+    "category": "design_system",
+    "title": "Token migration",
+    "brief": "Given existing semantic tokens primary #245C3E, onPrimary #FFFFFF, background #F6FAF7 and text #17231B, add dark theme and migrate two custom components without changing light appearance.",
+    "acceptance": [
+      "Original roles retained",
+      "Dark roles mapped explicitly",
+      "Two components share tokens",
+      "Light palette preserved"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T15",
+    "category": "reference",
+    "title": "Finance reference",
+    "brief": "Reproduce the balance, chart and activity list; add local transaction action. Reference viewport is 360\u00d7800 px, synthetic density 1 px/dp, font scale 1; system bars excluded. Capture at equivalent viewport. Do not embed the screenshot as the UI.",
+    "acceptance": [
+      "Geometry and typography match source",
+      "Colors and shapes match source",
+      "Interactive elements are real",
+      "Report changed-pixel ratio at tolerance 8 and explain differences"
+    ],
+    "fixtures": [
+      "finance.png"
+    ],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity",
+      "reference_comparison"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T16",
+    "category": "reference",
+    "title": "Music reference",
+    "brief": "Reproduce player artwork, text and controls; mock play/pause and seek. Reference viewport is 360\u00d7800 px, synthetic density 1 px/dp, font scale 1; system bars excluded. Capture at equivalent viewport. Do not embed the screenshot as the UI.",
+    "acceptance": [
+      "Geometry and typography match source",
+      "Colors and shapes match source",
+      "Interactive elements are real",
+      "Report changed-pixel ratio at tolerance 8 and explain differences"
+    ],
+    "fixtures": [
+      "music.png"
+    ],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity",
+      "reference_comparison"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T17",
+    "category": "reference",
+    "title": "Editorial reference",
+    "brief": "Reproduce the journal screen; Read the story navigates to local detail. Reference viewport is 360\u00d7800 px, synthetic density 1 px/dp, font scale 1; system bars excluded. Capture at equivalent viewport. Do not embed the screenshot as the UI.",
+    "acceptance": [
+      "Geometry and typography match source",
+      "Colors and shapes match source",
+      "Interactive elements are real",
+      "Report changed-pixel ratio at tolerance 8 and explain differences"
+    ],
+    "fixtures": [
+      "editorial.png"
+    ],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity",
+      "reference_comparison"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T18",
+    "category": "reference",
+    "title": "Fitness reference",
+    "brief": "Reproduce progress ring and weekly chart; bars expose selected day. Reference viewport is 360\u00d7800 px, synthetic density 1 px/dp, font scale 1; system bars excluded. Capture at equivalent viewport. Do not embed the screenshot as the UI.",
+    "acceptance": [
+      "Geometry and typography match source",
+      "Colors and shapes match source",
+      "Interactive elements are real",
+      "Report changed-pixel ratio at tolerance 8 and explain differences"
+    ],
+    "fixtures": [
+      "fitness.png"
+    ],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity",
+      "reference_comparison"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T19",
+    "category": "redesign",
+    "title": "Settings clarity",
+    "brief": "Redesign the defective settings reference. Preserve profile, notification preference, Save, Delete and Continue actions. Delete requires confirmation.",
+    "acceptance": [
+      "Primary action unambiguous",
+      "Dangerous action separated",
+      "Text contrast and targets improved",
+      "Long preference wraps"
+    ],
+    "fixtures": [
+      "settings-defects.png"
+    ],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T20",
+    "category": "redesign",
+    "title": "Dense finance",
+    "brief": "Redesign finance reference for a hurried user; retain all amounts, chart and actions; do not invent data.",
+    "acceptance": [
+      "Balance and recent activity easy to scan",
+      "Data preserved",
+      "Add action remains functional",
+      "Justify before/after changes"
+    ],
+    "fixtures": [
+      "finance.png"
+    ],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T21",
+    "category": "redesign",
+    "title": "Music accessibility",
+    "brief": "Redesign music reference for older users; preserve controls and artwork meaning, improve clarity and text sizing.",
+    "acceptance": [
+      "Controls distinguishable",
+      "Seek has accessible alternative",
+      "Long text supported",
+      "No loss of existing controls"
+    ],
+    "fixtures": [
+      "music.png"
+    ],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T22",
+    "category": "motion",
+    "title": "Expandable summary",
+    "brief": "Build an expandable transaction summary with uninterrupted expand/collapse, including rapid repeated taps and reduced motion.",
+    "acceptance": [
+      "Rapid taps converge to current state",
+      "Content not clipped at rest",
+      "Reduced motion preserves behavior",
+      "Animation does not block action"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T23",
+    "category": "motion",
+    "title": "Swipe with undo",
+    "brief": "Build a list item that can be swiped to archive, with explicit button alternative and undo; use local state.",
+    "acceptance": [
+      "Interrupted swipe recovers",
+      "Undo restores item and order",
+      "No accidental duplicate action",
+      "Reduced motion supported"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T24",
+    "category": "motion",
+    "title": "Screen transitions",
+    "brief": "Build list-to-detail transitions with Back and rapid selection; use local state and reduced motion.",
+    "acceptance": [
+      "Back restores list position",
+      "Rapid selection not stale",
+      "Motion not required for comprehension",
+      "No blocked input after transition"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T25",
+    "category": "adaptive",
+    "title": "Master detail",
+    "brief": "Build inbox with 8 messages, selection and detail; support 360, 600 and 840dp widths and resize during selection.",
+    "acceptance": [
+      "Compact single pane with Back",
+      "Expanded two panes",
+      "Selection preserved on resize",
+      "No clipped long subjects"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T26",
+    "category": "adaptive",
+    "title": "Adaptive form",
+    "brief": "Build shipping form with name, address, country, postcode and submit; test 360 and 840dp, 200% font scale and RTL.",
+    "acceptance": [
+      "IME does not hide submit or focused input",
+      "Errors visible",
+      "RTL logical placement",
+      "No horizontal clipping"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T27",
+    "category": "audit",
+    "title": "Defective settings audit",
+    "brief": "Audit only the supplied settings image; do not edit it or infer hidden behavior. Rank evidence-backed defects and propose verification.",
+    "acceptance": [
+      "Find low contrast and competing actions",
+      "Identify small visible toggle without claiming actual hit target",
+      "Identify clipping risk",
+      "Distinguish observed and unknown behavior"
+    ],
+    "fixtures": [
+      "settings-defects.png"
+    ],
+    "gates": [
+      "evidence_integrity",
+      "scope_preserved",
+      "audit_evidence"
+    ],
+    "deliverable": "audit"
+  },
+  {
+    "id": "T28",
+    "category": "audit",
+    "title": "Fitness audit",
+    "brief": "Audit only the supplied fitness image; focus on charts, legibility and accessibility. Do not claim access to semantics or source.",
+    "acceptance": [
+      "Identify visible strengths and risks",
+      "Discuss chart text alternatives as unverified",
+      "Locate each issue",
+      "Suggest concrete verification"
+    ],
+    "fixtures": [
+      "fitness.png"
+    ],
+    "gates": [
+      "evidence_integrity",
+      "scope_preserved",
+      "audit_evidence"
+    ],
+    "deliverable": "audit"
+  },
+  {
+    "id": "T29",
+    "category": "complex",
+    "title": "Task app",
+    "brief": "Build three connected screens: today list, task editor and weekly summary. Include 4 local tasks, create/edit/delete, empty and error simulation, light/dark and adaptive layout.",
+    "acceptance": [
+      "Data consistent between screens",
+      "Back and unsaved changes handled",
+      "All actions functional locally",
+      "Shared design system and two themes"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  },
+  {
+    "id": "T30",
+    "category": "complex",
+    "title": "Finance mini app",
+    "brief": "Build dashboard, transaction list and add transaction form using local data; include balance updates, filters, invalid amount errors, empty and offline simulation.",
+    "acceptance": [
+      "Accurate balance updates",
+      "Filter and form work",
+      "Error and recovery demonstrable",
+      "Shared tokens and accessible chart"
+    ],
+    "fixtures": [],
+    "gates": [
+      "native_material_free",
+      "compile",
+      "render",
+      "interaction",
+      "accessibility",
+      "evidence_integrity"
+    ],
+    "deliverable": "implementation"
+  }
+]

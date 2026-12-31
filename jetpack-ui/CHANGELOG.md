@@ -1,0 +1,66 @@
+# Changelog
+
+## Repository integration
+
+Renamed to Jetpack-UI; skill identifier `jetpack-ui`, sample Kotlin package `io.github.mixanoise.jetpackui.designsystem`. Skill functionality remains at version 2.0.0.
+
+## 2.0.0 — Universal Release
+
+- Consolidates core instructions and task-specific progressive disclosure; preserves all earlier modules.
+- Adds installation routes, standalone fallback prompt, and package-level regression tests.
+- No live agent installation, Android compilation, rendered UI, or device performance claims.
+
+## 1.8.0 — Compose Engineering
+
+- Adds deeper state, effects, layout, Canvas, performance and test guidance; three Kotlin starters and an engineering checklist.
+- Adds conservative read-only Material dependency scanner with optional Gradle reports, 20 automated tests and 12 manual scenarios.
+- Corrects a stale illustrative TextButton/Text example. Kotlin build, device checks, actual Gradle graph and agent portability remain unverified.
+
+## 1.7.0 — Reference Intelligence
+
+- Adds evidence-aware reference analysis, component decomposition, asset mapping, density/scale rules and native implementation guidance.
+- Adds optional JSON contract, schema, example, validator, Pillow comparator, 19 automated tests and 12 manual cases.
+- Pixel comparison tested on synthetic images only; no actual Android capture, build or platform validation.
+
+## 1.6.0 — Motion Engine
+
+- Adds motion design, gesture interruption, reduced-motion and performance guidance.
+- Adds portable contract, schema, example, optional validator, 15 unit tests and 12 manual scenarios.
+- Adds two Foundation/Animation Kotlin starter examples. No Android runtime or cross-platform validation.
+
+## 1.5.0 — Visual Critic
+
+- Adds evidence-driven visual audit, issue severity, controlled before/after review and bounded refinement.
+- Adds portable JSON report, schema, example, Python validator, 14 unit tests and 12 manual cases.
+- Preserves Material-free architecture and existing rubric. No independent image or Android runtime validation.
+
+## 1.4.0 — UX Intelligence
+
+- Adds task flows, navigation, state contracts, adaptive behavior, UX writing and interaction patterns without Material.
+- Adds optional portable JSON graph, schema, example, Python validator, ten unit tests and twelve manual scenarios.
+- Integrates UX review into core and QA; Android and multi-agent execution remain unverified.
+
+## 1.2.0 — Design System Engine
+
+- Adds resolved JSON token schema, example light/dark palette, 15 typography styles and spacing/shape/elevation/motion tokens.
+- Adds optional deterministic Python generator, validation of 48 predefined color pairs, safe default output behavior and generated Kotlin example.
+- Adds component contract template, integration guidance, 14 automated generator tests and 10 manual scenarios.
+- Preserves v1.1 modules; Android compilation and multi-agent evaluation remain unverified.
+
+## 1.1.0 — Design Intelligence
+
+- Adds art-direction decision process and seven adaptable visual directions.
+- Adds composition recipes, hierarchy and responsive transformation guidance.
+- Adds semantic color/type workflow, contrast method, illustrative palette and typography scale.
+- Adds preliminary critique, anti-template diagnostics, weighted scoring with evidence coverage, and independent acceptance gates.
+- Adds reusable art-direction brief and ten comparative evaluation cases.
+- Integrates new modules into the original skill by progressive disclosure; keeps original engineering, accessibility, QA and behavioral tests.
+
+## 1.0.0 — Core Architecture
+
+- Initial portable Agent Skills package, native Compose guidance, task modes, adaptive/accessibility and QA references.
+
+## 1.3.0 — Custom design system / Component Library
+- Exclude Material 3 and Material 2. Replace the theme generator with custom immutable classes and CompositionLocal providers; retain token schema 1.0.
+- Add six Foundation starter components, catalog contracts and acceptance scenarios.
+- Update active design guidance and add static regression checks. Android compilation and UI testing remain pending.

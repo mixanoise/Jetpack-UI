@@ -1,0 +1,1 @@
+All PNG fixtures are original synthetic benchmark artwork, 360 × 800 pixels. For faithful tasks assume 1 px/dp, font scale 1, no system bars. They are not Android renders or third-party screenshots. settings-defects.png intentionally includes defects. Do not distribute private result metadata to reviewers.

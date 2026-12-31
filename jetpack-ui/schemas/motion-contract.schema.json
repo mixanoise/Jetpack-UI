@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "animations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+          },
+          "intent": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "trigger": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "property": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "spec": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "tween"
+                  },
+                  "token": {
+                    "enum": [
+                      "instant",
+                      "fast",
+                      "normal",
+                      "slow"
+                    ]
+                  },
+                  "easing": {
+                    "enum": [
+                      "standard",
+                      "enter",
+                      "exit",
+                      "linear"
+                    ]
+                  }
+                },
+                "required": [
+                  "type",
+                  "token",
+                  "easing"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "const": "spring"
+                  },
+                  "dampingRatio": {
+                    "type": "number",
+                    "minimum": 0.1,
+                    "maximum": 2
+                  },
+                  "stiffness": {
+                    "type": "number",
+                    "minimum": 1,
+                    "maximum": 10000
+                  }
+                },
+                "required": [
+                  "type",
+                  "dampingRatio",
+                  "stiffness"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "interrupt": {
+            "enum": [
+              "retarget",
+              "cancel",
+              "settle"
+            ]
+          },
+          "reducedMotion": {
+            "enum": [
+              "snap",
+              "fade"
+            ]
+          },
+          "acceptance": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "id",
+          "intent",
+          "trigger",
+          "property",
+          "spec",
+          "interrupt",
+          "reducedMotion",
+          "acceptance"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "animations"
+  ],
+  "additionalProperties": false
+}

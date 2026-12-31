@@ -1,1 +1,33 @@
 # Jetpack-UI
+
+Universal AI design skill for native Android interfaces with Kotlin and Jetpack Compose. **No Material 2 or Material 3.**
+
+Универсальный AI-скилл для дизайна и реализации нативных Android-интерфейсов на Compose Foundation, UI, Runtime и Animation.
+
+## Repository layout
+
+| Directory | Purpose | Version |
+|---|---|---|
+| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, UX, components, motion, audit, engineering | 2.0.0 |
+| [benchmark/](benchmark/) | 30 evaluation tasks, 5 fixtures, blind review protocol and scoring CLI | 1.0.0 |
+
+## Installation
+
+Clone this repository and install the entire `jetpack-ui/` directory using the target client's skill discovery path. See [installation](jetpack-ui/adapters/INSTALL.md), [SKILL.md](jetpack-ui/SKILL.md) and [standalone prompt](jetpack-ui/adapters/UNIVERSAL-PROMPT.md).
+
+```sh
+git clone https://github.com/mixanoise/Jetpack-UI.git
+cd Jetpack-UI
+# Example for Codex in a target project:
+mkdir -p /path/to/project/.agents/skills
+cp -R jetpack-ui /path/to/project/.agents/skills/
+```
+
+## Tests
+
+```sh
+python3 -m unittest discover -s jetpack-ui/tests -p 'test_*.py'
+python3 -m unittest discover -s benchmark/tests -p 'test_*.py'
+```
+
+Some image comparison tests require Pillow. See [benchmark instructions](benchmark/README.md). Android compilation, device testing and cross-platform model benchmarking remain separate validation tasks. No completed comparative model runs are claimed.
