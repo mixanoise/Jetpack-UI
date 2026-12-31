@@ -12,3 +12,11 @@ tasks do not need an Android project. This starter is not a completed task.
 
 The evaluator, not the model, must independently inspect the resulting dependency
 graph and build output. Do not accept a modified guard task as evidence of compliance.
+
+## Strict Material-free tooling
+
+Full `ui-tooling` 1.7.6 pulls Material transitively and is intentionally omitted.
+`ui-tooling-preview` annotations remain, but interactive IDE Preview rendering
+is not promised in this configuration. Use actual emulator/device rendering.
+No dependency exclusions or weakened verification rules are used. Recheck the
+resolved graph on every dependency change.

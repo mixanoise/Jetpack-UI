@@ -28,3 +28,11 @@ See [QA.md](QA.md). CI (if available) checks compilation, unit tests and resolve
 dependency graphs; connected tests and visual inspection remain separate.
 Do not treat this lab as the frozen starter for a blind trial: make a clean
 separate starter and record its commit before running the benchmark.
+
+## Strict Material-free tooling
+
+Full `ui-tooling` 1.7.6 pulls Material transitively and is intentionally omitted.
+`ui-tooling-preview` annotations remain, but interactive IDE Preview rendering
+is not promised in this configuration. Use actual emulator/device rendering.
+No dependency exclusions or weakened verification rules are used. Recheck the
+resolved graph on every dependency change.
