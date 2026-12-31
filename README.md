@@ -8,7 +8,7 @@ AI-скилл для Claude Code и Codex для дизайна и реализ�
 
 | Directory | Purpose | Version |
 |---|---|---|
-| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, UX, components, motion, audit, engineering | 2.0.1 |
+| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, 370 pattern specifications, UX, components, motion, audit, engineering | 2.1.0 |
 | [benchmark/](benchmark/) | 30 evaluation tasks, 5 fixtures, blind review protocol and scoring CLI | 1.0.0 |
 | [design-lab/](design-lab/) | Android integration sandbox, Focus Lab demo and device test plan | 0.1.0 |
 
@@ -43,3 +43,7 @@ Open [design-lab/](design-lab/) as a Gradle project in Android Studio. It is a h
 ## Claude Code and Codex pilot
 
 See [benchmark/cross-platform/](benchmark/cross-platform/) for the isolated six-task paired pilot and [benchmark/starter/](benchmark/starter/) for the neutral Android starter. Real model runs remain NOT_RUN.
+
+## Design Pattern Library
+
+See [pattern guidance](jetpack-ui/references/design-pattern-library.md). The seven catalogues contain concise specifications, not a compiled library. Search locally with `python3 jetpack-ui/scripts/find_patterns.py --query "finance dashboard" --limit 5`.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.0 — Design Pattern Library
+
+- Adds 370 concise pattern specifications in seven category JSON files, with task-specific misuse and verification guidance.
+- Adds deterministic keyword/tag/category/ID lookup and catalogue validation tests.
+- Integrates progressive selection into the core workflow. Only Claude Code and Codex remain supported targets; no new Material dependencies.
+- Pattern specifications are not compiled implementations or independent visual validation.
+
 ## 2.0.1 — Supported client scope
 
 - Restricts supported targets to Claude Code and Codex, using native Agent Skills.

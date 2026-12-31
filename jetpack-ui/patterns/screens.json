@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "SCR-001",
+    "title": "Finance dashboard overview",
+    "tags": [
+      "finance",
+      "data-first",
+      "dashboard"
+    ],
+    "recipe": "Balance, period, trend and activity; Canvas + LazyColumn",
+    "avoid": "Decorative trend without units",
+    "verify": "Period updates balance and trend"
+  },
+  {
+    "id": "SCR-002",
+    "title": "Transaction ledger",
+    "tags": [
+      "finance",
+      "list"
+    ],
+    "recipe": "Date groups, signed amounts, search; LazyColumn",
+    "avoid": "Ambiguous debit signs",
+    "verify": "Refund and expense distinct"
+  },
+  {
+    "id": "SCR-003",
+    "title": "Transaction detail",
+    "tags": [
+      "finance",
+      "detail"
+    ],
+    "recipe": "Amount, status, merchant, receipt; Column",
+    "avoid": "Hidden pending status",
+    "verify": "Pending versus settled explicit"
+  },
+  {
+    "id": "SCR-004",
+    "title": "Budget planner",
+    "tags": [
+      "finance",
+      "planning"
+    ],
+    "recipe": "Remaining budget, limits and category rows; LazyColumn",
+    "avoid": "Color-only overspending",
+    "verify": "Over-limit amount labeled"
+  },
+  {
+    "id": "SCR-005",
+    "title": "Savings goal",
+    "tags": [
+      "finance",
+      "warm-human"
+    ],
+    "recipe": "Target, progress, contribution; Canvas + Column",
+    "avoid": "Assumed growth",
+    "verify": "Contribution updates remaining"
+  },
+  {
+    "id": "SCR-006",
+    "title": "Portfolio overview",
+    "tags": [
+      "finance",
+      "data-first"
+    ],
+    "recipe": "Value, allocation, holdings; Canvas + LazyColumn",
+    "avoid": "Mixing returns with deposits",
+    "verify": "Totals reconcile"
+  },
+  {
+    "id": "SCR-007",
+    "title": "Bill calendar",
+    "tags": [
+      "finance",
+      "calendar"
+    ],
+    "recipe": "Upcoming dated bills, next due; LazyColumn",
+    "avoid": "Tiny grid as only view",
+    "verify": "Overdue bills distinguishable"
+  },
+  {
+    "id": "SCR-008",
+    "title": "Payment review",
+    "tags": [
+      "finance",
+      "checkout"
+    ],
+    "recipe": "Payee, fees, total, confirm; Column",
+    "avoid": "Hidden fees",
+    "verify": "Cancel before execution"
+  },
+  {
+    "id": "SCR-009",
+    "title": "Expense capture",
+    "tags": [
+      "finance",
+      "form"
+    ],
+    "recipe": "Amount, merchant, category, optional receipt; BasicTextField",
+    "avoid": "Required optional receipt",
+    "verify": "Draft survives rotation"
+  },
+  {
+    "id": "SCR-010",
+    "title": "Account selector",
+    "tags": [
+      "finance",
+      "selection"
+    ],
+    "recipe": "Account names, masked IDs, balances; selectable",
+    "avoid": "Identical accounts",
+    "verify": "Selected account explicit"
+  },
+  {
+    "id": "SCR-011",
+    "title": "Task inbox",
+    "tags": [
+      "productivity",
+      "list"
+    ],
+    "recipe": "Capture, filter, task rows; LazyColumn + toggleable",
+    "avoid": "Disappearing completed items",
+    "verify": "Filter and count update"
+  },
+  {
+    "id": "SCR-012",
+    "title": "Today agenda",
+    "tags": [
+      "productivity",
+      "calendar"
+    ],
+    "recipe": "Date, timed events, unscheduled tasks; LazyColumn",
+    "avoid": "Unclear time zones",
+    "verify": "All-day and timed distinct"
+  },
+  {
+    "id": "SCR-013",
+    "title": "Project board",
+    "tags": [
+      "productivity",
+      "planning"
+    ],
+    "recipe": "Status groups, cards, move action; LazyRow",
+    "avoid": "Drag-only move",
+    "verify": "Menu alternative works"
+  },
+  {
+    "id": "SCR-014",
+    "title": "Task detail",
+    "tags": [
+      "productivity",
+      "detail"
+    ],
+    "recipe": "Title, status, due date, notes; Column",
+    "avoid": "Ambiguous autosave",
+    "verify": "Save outcome explicit"
+  },
+  {
+    "id": "SCR-015",
+    "title": "Weekly planner",
+    "tags": [
+      "productivity",
+      "calendar"
+    ],
+    "recipe": "Week, days, backlog; adaptive grid",
+    "avoid": "Tiny fixed cells",
+    "verify": "Every day reachable"
+  },
+  {
+    "id": "SCR-016",
+    "title": "Habit tracker",
+    "tags": [
+      "productivity",
+      "warm-human"
+    ],
+    "recipe": "Today actions, history, edit; LazyColumn",
+    "avoid": "Shame-based streaks",
+    "verify": "Missed days neutral"
+  },
+  {
+    "id": "SCR-017",
+    "title": "Focus timer",
+    "tags": [
+      "productivity",
+      "motion"
+    ],
+    "recipe": "Time, start, pause, reset; Canvas + Column",
+    "avoid": "Animation as time source",
+    "verify": "Timer accurate offscreen"
+  },
+  {
+    "id": "SCR-018",
+    "title": "Notes list",
+    "tags": [
+      "productivity",
+      "editorial"
+    ],
+    "recipe": "Search, title, snippet, date; LazyColumn",
+    "avoid": "Full notes in rows",
+    "verify": "Long titles usable"
+  },
+  {
+    "id": "SCR-019",
+    "title": "Note editor",
+    "tags": [
+      "productivity",
+      "editorial"
+    ],
+    "recipe": "Title/body, save status; BasicTextField",
+    "avoid": "Cursor resets",
+    "verify": "Selection and draft preserved"
+  },
+  {
+    "id": "SCR-020",
+    "title": "File browser",
+    "tags": [
+      "productivity",
+      "utility-first"
+    ],
+    "recipe": "Breadcrumb, sort, items; LazyColumn",
+    "avoid": "Identical truncated names",
+    "verify": "Back restores location"
+  },
+  {
+    "id": "SCR-021",
+    "title": "Music library",
+    "tags": [
+      "media",
+      "editorial"
+    ],
+    "recipe": "Search, albums, artists, recent; LazyVerticalGrid",
+    "avoid": "Art without identity",
+    "verify": "Missing art keeps labels"
+  },
+  {
+    "id": "SCR-022",
+    "title": "Now playing",
+    "tags": [
+      "media",
+      "technical-dark"
+    ],
+    "recipe": "Art, track, seek, transport; Column",
+    "avoid": "Fake playback controls",
+    "verify": "Seek reflects actual state"
+  },
+  {
+    "id": "SCR-023",
+    "title": "Playback queue",
+    "tags": [
+      "media",
+      "list"
+    ],
+    "recipe": "Current and upcoming tracks, reorder; LazyColumn",
+    "avoid": "Drag-only reorder",
+    "verify": "Move alternative works"
+  },
+  {
+    "id": "SCR-024",
+    "title": "Album detail",
+    "tags": [
+      "media",
+      "editorial"
+    ],
+    "recipe": "Cover, metadata, track list; LazyColumn",
+    "avoid": "Huge header",
+    "verify": "Scroll preserves identity"
+  },
+  {
+    "id": "SCR-025",
+    "title": "Podcast episode",
+    "tags": [
+      "media",
+      "editorial"
+    ],
+    "recipe": "Episode, duration, play, download; Column",
+    "avoid": "Fake download success",
+    "verify": "Offline status clear"
+  },
+  {
+    "id": "SCR-026",
+    "title": "Video detail",
+    "tags": [
+      "media",
+      "content"
+    ],
+    "recipe": "Player, title, captions, related; Box + LazyColumn",
+    "avoid": "Autoplay without control",
+    "verify": "Pause and captions accessible"
+  },
+  {
+    "id": "SCR-027",
+    "title": "Reading article",
+    "tags": [
+      "media",
+      "editorial"
+    ],
+    "recipe": "Title, author, body, headings; LazyColumn",
+    "avoid": "Fixed text heights",
+    "verify": "Large font preserves order"
+  },
+  {
+    "id": "SCR-028",
+    "title": "Reading library",
+    "tags": [
+      "media",
+      "premium-minimal"
+    ],
+    "recipe": "Continue, collections, progress; grid",
+    "avoid": "Color-only progress",
+    "verify": "Text progress available"
+  },
+  {
+    "id": "SCR-029",
+    "title": "Photo gallery",
+    "tags": [
+      "media",
+      "visual"
+    ],
+    "recipe": "Dates, grid, selection; LazyVerticalGrid",
+    "avoid": "Tiny selection targets",
+    "verify": "Selection survives scroll"
+  },
+  {
+    "id": "SCR-030",
+    "title": "Photo detail",
+    "tags": [
+      "media",
+      "visual"
+    ],
+    "recipe": "Image, zoom, metadata; transformable",
+    "avoid": "Pinch-only zoom",
+    "verify": "Reset and back usable"
+  },
+  {
+    "id": "SCR-031",
+    "title": "Workout overview",
+    "tags": [
+      "fitness",
+      "data-first"
+    ],
+    "recipe": "Next workout, minutes, activity; Canvas",
+    "avoid": "Invented metrics",
+    "verify": "Rest days distinct"
+  },
+  {
+    "id": "SCR-032",
+    "title": "Workout session",
+    "tags": [
+      "fitness",
+      "utility-first"
+    ],
+    "recipe": "Exercise, sets, rest, finish; Column",
+    "avoid": "Accidental finish",
+    "verify": "Pause/resume preserves state"
+  },
+  {
+    "id": "SCR-033",
+    "title": "Exercise detail",
+    "tags": [
+      "fitness",
+      "editorial"
+    ],
+    "recipe": "Instructions, demo, alternatives; LazyColumn",
+    "avoid": "Video-only guidance",
+    "verify": "Text available offline"
+  },
+  {
+    "id": "SCR-034",
+    "title": "Activity history",
+    "tags": [
+      "fitness",
+      "data-first"
+    ],
+    "recipe": "Range, activity rows, totals; LazyColumn",
+    "avoid": "Mixed units",
+    "verify": "Units explicit"
+  },
+  {
+    "id": "SCR-035",
+    "title": "Sleep overview",
+    "tags": [
+      "fitness",
+      "warm-human"
+    ],
+    "recipe": "Duration, timeline, context; Canvas",
+    "avoid": "Diagnostic claims",
+    "verify": "Missing data labeled"
+  },
+  {
+    "id": "SCR-036",
+    "title": "Nutrition log",
+    "tags": [
+      "fitness",
+      "data-first"
+    ],
+    "recipe": "Meals, totals, add entry; LazyColumn",
+    "avoid": "False precision",
+    "verify": "Serving size explicit"
+  },
+  {
+    "id": "SCR-037",
+    "title": "Water log",
+    "tags": [
+      "fitness",
+      "warm-human"
+    ],
+    "recipe": "Volume, target, quick add; Column",
+    "avoid": "Universal target imposed",
+    "verify": "Undo corrects input"
+  },
+  {
+    "id": "SCR-038",
+    "title": "Wellness check-in",
+    "tags": [
+      "fitness",
+      "warm-human"
+    ],
+    "recipe": "Optional mood, note, skip; selectable",
+    "avoid": "Forced disclosure",
+    "verify": "Skip works"
+  },
+  {
+    "id": "SCR-039",
+    "title": "Training plan",
+    "tags": [
+      "fitness",
+      "planning"
+    ],
+    "recipe": "Week, planned/rest/completed; LazyColumn",
+    "avoid": "Plan treated as completion",
+    "verify": "States distinct"
+  },
+  {
+    "id": "SCR-040",
+    "title": "Metric detail",
+    "tags": [
+      "fitness",
+      "data-first"
+    ],
+    "recipe": "Units, range, chart, data; Canvas",
+    "avoid": "Unexplained interpretation",
+    "verify": "Irregular samples labeled"
+  },
+  {
+    "id": "SCR-041",
+    "title": "Store discovery",
+    "tags": [
+      "commerce",
+      "editorial"
+    ],
+    "recipe": "Search, categories, products; LazyColumn",
+    "avoid": "Banners crowd search",
+    "verify": "Search reachable"
+  },
+  {
+    "id": "SCR-042",
+    "title": "Product grid",
+    "tags": [
+      "commerce",
+      "visual"
+    ],
+    "recipe": "Filters, sort, count, products; LazyVerticalGrid",
+    "avoid": "Inconsistent prices",
+    "verify": "Empty filter reset works"
+  },
+  {
+    "id": "SCR-043",
+    "title": "Product detail",
+    "tags": [
+      "commerce",
+      "editorial"
+    ],
+    "recipe": "Images, price, variants, action; LazyColumn",
+    "avoid": "Hidden variants",
+    "verify": "Unavailable selection blocks order"
+  },
+  {
+    "id": "SCR-044",
+    "title": "Cart",
+    "tags": [
+      "commerce",
+      "checkout"
+    ],
+    "recipe": "Items, quantity, subtotal, fees; LazyColumn",
+    "avoid": "Hidden costs",
+    "verify": "Quantity updates total"
+  },
+  {
+    "id": "SCR-045",
+    "title": "Checkout address",
+    "tags": [
+      "commerce",
+      "form"
+    ],
+    "recipe": "Address, delivery, continue; BasicTextField",
+    "avoid": "Unclear validation",
+    "verify": "Valid fields preserved"
+  },
+  {
+    "id": "SCR-046",
+    "title": "Order review",
+    "tags": [
+      "commerce",
+      "checkout"
+    ],
+    "recipe": "Items, destination, total, confirm; Column",
+    "avoid": "Ambiguous purchase",
+    "verify": "Final action explicit"
+  },
+  {
+    "id": "SCR-047",
+    "title": "Order tracking",
+    "tags": [
+      "commerce",
+      "utility-first"
+    ],
+    "recipe": "Status, ETA, history, help; LazyColumn",
+    "avoid": "False ETA precision",
+    "verify": "Delayed state clear"
+  },
+  {
+    "id": "SCR-048",
+    "title": "Wishlist",
+    "tags": [
+      "commerce",
+      "list"
+    ],
+    "recipe": "Saved items, price, remove; grid",
+    "avoid": "Silent removal",
+    "verify": "Undo available"
+  },
+  {
+    "id": "SCR-049",
+    "title": "Product comparison",
+    "tags": [
+      "commerce",
+      "data-first"
+    ],
+    "recipe": "Aligned attributes and differences; adaptive Row",
+    "avoid": "Different units",
+    "verify": "Missing attributes labeled"
+  },
+  {
+    "id": "SCR-050",
+    "title": "Returns request",
+    "tags": [
+      "commerce",
+      "form"
+    ],
+    "recipe": "Eligibility, items, reason, review; Column",
+    "avoid": "Hidden limits",
+    "verify": "Review precedes submit"
+  },
+  {
+    "id": "SCR-051",
+    "title": "Conversation inbox",
+    "tags": [
+      "messaging",
+      "list"
+    ],
+    "recipe": "Search, unread, preview, time; LazyColumn",
+    "avoid": "Unread color only",
+    "verify": "Unread semantics correct"
+  },
+  {
+    "id": "SCR-052",
+    "title": "Conversation thread",
+    "tags": [
+      "messaging",
+      "interaction"
+    ],
+    "recipe": "Messages, reply, delivery; LazyColumn",
+    "avoid": "Forced jump on new message",
+    "verify": "Reading position preserved"
+  },
+  {
+    "id": "SCR-053",
+    "title": "Group information",
+    "tags": [
+      "messaging",
+      "detail"
+    ],
+    "recipe": "Identity, members, roles; LazyColumn",
+    "avoid": "Leave mixed with routine",
+    "verify": "Leave confirmed"
+  },
+  {
+    "id": "SCR-054",
+    "title": "Contact picker",
+    "tags": [
+      "messaging",
+      "selection"
+    ],
+    "recipe": "Search, selected count, done; toggleable",
+    "avoid": "Selection lost by search",
+    "verify": "Selection persists"
+  },
+  {
+    "id": "SCR-055",
+    "title": "Message search",
+    "tags": [
+      "messaging",
+      "search"
+    ],
+    "recipe": "Query, contextual matches, jump; LazyColumn",
+    "avoid": "Contextless results",
+    "verify": "Back restores query"
+  },
+  {
+    "id": "SCR-056",
+    "title": "Attachment review",
+    "tags": [
+      "messaging",
+      "media"
+    ],
+    "recipe": "Preview, name, remove, send; LazyRow",
+    "avoid": "Premature send",
+    "verify": "Remove changes selection"
+  },
+  {
+    "id": "SCR-057",
+    "title": "Notification center",
+    "tags": [
+      "messaging",
+      "utility-first"
+    ],
+    "recipe": "Grouped alerts, read, dismiss; LazyColumn",
+    "avoid": "All items look actionable",
+    "verify": "Dismiss distinct from open"
+  },
+  {
+    "id": "SCR-058",
+    "title": "Community feed",
+    "tags": [
+      "social",
+      "editorial"
+    ],
+    "recipe": "Posts, identity, time, actions; LazyColumn",
+    "avoid": "Controls overpower content",
+    "verify": "New items preserve position"
+  },
+  {
+    "id": "SCR-059",
+    "title": "Profile overview",
+    "tags": [
+      "social",
+      "identity"
+    ],
+    "recipe": "Identity, bio, action, content; LazyColumn",
+    "avoid": "Metrics dominate identity",
+    "verify": "Private content marked"
+  },
+  {
+    "id": "SCR-060",
+    "title": "Comment thread",
+    "tags": [
+      "social",
+      "conversation"
+    ],
+    "recipe": "Parent, replies, compose; LazyColumn",
+    "avoid": "Unbounded indent",
+    "verify": "Deep replies readable"
+  },
+  {
+    "id": "SCR-061",
+    "title": "Account settings",
+    "tags": [
+      "settings",
+      "utility-first"
+    ],
+    "recipe": "Preference groups, values, help; LazyColumn",
+    "avoid": "Card per toggle",
+    "verify": "Focus follows groups"
+  },
+  {
+    "id": "SCR-062",
+    "title": "Appearance settings",
+    "tags": [
+      "settings",
+      "premium-minimal"
+    ],
+    "recipe": "Theme, preview, motion; selectable",
+    "avoid": "Reset unrelated preferences",
+    "verify": "Selection persists"
+  },
+  {
+    "id": "SCR-063",
+    "title": "Privacy settings",
+    "tags": [
+      "settings",
+      "utility-first"
+    ],
+    "recipe": "Permissions and visibility by purpose; LazyColumn",
+    "avoid": "Vague controls",
+    "verify": "Effect explained"
+  },
+  {
+    "id": "SCR-064",
+    "title": "Notification settings",
+    "tags": [
+      "settings",
+      "utility-first"
+    ],
+    "recipe": "Channels, quiet times; toggleable",
+    "avoid": "Global toggle obscures state",
+    "verify": "Dependent controls explained"
+  },
+  {
+    "id": "SCR-065",
+    "title": "Security settings",
+    "tags": [
+      "settings",
+      "utility-first"
+    ],
+    "recipe": "Sessions, authentication, actions; LazyColumn",
+    "avoid": "Displaying secrets",
+    "verify": "Sensitive action confirmed"
+  },
+  {
+    "id": "SCR-066",
+    "title": "Language settings",
+    "tags": [
+      "settings",
+      "selection"
+    ],
+    "recipe": "Current and searchable languages; selectable",
+    "avoid": "Unfamiliar labels only",
+    "verify": "Selection before apply"
+  },
+  {
+    "id": "SCR-067",
+    "title": "Storage settings",
+    "tags": [
+      "settings",
+      "data-first"
+    ],
+    "recipe": "Sizes, categories, cleanup; Canvas",
+    "avoid": "Unclear deletion scope",
+    "verify": "Affected data explicit"
+  },
+  {
+    "id": "SCR-068",
+    "title": "Accessibility settings",
+    "tags": [
+      "settings",
+      "utility-first"
+    ],
+    "recipe": "Motion, text, contrast preferences; LazyColumn",
+    "avoid": "Override system silently",
+    "verify": "Default option available"
+  },
+  {
+    "id": "SCR-069",
+    "title": "Help center",
+    "tags": [
+      "support",
+      "utility-first"
+    ],
+    "recipe": "Search, topics, contact; LazyColumn",
+    "avoid": "Contact hidden in loops",
+    "verify": "Support reachable"
+  },
+  {
+    "id": "SCR-070",
+    "title": "About screen",
+    "tags": [
+      "settings",
+      "editorial"
+    ],
+    "recipe": "Identity, version, links; Column",
+    "avoid": "Fake links",
+    "verify": "Version and links verified"
+  },
+  {
+    "id": "SCR-071",
+    "title": "Sign-in",
+    "tags": [
+      "auth",
+      "form"
+    ],
+    "recipe": "Identifier, credential, recovery; BasicTextField",
+    "avoid": "Unclear disabled submit",
+    "verify": "Recovery usable"
+  },
+  {
+    "id": "SCR-072",
+    "title": "Account creation",
+    "tags": [
+      "auth",
+      "form"
+    ],
+    "recipe": "Required fields, consent, submit; Column",
+    "avoid": "Bundled marketing",
+    "verify": "Optional consent distinct"
+  },
+  {
+    "id": "SCR-073",
+    "title": "Password reset",
+    "tags": [
+      "auth",
+      "recovery"
+    ],
+    "recipe": "Identifier, neutral confirmation, retry; Column",
+    "avoid": "Unneeded account disclosure",
+    "verify": "Resend timing clear"
+  },
+  {
+    "id": "SCR-074",
+    "title": "Verification code",
+    "tags": [
+      "auth",
+      "form"
+    ],
+    "recipe": "One logical input, resend, confirm; BasicTextField",
+    "avoid": "Six inaccessible inputs",
+    "verify": "Paste works"
+  },
+  {
+    "id": "SCR-075",
+    "title": "Onboarding introduction",
+    "tags": [
+      "auth",
+      "editorial"
+    ],
+    "recipe": "Value, next, optional skip; Column",
+    "avoid": "Forced carousel",
+    "verify": "Skip/back explicit"
+  },
+  {
+    "id": "SCR-076",
+    "title": "Permission primer",
+    "tags": [
+      "auth",
+      "utility-first"
+    ],
+    "recipe": "Purpose, consequence, alternative; Column",
+    "avoid": "Imitating system dialog",
+    "verify": "Denial path works"
+  },
+  {
+    "id": "SCR-077",
+    "title": "First-run setup",
+    "tags": [
+      "auth",
+      "planning"
+    ],
+    "recipe": "Necessary steps, back, resume; Column",
+    "avoid": "Unnecessary data",
+    "verify": "Back preserves answers"
+  },
+  {
+    "id": "SCR-078",
+    "title": "Account switcher",
+    "tags": [
+      "auth",
+      "selection"
+    ],
+    "recipe": "Identities, active, add; selectable",
+    "avoid": "Ambiguous active account",
+    "verify": "Context updates"
+  },
+  {
+    "id": "SCR-079",
+    "title": "Session expired",
+    "tags": [
+      "auth",
+      "recovery"
+    ],
+    "recipe": "Explanation, sign-in, safe draft; Column",
+    "avoid": "Silent draft loss",
+    "verify": "Permitted draft restores"
+  },
+  {
+    "id": "SCR-080",
+    "title": "Consent review",
+    "tags": [
+      "auth",
+      "form"
+    ],
+    "recipe": "Purpose, optional controls, confirm; toggleable",
+    "avoid": "Preselected optional consent",
+    "verify": "Decline works"
+  },
+  {
+    "id": "SCR-081",
+    "title": "Search landing",
+    "tags": [
+      "discovery",
+      "utility-first"
+    ],
+    "recipe": "Input, recent queries, suggestions; Column",
+    "avoid": "Suggestions called results",
+    "verify": "Clear history explicit"
+  },
+  {
+    "id": "SCR-082",
+    "title": "Search results",
+    "tags": [
+      "discovery",
+      "list"
+    ],
+    "recipe": "Query, count, facets, results; LazyColumn",
+    "avoid": "Blank no-result state",
+    "verify": "Reset restores results"
+  },
+  {
+    "id": "SCR-083",
+    "title": "Filter editor",
+    "tags": [
+      "discovery",
+      "selection"
+    ],
+    "recipe": "Facets, counts, reset, apply; selectable",
+    "avoid": "Ambiguous apply",
+    "verify": "Cancel restores committed state"
+  },
+  {
+    "id": "SCR-084",
+    "title": "Nearby discovery",
+    "tags": [
+      "travel",
+      "discovery"
+    ],
+    "recipe": "Area, nearby list, optional map; LazyColumn",
+    "avoid": "Fake geography",
+    "verify": "List works without location"
+  },
+  {
+    "id": "SCR-085",
+    "title": "Trip itinerary",
+    "tags": [
+      "travel",
+      "editorial"
+    ],
+    "recipe": "Dates, ordered stops, notes; LazyColumn",
+    "avoid": "Invented travel times",
+    "verify": "Unknown times labeled"
+  },
+  {
+    "id": "SCR-086",
+    "title": "Booking summary",
+    "tags": [
+      "travel",
+      "checkout"
+    ],
+    "recipe": "Dates, party, price, terms; Column",
+    "avoid": "Hidden cancellation",
+    "verify": "Total and dates reviewed"
+  },
+  {
+    "id": "SCR-087",
+    "title": "Reservation detail",
+    "tags": [
+      "travel",
+      "detail"
+    ],
+    "recipe": "Status, time, location, manage; LazyColumn",
+    "avoid": "Tentative shown confirmed",
+    "verify": "Status evidence clear"
+  },
+  {
+    "id": "SCR-088",
+    "title": "Weather overview",
+    "tags": [
+      "utility",
+      "data-first"
+    ],
+    "recipe": "Location, condition, forecast, units; Canvas",
+    "avoid": "Invented observations",
+    "verify": "Freshness shown"
+  },
+  {
+    "id": "SCR-089",
+    "title": "Scanner review",
+    "tags": [
+      "utility",
+      "media"
+    ],
+    "recipe": "Pages, crop, reorder, confirm; LazyRow",
+    "avoid": "Assumed camera access",
+    "verify": "Retake/cancel reachable"
+  },
+  {
+    "id": "SCR-090",
+    "title": "Download manager",
+    "tags": [
+      "utility",
+      "data-first"
+    ],
+    "recipe": "Active/completed transfers, retry; LazyColumn",
+    "avoid": "Fake percentage",
+    "verify": "Paused and failed distinct"
+  },
+  {
+    "id": "SCR-091",
+    "title": "Course catalog",
+    "tags": [
+      "education",
+      "editorial"
+    ],
+    "recipe": "Topics, courses, status, search; grid",
+    "avoid": "Visual-only status",
+    "verify": "Status text available"
+  },
+  {
+    "id": "SCR-092",
+    "title": "Lesson player",
+    "tags": [
+      "education",
+      "editorial"
+    ],
+    "recipe": "Title, content, transcript, next; LazyColumn",
+    "avoid": "Forced media",
+    "verify": "Transcript usable"
+  },
+  {
+    "id": "SCR-093",
+    "title": "Quiz question",
+    "tags": [
+      "education",
+      "interaction"
+    ],
+    "recipe": "Prompt, options, submit, feedback; selectable",
+    "avoid": "Premature answer",
+    "verify": "Selection differs from submission"
+  },
+  {
+    "id": "SCR-094",
+    "title": "Study progress",
+    "tags": [
+      "education",
+      "data-first"
+    ],
+    "recipe": "Completed topics, upcoming, period; Canvas",
+    "avoid": "Score without denominator",
+    "verify": "Counts explicit"
+  },
+  {
+    "id": "SCR-095",
+    "title": "Flashcards",
+    "tags": [
+      "education",
+      "interaction"
+    ],
+    "recipe": "Prompt, reveal, rating, next; AnimatedContent",
+    "avoid": "Gesture-only reveal",
+    "verify": "Button alternative"
+  },
+  {
+    "id": "SCR-096",
+    "title": "Dashboard empty",
+    "tags": [
+      "utility",
+      "recovery"
+    ],
+    "recipe": "Purpose, explanation, first action; Column",
+    "avoid": "Fake data",
+    "verify": "Creation path valid"
+  },
+  {
+    "id": "SCR-097",
+    "title": "Offline workspace",
+    "tags": [
+      "utility",
+      "recovery"
+    ],
+    "recipe": "Cached content, stale status, retry; LazyColumn",
+    "avoid": "Banner hides content",
+    "verify": "Reconnect preserves queue"
+  },
+  {
+    "id": "SCR-098",
+    "title": "Error recovery",
+    "tags": [
+      "utility",
+      "recovery"
+    ],
+    "recipe": "Problem, preserved context, retry; Column",
+    "avoid": "Generic dead end",
+    "verify": "Retry avoids duplicates"
+  },
+  {
+    "id": "SCR-099",
+    "title": "Maintenance notice",
+    "tags": [
+      "utility",
+      "recovery"
+    ],
+    "recipe": "Availability, known timeframe, exit; Column",
+    "avoid": "Invented restoration time",
+    "verify": "Unknown duration explicit"
+  },
+  {
+    "id": "SCR-100",
+    "title": "Multi-step review",
+    "tags": [
+      "utility",
+      "form"
+    ],
+    "recipe": "Section summaries, edit, confirm; LazyColumn",
+    "avoid": "Confirm before facts",
+    "verify": "Edits restore review state"
+  }
+]

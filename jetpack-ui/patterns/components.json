@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "CMP-001",
+    "title": "Primary button",
+    "tags": [
+      "action"
+    ],
+    "recipe": "Box clickable, primary/onPrimary",
+    "avoid": "No pressed/focus feedback",
+    "verify": "One tap fires once"
+  },
+  {
+    "id": "CMP-002",
+    "title": "Secondary button",
+    "tags": [
+      "action"
+    ],
+    "recipe": "Box border clickable, secondary tokens",
+    "avoid": "Competes with primary",
+    "verify": "Hierarchy remains clear"
+  },
+  {
+    "id": "CMP-003",
+    "title": "Destructive button",
+    "tags": [
+      "action",
+      "recovery"
+    ],
+    "recipe": "Box clickable, error role, explicit label",
+    "avoid": "Red alone signals danger",
+    "verify": "Consequence clear"
+  },
+  {
+    "id": "CMP-004",
+    "title": "Icon button",
+    "tags": [
+      "action",
+      "compact"
+    ],
+    "recipe": "48dp Box clickable, named icon",
+    "avoid": "Unlabeled vector",
+    "verify": "Reader names action"
+  },
+  {
+    "id": "CMP-005",
+    "title": "Loading button",
+    "tags": [
+      "action",
+      "loading"
+    ],
+    "recipe": "State-owned busy gate + progress",
+    "avoid": "Duplicate submission",
+    "verify": "Rapid taps invoke once"
+  },
+  {
+    "id": "CMP-006",
+    "title": "Split action",
+    "tags": [
+      "action",
+      "selection"
+    ],
+    "recipe": "Row with separate main/menu targets",
+    "avoid": "Nested competing clicks",
+    "verify": "Targets independent"
+  },
+  {
+    "id": "CMP-007",
+    "title": "Text action",
+    "tags": [
+      "action",
+      "editorial"
+    ],
+    "recipe": "BasicText clickable with minimum target",
+    "avoid": "Looks like body text",
+    "verify": "Focusable and identifiable"
+  },
+  {
+    "id": "CMP-008",
+    "title": "Toggle button",
+    "tags": [
+      "action",
+      "selection"
+    ],
+    "recipe": "toggleable with checked state",
+    "avoid": "Color-only state",
+    "verify": "Checked semantics updates"
+  },
+  {
+    "id": "CMP-009",
+    "title": "Segmented selector",
+    "tags": [
+      "selection",
+      "compact"
+    ],
+    "recipe": "Row selectableGroup, wrap if needed",
+    "avoid": "Names clipped",
+    "verify": "One selected"
+  },
+  {
+    "id": "CMP-010",
+    "title": "Filter chip",
+    "tags": [
+      "selection",
+      "search"
+    ],
+    "recipe": "toggleable label/count",
+    "avoid": "Tiny target",
+    "verify": "Selection announced"
+  },
+  {
+    "id": "CMP-011",
+    "title": "Removable tag",
+    "tags": [
+      "selection",
+      "form"
+    ],
+    "recipe": "Row label and remove action",
+    "avoid": "Entire tag deletes",
+    "verify": "Remove names item"
+  },
+  {
+    "id": "CMP-012",
+    "title": "Checkbox row",
+    "tags": [
+      "selection",
+      "form"
+    ],
+    "recipe": "toggleable Role.Checkbox + mark",
+    "avoid": "Label and mark toggle twice",
+    "verify": "One state change"
+  },
+  {
+    "id": "CMP-013",
+    "title": "Radio row",
+    "tags": [
+      "selection",
+      "form"
+    ],
+    "recipe": "selectable Role.RadioButton + group",
+    "avoid": "Multiple selected",
+    "verify": "Single option retained"
+  },
+  {
+    "id": "CMP-014",
+    "title": "Switch row",
+    "tags": [
+      "selection",
+      "settings"
+    ],
+    "recipe": "toggleable Role.Switch + track",
+    "avoid": "Color-only state",
+    "verify": "State spoken"
+  },
+  {
+    "id": "CMP-015",
+    "title": "Tri-state checkbox",
+    "tags": [
+      "selection",
+      "data-first"
+    ],
+    "recipe": "triStateToggleable + mixed mark",
+    "avoid": "Mixed treated false",
+    "verify": "Mixed explicit"
+  },
+  {
+    "id": "CMP-016",
+    "title": "Choice card",
+    "tags": [
+      "selection",
+      "visual"
+    ],
+    "recipe": "selectable card with indicator",
+    "avoid": "Nested selection conflict",
+    "verify": "Choice accessible"
+  },
+  {
+    "id": "CMP-017",
+    "title": "Quantity stepper",
+    "tags": [
+      "input",
+      "commerce"
+    ],
+    "recipe": "Row minus/value/plus with bounds",
+    "avoid": "Invalid quantities",
+    "verify": "Bounds disable correct action"
+  },
+  {
+    "id": "CMP-018",
+    "title": "Numeric stepper",
+    "tags": [
+      "input",
+      "data-first"
+    ],
+    "recipe": "BasicTextField + increments",
+    "avoid": "Locale misparse",
+    "verify": "Invalid input recoverable"
+  },
+  {
+    "id": "CMP-019",
+    "title": "Slider",
+    "tags": [
+      "input",
+      "settings"
+    ],
+    "recipe": "Gestures + progress semantics + keyboard",
+    "avoid": "Drag only",
+    "verify": "Set progress accessible"
+  },
+  {
+    "id": "CMP-020",
+    "title": "Range selector",
+    "tags": [
+      "input",
+      "search"
+    ],
+    "recipe": "Controlled endpoints and range",
+    "avoid": "Handles cross",
+    "verify": "Bounds ordered"
+  },
+  {
+    "id": "CMP-021",
+    "title": "Single-line field",
+    "tags": [
+      "input",
+      "form"
+    ],
+    "recipe": "BasicTextField label/error/IME",
+    "avoid": "Placeholder only",
+    "verify": "Focus and error distinct"
+  },
+  {
+    "id": "CMP-022",
+    "title": "Multiline field",
+    "tags": [
+      "input",
+      "form"
+    ],
+    "recipe": "BasicTextField flexible height",
+    "avoid": "Fixed height clips",
+    "verify": "Newlines usable"
+  },
+  {
+    "id": "CMP-023",
+    "title": "Password field",
+    "tags": [
+      "input",
+      "auth"
+    ],
+    "recipe": "Masked BasicTextField + named reveal",
+    "avoid": "Logging secrets",
+    "verify": "Reveal and IME correct"
+  },
+  {
+    "id": "CMP-024",
+    "title": "Search field",
+    "tags": [
+      "input",
+      "search"
+    ],
+    "recipe": "BasicTextField + clear and submit",
+    "avoid": "Disruptive auto navigation",
+    "verify": "Clear resets query"
+  },
+  {
+    "id": "CMP-025",
+    "title": "Amount field",
+    "tags": [
+      "input",
+      "finance"
+    ],
+    "recipe": "Text entry + currency; parse on commit",
+    "avoid": "Float rounding",
+    "verify": "Exact value and locale"
+  },
+  {
+    "id": "CMP-026",
+    "title": "Code field",
+    "tags": [
+      "input",
+      "auth"
+    ],
+    "recipe": "One BasicTextField with slot decoration",
+    "avoid": "Six independent focuses",
+    "verify": "Paste works"
+  },
+  {
+    "id": "CMP-027",
+    "title": "Date field",
+    "tags": [
+      "input",
+      "calendar"
+    ],
+    "recipe": "Labeled entry or calendar Dialog",
+    "avoid": "Locale ambiguity",
+    "verify": "Date validated"
+  },
+  {
+    "id": "CMP-028",
+    "title": "Time field",
+    "tags": [
+      "input",
+      "calendar"
+    ],
+    "recipe": "Editable time + format",
+    "avoid": "Hidden AM/PM",
+    "verify": "Time unambiguous"
+  },
+  {
+    "id": "CMP-029",
+    "title": "Dropdown field",
+    "tags": [
+      "input",
+      "selection"
+    ],
+    "recipe": "Anchor + Popup/Dialog",
+    "avoid": "Offscreen menu",
+    "verify": "Dismiss restores focus"
+  },
+  {
+    "id": "CMP-030",
+    "title": "Autocomplete",
+    "tags": [
+      "input",
+      "search"
+    ],
+    "recipe": "BasicTextField + bounded suggestions",
+    "avoid": "Unexpected selection",
+    "verify": "Typing independent"
+  },
+  {
+    "id": "CMP-031",
+    "title": "Token entry",
+    "tags": [
+      "input",
+      "form"
+    ],
+    "recipe": "BasicTextField + removable tags",
+    "avoid": "Duplicates ignored",
+    "verify": "Paste/remove works"
+  },
+  {
+    "id": "CMP-032",
+    "title": "Character counter",
+    "tags": [
+      "input",
+      "form"
+    ],
+    "recipe": "BasicText count and limit",
+    "avoid": "Color-only excess",
+    "verify": "Limit consistent"
+  },
+  {
+    "id": "CMP-033",
+    "title": "Label and hint",
+    "tags": [
+      "input",
+      "form"
+    ],
+    "recipe": "Persistent label + optional hint",
+    "avoid": "Hint replaces name",
+    "verify": "Name survives input"
+  },
+  {
+    "id": "CMP-034",
+    "title": "Read-only field",
+    "tags": [
+      "input",
+      "utility-first"
+    ],
+    "recipe": "Selectable text or readOnly field",
+    "avoid": "Looks editable",
+    "verify": "Copy works if allowed"
+  },
+  {
+    "id": "CMP-035",
+    "title": "Suggestion row",
+    "tags": [
+      "search",
+      "utility-first"
+    ],
+    "recipe": "Clickable query and context",
+    "avoid": "Unexpected execution",
+    "verify": "Chosen query clear"
+  },
+  {
+    "id": "CMP-036",
+    "title": "Grouped menu",
+    "tags": [
+      "navigation",
+      "utility-first"
+    ],
+    "recipe": "Popup with sections, focusable actions",
+    "avoid": "No dismissal",
+    "verify": "Back restores focus"
+  },
+  {
+    "id": "CMP-037",
+    "title": "Context menu",
+    "tags": [
+      "action",
+      "interaction"
+    ],
+    "recipe": "Popup anchored to explicit trigger",
+    "avoid": "Long press only",
+    "verify": "Visible alternative"
+  },
+  {
+    "id": "CMP-038",
+    "title": "Overflow menu item",
+    "tags": [
+      "action",
+      "navigation"
+    ],
+    "recipe": "Row label/role/feedback",
+    "avoid": "Destructive ambiguity",
+    "verify": "Action named"
+  },
+  {
+    "id": "CMP-039",
+    "title": "Tooltip",
+    "tags": [
+      "feedback",
+      "utility-first"
+    ],
+    "recipe": "Popup nonessential hint, timeout",
+    "avoid": "Essential info hidden",
+    "verify": "Alternate access"
+  },
+  {
+    "id": "CMP-040",
+    "title": "Information card",
+    "tags": [
+      "surface",
+      "editorial"
+    ],
+    "recipe": "Column custom shape/background",
+    "avoid": "Passive looks clickable",
+    "verify": "No click semantics"
+  },
+  {
+    "id": "CMP-041",
+    "title": "Interactive card",
+    "tags": [
+      "surface",
+      "visual"
+    ],
+    "recipe": "Single clickable surface",
+    "avoid": "Nested conflicting buttons",
+    "verify": "Primary action clear"
+  },
+  {
+    "id": "CMP-042",
+    "title": "Metric tile",
+    "tags": [
+      "surface",
+      "data-first"
+    ],
+    "recipe": "BasicText value/unit/label/delta",
+    "avoid": "Number without context",
+    "verify": "Units visible"
+  },
+  {
+    "id": "CMP-043",
+    "title": "Image tile",
+    "tags": [
+      "surface",
+      "visual"
+    ],
+    "recipe": "Image aspect ratio and fallback",
+    "avoid": "Missing identity",
+    "verify": "Name available without art"
+  },
+  {
+    "id": "CMP-044",
+    "title": "Article row",
+    "tags": [
+      "display",
+      "editorial"
+    ],
+    "recipe": "Image/title/metadata/snippet",
+    "avoid": "Tiny title",
+    "verify": "Long title readable"
+  },
+  {
+    "id": "CMP-045",
+    "title": "Transaction row",
+    "tags": [
+      "display",
+      "finance"
+    ],
+    "recipe": "Signed amount/merchant/date aligned",
+    "avoid": "Sign unclear",
+    "verify": "Direction and units clear"
+  },
+  {
+    "id": "CMP-046",
+    "title": "Task row",
+    "tags": [
+      "display",
+      "productivity"
+    ],
+    "recipe": "toggleable label + separate edit",
+    "avoid": "Edit toggles row",
+    "verify": "Actions independent"
+  },
+  {
+    "id": "CMP-047",
+    "title": "Contact row",
+    "tags": [
+      "display",
+      "messaging"
+    ],
+    "recipe": "Avatar/name/identifier",
+    "avoid": "Avatar only distinction",
+    "verify": "Duplicates distinguished"
+  },
+  {
+    "id": "CMP-048",
+    "title": "Message bubble",
+    "tags": [
+      "display",
+      "messaging"
+    ],
+    "recipe": "Column content/time/status, author alignment",
+    "avoid": "Color-only sender",
+    "verify": "Sender spoken"
+  },
+  {
+    "id": "CMP-049",
+    "title": "Notification row",
+    "tags": [
+      "display",
+      "utility-first"
+    ],
+    "recipe": "Title/context/time/read state",
+    "avoid": "Dismiss steals open",
+    "verify": "Both actions accessible"
+  },
+  {
+    "id": "CMP-050",
+    "title": "Settings row",
+    "tags": [
+      "display",
+      "utility-first"
+    ],
+    "recipe": "Label/value/optional action",
+    "avoid": "Passive seems actionable",
+    "verify": "State and action clear"
+  },
+  {
+    "id": "CMP-051",
+    "title": "Section header",
+    "tags": [
+      "display",
+      "editorial"
+    ],
+    "recipe": "BasicText heading semantics",
+    "avoid": "All labels headings",
+    "verify": "Logical hierarchy"
+  },
+  {
+    "id": "CMP-052",
+    "title": "Divider",
+    "tags": [
+      "display",
+      "utility-first"
+    ],
+    "recipe": "Thin Box if grouping useful",
+    "avoid": "Interactive divider",
+    "verify": "No noisy focus"
+  },
+  {
+    "id": "CMP-053",
+    "title": "Avatar",
+    "tags": [
+      "display",
+      "identity"
+    ],
+    "recipe": "Image/initials fallback",
+    "avoid": "Duplicate spoken identity",
+    "verify": "Fallback name correct"
+  },
+  {
+    "id": "CMP-054",
+    "title": "Status badge",
+    "tags": [
+      "display",
+      "status"
+    ],
+    "recipe": "Text + status token",
+    "avoid": "Color-only state",
+    "verify": "Text identifies status"
+  },
+  {
+    "id": "CMP-055",
+    "title": "Count badge",
+    "tags": [
+      "display",
+      "data-first"
+    ],
+    "recipe": "BasicText count with overflow",
+    "avoid": "Unexplained 99+",
+    "verify": "Exact count available"
+  },
+  {
+    "id": "CMP-056",
+    "title": "Label pill",
+    "tags": [
+      "display",
+      "editorial"
+    ],
+    "recipe": "Text in bounded neutral shape",
+    "avoid": "Looks actionable",
+    "verify": "Passive not clickable"
+  },
+  {
+    "id": "CMP-057",
+    "title": "Price block",
+    "tags": [
+      "display",
+      "commerce"
+    ],
+    "recipe": "Price/currency/prior price context",
+    "avoid": "Misleading discount",
+    "verify": "Current price distinct"
+  },
+  {
+    "id": "CMP-058",
+    "title": "Rating summary",
+    "tags": [
+      "display",
+      "commerce"
+    ],
+    "recipe": "Value/scale/count",
+    "avoid": "Stars only",
+    "verify": "Text gives rating/count"
+  },
+  {
+    "id": "CMP-059",
+    "title": "Metadata row",
+    "tags": [
+      "display",
+      "editorial"
+    ],
+    "recipe": "Label/value wrapping",
+    "avoid": "Tiny gray text",
+    "verify": "Contrast and units"
+  },
+  {
+    "id": "CMP-060",
+    "title": "Key-value pair",
+    "tags": [
+      "display",
+      "data-first"
+    ],
+    "recipe": "Row or stack",
+    "avoid": "Important ID truncated",
+    "verify": "Full value reachable"
+  },
+  {
+    "id": "CMP-061",
+    "title": "Timeline item",
+    "tags": [
+      "display",
+      "utility-first"
+    ],
+    "recipe": "Marker/date/status/connector",
+    "avoid": "Color-only milestone",
+    "verify": "Order explicit"
+  },
+  {
+    "id": "CMP-062",
+    "title": "Progress bar",
+    "tags": [
+      "feedback",
+      "data-first"
+    ],
+    "recipe": "Canvas + range semantics/text",
+    "avoid": "Fake percent",
+    "verify": "Range accurate"
+  },
+  {
+    "id": "CMP-063",
+    "title": "Circular progress",
+    "tags": [
+      "feedback",
+      "data-first"
+    ],
+    "recipe": "Canvas arc + range semantics",
+    "avoid": "Hidden data",
+    "verify": "Zero/full correct"
+  },
+  {
+    "id": "CMP-064",
+    "title": "Indeterminate progress",
+    "tags": [
+      "feedback",
+      "loading"
+    ],
+    "recipe": "Animation + indeterminate semantics",
+    "avoid": "Unexplained spinner",
+    "verify": "Loading/cancel clear"
+  },
+  {
+    "id": "CMP-065",
+    "title": "Skeleton row",
+    "tags": [
+      "feedback",
+      "loading"
+    ],
+    "recipe": "Decorative stable geometry",
+    "avoid": "Fake spoken content",
+    "verify": "Loading semantics separate"
+  },
+  {
+    "id": "CMP-066",
+    "title": "Empty-state block",
+    "tags": [
+      "feedback",
+      "recovery"
+    ],
+    "recipe": "Column explanation/action",
+    "avoid": "Illustration dominates",
+    "verify": "Recovery meaningful"
+  },
+  {
+    "id": "CMP-067",
+    "title": "Error banner",
+    "tags": [
+      "feedback",
+      "recovery"
+    ],
+    "recipe": "Reason/retry/dismiss",
+    "avoid": "Red only",
+    "verify": "Error and action clear"
+  },
+  {
+    "id": "CMP-068",
+    "title": "Inline status",
+    "tags": [
+      "feedback",
+      "utility-first"
+    ],
+    "recipe": "Text semantic state",
+    "avoid": "Repeated announcements",
+    "verify": "Updates appropriate"
+  },
+  {
+    "id": "CMP-069",
+    "title": "Snackbar host",
+    "tags": [
+      "feedback",
+      "recovery"
+    ],
+    "recipe": "State-owned transient feedback",
+    "avoid": "Critical info times out",
+    "verify": "Persistent alternative"
+  },
+  {
+    "id": "CMP-070",
+    "title": "Undo message",
+    "tags": [
+      "feedback",
+      "interaction"
+    ],
+    "recipe": "Status + actual undo callback",
+    "avoid": "Irreversible undo promise",
+    "verify": "Exact prior state restored"
+  },
+  {
+    "id": "CMP-071",
+    "title": "Confirmation dialog",
+    "tags": [
+      "feedback",
+      "modal"
+    ],
+    "recipe": "Dialog title/consequence/actions",
+    "avoid": "Dismiss confirms",
+    "verify": "Cancel safe"
+  },
+  {
+    "id": "CMP-072",
+    "title": "Information dialog",
+    "tags": [
+      "feedback",
+      "modal"
+    ],
+    "recipe": "Dialog scroll body and close",
+    "avoid": "Fixed height",
+    "verify": "Long body reachable"
+  },
+  {
+    "id": "CMP-073",
+    "title": "Choice dialog",
+    "tags": [
+      "feedback",
+      "selection"
+    ],
+    "recipe": "Dialog selectable list and commit",
+    "avoid": "Dismiss commits",
+    "verify": "Cancel restores"
+  },
+  {
+    "id": "CMP-074",
+    "title": "Form dialog",
+    "tags": [
+      "feedback",
+      "form"
+    ],
+    "recipe": "Dialog labeled input + IME-safe scroll",
+    "avoid": "IME hides submit",
+    "verify": "Submit/cancel work"
+  },
+  {
+    "id": "CMP-075",
+    "title": "Bottom sheet",
+    "tags": [
+      "feedback",
+      "modal"
+    ],
+    "recipe": "Overlay bounded scroll/dismiss",
+    "avoid": "Drag-only close",
+    "verify": "Back closes layer"
+  },
+  {
+    "id": "CMP-076",
+    "title": "Alert strip",
+    "tags": [
+      "feedback",
+      "utility-first"
+    ],
+    "recipe": "Persistent message/context action",
+    "avoid": "Obscures content",
+    "verify": "Content reachable"
+  },
+  {
+    "id": "CMP-077",
+    "title": "Offline indicator",
+    "tags": [
+      "feedback",
+      "recovery"
+    ],
+    "recipe": "Cached/stale status/retry",
+    "avoid": "All failures offline",
+    "verify": "Freshness explicit"
+  },
+  {
+    "id": "CMP-078",
+    "title": "Top navigation",
+    "tags": [
+      "navigation",
+      "utility-first"
+    ],
+    "recipe": "Row back/title/actions",
+    "avoid": "Fixed title width",
+    "verify": "Long title usable"
+  },
+  {
+    "id": "CMP-079",
+    "title": "Bottom destinations",
+    "tags": [
+      "navigation",
+      "compact"
+    ],
+    "recipe": "Row selectableGroup with labels",
+    "avoid": "Icons only",
+    "verify": "Selected labels visible"
+  },
+  {
+    "id": "CMP-080",
+    "title": "Side navigation",
+    "tags": [
+      "navigation",
+      "adaptive"
+    ],
+    "recipe": "Column selectable destinations",
+    "avoid": "Duplicate selection",
+    "verify": "Selected route consistent"
+  },
+  {
+    "id": "CMP-081",
+    "title": "Breadcrumbs",
+    "tags": [
+      "navigation",
+      "utility-first"
+    ],
+    "recipe": "FlowRow ancestor links or overflow",
+    "avoid": "Current ambiguous",
+    "verify": "Current not link"
+  },
+  {
+    "id": "CMP-082",
+    "title": "Tab strip",
+    "tags": [
+      "navigation",
+      "selection"
+    ],
+    "recipe": "Row/LazyRow selectable tabs",
+    "avoid": "Selection resets state",
+    "verify": "Resize preserves tab"
+  },
+  {
+    "id": "CMP-083",
+    "title": "Pagination control",
+    "tags": [
+      "navigation",
+      "data-first"
+    ],
+    "recipe": "Previous/next/page text",
+    "avoid": "Tiny targets",
+    "verify": "Bounds correct"
+  },
+  {
+    "id": "CMP-084",
+    "title": "Step indicator",
+    "tags": [
+      "navigation",
+      "form"
+    ],
+    "recipe": "Step count + marks",
+    "avoid": "Dots only",
+    "verify": "Current/total spoken"
+  },
+  {
+    "id": "CMP-085",
+    "title": "Back action",
+    "tags": [
+      "navigation",
+      "interaction"
+    ],
+    "recipe": "Named clickable",
+    "avoid": "Back destructive",
+    "verify": "System/UI agree"
+  },
+  {
+    "id": "CMP-086",
+    "title": "Expandable header",
+    "tags": [
+      "interaction",
+      "disclosure"
+    ],
+    "recipe": "toggleable or clickable + expanded state",
+    "avoid": "Invisible body focus",
+    "verify": "Expansion communicated"
+  },
+  {
+    "id": "CMP-087",
+    "title": "Reorder handle",
+    "tags": [
+      "interaction",
+      "list"
+    ],
+    "recipe": "Drag plus move alternatives",
+    "avoid": "Tiny handle",
+    "verify": "Stable IDs reordered"
+  },
+  {
+    "id": "CMP-088",
+    "title": "Swipe action row",
+    "tags": [
+      "interaction",
+      "list"
+    ],
+    "recipe": "Anchored drag + visible alternative",
+    "avoid": "Accidental delete",
+    "verify": "Cancel restores"
+  },
+  {
+    "id": "CMP-089",
+    "title": "Refresh affordance",
+    "tags": [
+      "interaction",
+      "loading"
+    ],
+    "recipe": "Action/gesture + request gate",
+    "avoid": "Duplicate refresh",
+    "verify": "One in flight"
+  },
+  {
+    "id": "CMP-090",
+    "title": "Zoom controls",
+    "tags": [
+      "interaction",
+      "media"
+    ],
+    "recipe": "Buttons + transformable",
+    "avoid": "Gesture-only zoom",
+    "verify": "Reset accessible"
+  },
+  {
+    "id": "CMP-091",
+    "title": "Media scrubber",
+    "tags": [
+      "interaction",
+      "media"
+    ],
+    "recipe": "Progress semantics + seek callbacks",
+    "avoid": "Preview treated committed",
+    "verify": "Settles on release"
+  },
+  {
+    "id": "CMP-092",
+    "title": "Transport controls",
+    "tags": [
+      "interaction",
+      "media"
+    ],
+    "recipe": "Named play/pause/skip states",
+    "avoid": "Unlabeled icons",
+    "verify": "Actual playback reflected"
+  },
+  {
+    "id": "CMP-093",
+    "title": "Calendar day cell",
+    "tags": [
+      "interaction",
+      "calendar"
+    ],
+    "recipe": "selectable full date/availability",
+    "avoid": "Day number only",
+    "verify": "Full date spoken"
+  },
+  {
+    "id": "CMP-094",
+    "title": "Calendar range cell",
+    "tags": [
+      "interaction",
+      "calendar"
+    ],
+    "recipe": "Date with endpoint context",
+    "avoid": "Color-only range",
+    "verify": "Endpoints clear"
+  },
+  {
+    "id": "CMP-095",
+    "title": "Attachment chip",
+    "tags": [
+      "interaction",
+      "form"
+    ],
+    "recipe": "Filename/size/status/remove",
+    "avoid": "Filename hidden",
+    "verify": "Remove names file"
+  },
+  {
+    "id": "CMP-096",
+    "title": "Image placeholder",
+    "tags": [
+      "feedback",
+      "visual"
+    ],
+    "recipe": "Stable ratio + fallback",
+    "avoid": "Fake asset",
+    "verify": "Layout stable"
+  },
+  {
+    "id": "CMP-097",
+    "title": "Scroll-to-top",
+    "tags": [
+      "navigation",
+      "list"
+    ],
+    "recipe": "Explicit action tied to scroll",
+    "avoid": "Covers content",
+    "verify": "Action and list reachable"
+  },
+  {
+    "id": "CMP-098",
+    "title": "Disclosure row",
+    "tags": [
+      "interaction",
+      "utility-first"
+    ],
+    "recipe": "Clickable label/current value + expanded state",
+    "avoid": "Chevron only cue",
+    "verify": "Expansion named"
+  },
+  {
+    "id": "CMP-099",
+    "title": "Retry action",
+    "tags": [
+      "feedback",
+      "recovery"
+    ],
+    "recipe": "Named clickable tied to failed operation",
+    "avoid": "Retry clears draft",
+    "verify": "Context preserved"
+  },
+  {
+    "id": "CMP-100",
+    "title": "Selectable list row",
+    "tags": [
+      "selection",
+      "list",
+      "utility-first"
+    ],
+    "recipe": "Row + selectable with role and visible selected marker; state owned by caller",
+    "avoid": "Clickable and selectable stacked on the same target",
+    "verify": "Selection and focus are announced once and remain consistent after reordering"
+  }
+]

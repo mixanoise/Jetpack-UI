@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Deterministic local lookup of native Compose pattern specifications."""
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CATEGORIES = {
+    "screens": ("SCR", 100), "layouts": ("LAY", 50),
+    "components": ("CMP", 100), "interactions": ("INT", 40),
+    "motion": ("MOT", 30), "navigation": ("NAV", 20), "data": ("DAT", 30),
+}
+FIELDS = {"id", "title", "tags", "recipe", "avoid", "verify"}
+
+def words(value):
+    return set(re.findall(r"[\w]+", value.casefold()))
+
+def load_catalog(root=ROOT / "patterns"):
+    catalog = []
+    ids = set()
+    for category, (prefix, count) in CATEGORIES.items():
+        path = root / (category + ".json")
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(rows, list) or len(rows) != count:
+            raise ValueError(f"{category}: expected {count} records")
+        titles = set()
+        for i, row in enumerate(rows, 1):
+            if not isinstance(row, dict) or set(row) != FIELDS:
+                raise ValueError(f"{category}: invalid fields at row {i}")
+            rid = f"{prefix}-{i:03d}"
+            if row["id"] != rid or rid in ids:
+                raise ValueError(f"{category}: invalid or duplicate ID {row['id']}")
+            for field in FIELDS - {"tags"}:
+                if not isinstance(row[field], str) or not row[field].strip():
+                    raise ValueError(f"{rid}: empty {field}")
+            title = row["title"].casefold().strip()
+            if title in titles:
+                raise ValueError(f"{rid}: duplicate category title")
+            tags = row["tags"]
+            if (not isinstance(tags, list) or not tags or
+                    any(not isinstance(tag, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", tag) for tag in tags)
+                    or len(set(tags)) != len(tags)):
+                raise ValueError(f"{rid}: invalid tags")
+            titles.add(title)
+            ids.add(rid)
+            catalog.append(dict(row, category=category))
+    return catalog
+
+def search(catalog, query="", category=None, tags=(), pattern_id=None, limit=6):
+    if category is not None and category not in CATEGORIES:
+        raise ValueError("unknown category")
+    if type(limit) is not int or not 1 <= limit <= 30:
+        raise ValueError("limit must be 1..30")
+    terms = words(query)
+    requested = {tag.casefold() for tag in tags}
+    matches = []
+    for row in catalog:
+        if category and row["category"] != category:
+            continue
+        if pattern_id and row["id"] != pattern_id.upper():
+            continue
+        if not requested.issubset(row["tags"]):
+            continue
+        title = words(row["title"])
+        tag_words = words(" ".join(row["tags"]))
+        detail = words(" ".join(row[k] for k in ("recipe", "avoid", "verify")))
+        score = 5 * len(terms & title) + 3 * len(terms & tag_words) + len(terms & detail)
+        if terms and not score:
+            continue
+        matches.append((score, row["id"], row))
+    matches.sort(key=lambda item: (-item[0], item[1]))
+    return [row for _, _, row in matches[:limit]]
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--query", default="")
+    parser.add_argument("--category", choices=tuple(CATEGORIES))
+    parser.add_argument("--tag", action="append", default=[])
+    parser.add_argument("--id", dest="pattern_id")
+    parser.add_argument("--limit", type=int, default=6)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    catalog = load_catalog()
+    if args.check:
+        print(json.dumps({"status": "PASS", "count": len(catalog),
+                          "categories": {k: v[1] for k, v in CATEGORIES.items()}}, indent=2))
+    else:
+        print(json.dumps(search(catalog, args.query, args.category, args.tag,
+                                args.pattern_id, args.limit), indent=2, ensure_ascii=False))
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (ValueError, OSError, KeyError, TypeError) as exc:
+        sys.exit(f"Error: {exc}")
