@@ -1,7 +1,6 @@
 # Living Design System
 
-Project-owned files are the persistent context shared by Claude Code and
-Codex across sessions. This is local versioned documentation and declared
+Codex reuses project-owned files across sessions. This is local versioned documentation and declared
 contracts, not a background service, automatic memory or source-code analyzer.
 
 ## Layout
@@ -87,5 +86,4 @@ Markdown is human-maintained: validator checks presence/nonempty only; it does
 not verify component APIs, actual Kotlin token usage, completeness of the screen
 inventory or decision history. Baseline metadata and approval are declarations.
 Real builds, device checks, accessibility and visual review remain mandatory
-when applicable. Audit-only means do not initialize or record. Both supported
-clients use the same files and need no special memory feature.
+when applicable. Audit-only means do not initialize or record. Codex can read these files without a separate memory service.

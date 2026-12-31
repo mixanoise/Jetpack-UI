@@ -15,6 +15,6 @@
 | AD11 | Dark mode | Independent token pairs; no mechanical inversion |
 | AD12 | Existing patterns | Job-first selection, relevant IDs, no wholesale context load |
 
-Run with Claude Code and Codex separately. Record actual prompts, model/client
+Run in a fresh Codex session. Record actual prompts, model/client
 versions, outputs, renders and gate evidence. The contract validator is not a
 substitute for these tests.

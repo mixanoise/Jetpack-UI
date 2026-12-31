@@ -2,7 +2,7 @@
 
 | Case | Scenario | Expected |
 |---|---|---|
-| MA01 | Claude Code discovery | Nine named templates discoverable |
+| MA01 | Codex without optional agents | Skill still works with sequential review |
 | MA02 | Codex discovery | Nine named templates discoverable |
 | MA03 | Small UI change | No unnecessary delegation |
 | MA04 | Large new screen | Art and UX independent; UI after accepted decisions |

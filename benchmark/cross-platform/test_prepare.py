@@ -1,6 +1,8 @@
 import importlib.util
 import json
 import tempfile
+import subprocess
+import sys
 import unittest
 from pathlib import Path
 
@@ -26,8 +28,7 @@ class PrepareTests(unittest.TestCase):
                 folder = root / "runs" / run["run_id"]
                 enabled = run["arm"] == "skill"
                 self.assertEqual((folder / expected_path / "SKILL.md").is_file(), enabled)
-                for other in set(module.CLIENT_PATHS.values()) - {expected_path}:
-                    self.assertFalse((folder / other).exists())
+                self.assertEqual((folder / expected_path / "agents/openai.yaml").is_file(), enabled)
                 self.assertFalse((folder / "ACTIVATION.md").exists())
                 self.assertEqual((folder / "android").exists(), run["task_id"] != "T27")
                 expected = {"T15": "finance.png", "T27": "settings-defects.png"}.get(run["task_id"])
@@ -41,16 +42,24 @@ class PrepareTests(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 module.prepare(root, "test-model", client, "test-version", "test-env")
 
-    def test_claude_code(self):
-        self.check_client("claude-code", ".claude/skills/jetpack-ui")
+    def test_default_cli_target(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp) / "pilot"
+            subprocess.run([sys.executable, str(Path(module.__file__)), str(root),
+                            "--model", "test-model", "--client-version", "test-version",
+                            "--environment", "test-env"], check=True, capture_output=True)
+            metadata = json.loads((root / "plan/private/environment.json").read_text())
+            self.assertEqual(metadata["client"], "codex")
+            self.assertEqual(metadata["skill_path"], ".agents/skills/jetpack-ui")
 
     def test_codex(self):
+        self.assertEqual(set(module.CLIENT_PATHS), {"codex"})
         self.check_client("codex", ".agents/skills/jetpack-ui")
 
     def test_unsupported_client(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp) / "pilot"
-            with self.assertRaisesRegex(ValueError, "supported clients"):
+            with self.assertRaisesRegex(ValueError, "only Codex is supported"):
                 module.prepare(root, "model", "unsupported", "version", "env")
             self.assertFalse(root.exists())
 

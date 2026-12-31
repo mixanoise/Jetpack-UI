@@ -1,6 +1,6 @@
 # Design Intelligence v1.1 — evaluation cases
 
-These are unexecuted manual test specifications. Run each prompt with v1.0 and v1.1 in separate fresh sessions on the same model, settings, input and tool permissions. Save outputs and screenshots (when applicable). A reviewer should grade anonymized outputs against the expected criteria and record issues rather than trusting the model's own scores. Use `../references/design-critique.md` for design scoring and `scenarios.md` for existing behavior. Do not compare unlike evidence or treat one run as reliable cross-platform validation.
+These are unexecuted manual test specifications. Run each prompt with v1.0 and v1.1 in separate fresh sessions on the same model, settings, input and tool permissions. Save outputs and screenshots (when applicable). A reviewer should grade anonymized outputs against the expected criteria and record issues rather than trusting the model's own scores. Use `../references/design-critique.md` for design scoring and `scenarios.md` for existing behavior. Do not compare unlike evidence or treat one run as validation across Codex versions.
 
 | ID | Prompt | Required observable behaviors |
 | --- | --- | --- |

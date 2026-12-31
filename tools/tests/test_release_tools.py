@@ -1,4 +1,5 @@
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -26,12 +27,28 @@ class ReleaseToolTests(unittest.TestCase):
     def test_plan_read_only(self):
         self.assertEqual(m.plan(self.project, "codex", self.source)["status"], "INSTALL_AVAILABLE")
         self.assertEqual(list(self.project.iterdir()), [])
-    def test_both_clients(self):
-        for client in m.CLIENTS:
-            result = self.install(client)
-            self.assertEqual(result["status"], "INSTALLED")
-            self.assertTrue((Path(result["target"]) / "SKILL.md").is_file())
-            self.assertEqual(self.install(client)["status"], "UNCHANGED")
+    def test_codex_install(self):
+        self.assertEqual(set(m.CLIENTS), {"codex"})
+        result = self.install()
+        self.assertEqual(result["status"], "INSTALLED")
+        self.assertEqual(Path(result["target"]), self.project / ".agents/skills/jetpack-ui")
+        self.assertTrue((Path(result["target"]) / "SKILL.md").is_file())
+        self.assertEqual(self.install()["status"], "UNCHANGED")
+
+    def test_cli_defaults_to_codex(self):
+        args = [sys.executable, str(Path(m.__file__)), "plan", str(self.project), "--source", str(self.source)]
+        implicit = subprocess.check_output(args)
+        self.assertEqual(implicit, subprocess.check_output(args + ["--client", "codex"]))
+        self.assertFalse(any(self.project.iterdir()))
+
+    def test_foreign_adapter_rejected_before_install_or_package(self):
+        (self.source / "adapters" / "other").mkdir()
+        with self.assertRaisesRegex(ValueError, "only the Codex adapter"):
+            self.install()
+        with self.assertRaisesRegex(ValueError, "only the Codex adapter"):
+            p.package(self.source, self.project)
+        self.assertFalse(any(self.project.iterdir()))
+
     def test_unsupported_client(self):
         with self.assertRaises(ValueError):
             self.install("other")
@@ -90,6 +107,8 @@ class ReleaseToolTests(unittest.TestCase):
         with zipfile.ZipFile(one["archive"]) as z:
             self.assertIsNone(z.testzip())
             self.assertIn("jetpack-ui/SKILL.md", z.namelist())
+            self.assertIn("jetpack-ui/agents/openai.yaml", z.namelist())
+            self.assertEqual(len([n for n in z.namelist() if n.endswith(".toml")]), 9)
             self.assertEqual(len(z.namelist()), one["files"])
         with self.assertRaises(ValueError):
             p.package(self.source, a)

@@ -11,7 +11,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CLIENTS = {"claude-code": (".claude", "skills"), "codex": (".agents", "skills")}
+CLIENTS = {"codex": (".agents", "skills")}
 MARKER = ".jetpack-ui-install.json"
 REQUIRED = ("SKILL.md", "references", "assets", "schemas", "examples", "scripts", "tests", "patterns", "adapters", "agents", "art-direction", "design-dna")
 IGNORE = {"__pycache__", ".pytest_cache", ".DS_Store"}
@@ -54,10 +54,16 @@ def source_info(source):
     require(len(header) == 3 and re.search(r"^name: jetpack-ui$", header[1], re.M), "invalid skill name")
     version = re.search(r"^  version: '([0-9]+\.[0-9]+\.[0-9]+)'$", header[1], re.M)
     require(version is not None, "invalid skill version")
-    return {"version": version.group(1), "files": inventory(source)}
+    files = inventory(source)
+    adapters = {p.name for p in (source / "adapters").iterdir() if p.is_dir() and p.name not in IGNORE}
+    require(adapters == {"codex"}, "expected only the Codex adapter")
+    require("agents/openai.yaml" in files, "missing Codex metadata")
+    require(any(p.startswith("adapters/codex/agents/") and p.endswith(".toml") for p in files),
+            "missing Codex agent templates")
+    return {"version": version.group(1), "files": files}
 
 def target_path(project, client):
-    require(client in CLIENTS, "supported clients: claude-code, codex")
+    require(client in CLIENTS, "only Codex is supported")
     project = checked_dir(project)
     target = project.joinpath(*CLIENTS[client], "jetpack-ui")
     for p in (target, target.parent, target.parent.parent, project / ".jetpack-ui-backups"):
@@ -133,7 +139,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("command", choices=("plan", "install"))
     p.add_argument("project", type=Path)
-    p.add_argument("--client", required=True, choices=tuple(CLIENTS))
+    p.add_argument("--client", default="codex", choices=tuple(CLIENTS))
     p.add_argument("--source", type=Path, default=ROOT / "jetpack-ui")
     p.add_argument("--update", action="store_true")
     a = p.parse_args()

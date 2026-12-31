@@ -30,21 +30,23 @@ class AgentRunTests(unittest.TestCase):
         self.assertEqual(len(roles), 9)
         self.assertEqual({r["id"] for r in roles}, agent.ROLES)
         self.assertEqual([r["id"] for r in roles if r["access"] == "writer"], ["compose-engineer"])
+        templates = ROOT / "adapters/codex/agents"
+        self.assertEqual({p.name for p in templates.iterdir()},
+                         {"jetpack-ui-" + role + ".toml" for role in agent.ROLES})
         for r in roles:
             name = "jetpack-ui-" + r["id"]
             for ref in r["references"]:
                 self.assertTrue((ROOT / "references" / (ref + ".md")).is_file())
-            cc = (ROOT / "adapters/claude-code/agents" / (name + ".md")).read_text()
-            self.assertIn("name: " + name, cc)
-            if r["access"] == "readonly":
-                self.assertIn("tools: Read, Grep, Glob\n", cc)
-            raw = (ROOT / "adapters/codex/agents" / (name + ".toml")).read_text()
+            raw = (templates / (name + ".toml")).read_text(encoding="utf-8")
             if tomllib is None:
                 self.assertIn("name = " + agent.json.dumps(name), raw)
                 continue
             co = tomllib.loads(raw)
             self.assertEqual(co["name"], name)
+            self.assertTrue(co["description"])
             self.assertTrue(co["developer_instructions"])
+            if r["access"] == "readonly":
+                self.assertIn("Read-only role", co["developer_instructions"])
             self.assertNotIn("sandbox_mode", co)
             self.assertNotIn("approval_policy", co)
 

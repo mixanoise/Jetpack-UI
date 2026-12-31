@@ -1,4 +1,4 @@
-Current target: jetpack-ui v3.0.0, native Agent Skills for Claude Code and Codex.
+Current target: jetpack-ui v3.0.0, native skill for Codex only.
 Source directory: ../jetpack-ui/
 For experiments, record the exact installed source tree SHA-256 and repository commit via cross-platform/prepare.py. No fixed ZIP checksum is claimed for v3.0.0.
 

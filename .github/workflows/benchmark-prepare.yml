@@ -2,19 +2,12 @@ name: Prepare benchmark pilot
 on:
   workflow_dispatch:
     inputs:
-      client:
-        description: Native client for the prepared bundles
-        required: true
-        type: choice
-        options:
-          - codex
-          - claude-code
       model:
         description: Exact model identifier recorded in the bundle metadata
         required: true
         type: string
       client_version:
-        description: Exact client version recorded in the bundle metadata
+        description: Exact Codex version recorded in the bundle metadata
         required: true
         type: string
 permissions:
@@ -28,11 +21,13 @@ jobs:
         with:
           python-version: '3.11'
       - name: Prepare isolated pilot bundles
+        env:
+          MODEL_ID: ${{ inputs.model }}
+          CODEX_VERSION: ${{ inputs.client_version }}
         run: |
           python benchmark/cross-platform/prepare.py "$RUNNER_TEMP/jetpack-ui-pilot" \
-            --client "${{ inputs.client }}" \
-            --client-version "${{ inputs.client_version }}" \
-            --model "${{ inputs.model }}" \
+            --client-version "$CODEX_VERSION" \
+            --model "$MODEL_ID" \
             --environment "github-actions-prepare-only"
       - name: Confirm bundles are prepared and unrun
         run: |
@@ -42,10 +37,15 @@ jobs:
           root = Path(os.environ['RUNNER_TEMP']) / 'jetpack-ui-pilot'
           meta = json.loads((root / 'plan' / 'private' / 'environment.json').read_text(encoding='utf-8'))
           assert meta['status'] == 'PREPARED_NOT_RUN', meta
+          assert meta['client'] == 'codex', meta
+          assert meta['skill_path'] == '.agents/skills/jetpack-ui', meta
+          assert len(list(root.glob('runs/*/.agents/skills/jetpack-ui/SKILL.md'))) == 6
           print(meta['status'], meta['client'], meta['model'])
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: jetpack-ui-benchmark-pilot-${{ inputs.client }}
+          name: jetpack-ui-benchmark-pilot-codex
           path: ${{ runner.temp }}/jetpack-ui-pilot
+          # The six skill bundles contain the hidden .agents directory.
+          include-hidden-files: true
           if-no-files-found: error

@@ -1,10 +1,9 @@
 # Installation / Установка
 
-Supported clients: **Claude Code and Codex only**. Use the complete `jetpack-ui/` directory from the repository, not the repository root or an isolated SKILL.md. Review scripts and permissions before use.
+**Codex is the only supported client.** Use the complete `jetpack-ui/` directory from the repository, not the repository root or an isolated SKILL.md. Review scripts and permissions before use.
 
 | Client | Project installation directory | Invocation |
 |---|---|---|
-| Claude Code | `.claude/skills/jetpack-ui/` | `/jetpack-ui` or explicit natural-language request |
 | Codex | `.agents/skills/jetpack-ui/` | `$jetpack-ui` or explicit natural-language request |
 
 ## Managed local installation (recommended)
@@ -12,13 +11,13 @@ Supported clients: **Claude Code and Codex only**. Use the complete `jetpack-ui/
 From a reviewed checkout of the repository, Python 3.9+. Use `python3`, or `python` on Windows when `python3` is unavailable:
 
 ```sh
-python3 tools/manage_skill.py plan /path/to/project --client codex
-python3 tools/manage_skill.py install /path/to/project --client codex
-# For Claude Code, use --client claude-code instead.
+python3 tools/manage_skill.py plan /path/to/project
+python3 tools/manage_skill.py install /path/to/project
 # After reviewing and checking out a new version:
-python3 tools/manage_skill.py install /path/to/project --client codex --update
+python3 tools/manage_skill.py install /path/to/project --update
 ```
 
+The optional `--client codex` argument remains valid. Other client names are rejected before any write.
 No download, model invocation or global configuration change is performed.
 The manager refuses unmanaged or locally modified installs and downgrades;
 updates require explicit consent and preserve a backup outside discovery paths.
@@ -33,11 +32,6 @@ manual migration: preserve the old copy outside discovery paths first.
 From the cloned Jetpack-UI repository (replace the target path; ensure destination does not already contain a skill of the same name):
 
 ```sh
-# Claude Code
-mkdir -p /path/to/project/.claude/skills
-cp -R jetpack-ui /path/to/project/.claude/skills/
-
-# Codex
 mkdir -p /path/to/project/.agents/skills
 cp -R jetpack-ui /path/to/project/.agents/skills/
 ```
@@ -48,15 +42,14 @@ Optional native role templates: see [SUBAGENTS.md](SUBAGENTS.md). Installing the
 
 ## Smoke check
 
-1. Confirm discovery of `jetpack-ui` in the selected client.
+1. Confirm discovery of `jetpack-ui` in Codex.
 2. Request a settings screen specification without code or Material.
 3. Request implementation of a component and then a read-only audit.
 4. Record which references were consulted and which checks actually ran.
 
-The two routes are supported targets, not claims of successful live installation. Android compilation and device behavior require separate evidence.
+Confirm discovery in a fresh Codex session after installing. Android compilation and device behavior require separate evidence.
 
 ## Official references
 
 - Agent Skills: https://agentskills.io/specification
-- Claude Code: https://code.claude.com/docs/en/skills
 - Codex: https://developers.openai.com/codex/skills

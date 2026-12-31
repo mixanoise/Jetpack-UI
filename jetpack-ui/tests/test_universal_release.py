@@ -37,14 +37,18 @@ class UniversalReleaseTests(unittest.TestCase):
             with self.subTest(path=p):
                 json.loads(p.read_text(encoding='utf-8'))
 
-    def test_supported_clients(self):
-        install = (ROOT/'adapters/INSTALL.md').read_text(encoding='utf-8')
-        rows = re.findall(r'^\| (Claude Code|Codex) \|', install, re.M)
-        self.assertEqual(set(rows), {'Claude Code', 'Codex'})
-        self.assertEqual(len(rows), 2)
-        self.assertIn('.claude/skills/jetpack-ui/', install)
-        self.assertIn('.agents/skills/jetpack-ui/', install)
-        self.assertFalse((ROOT/'adapters/UNIVERSAL-PROMPT.md').exists())
+    def test_codex_installation(self):
+        folder = ROOT / "adapters"
+        self.assertEqual({p.name for p in folder.iterdir() if p.is_dir()}, {"codex"})
+        install = (folder / "INSTALL.md").read_text(encoding="utf-8")
+        self.assertIn("`.agents/skills/jetpack-ui/`", install)
+        self.assertIn("`$jetpack-ui`", install)
+        self.assertFalse((folder / "UNIVERSAL-PROMPT.md").exists())
+
+    def test_codex_metadata(self):
+        metadata = (ROOT / "agents/openai.yaml").read_text(encoding="utf-8")
+        self.assertIn('display_name: "Jetpack-UI"', metadata)
+        self.assertRegex(metadata, r"(?m)^  default_prompt: .*\$jetpack-ui\b")
 
     def test_module_coverage(self):
         text = (ROOT/'SKILL.md').read_text(encoding='utf-8')
