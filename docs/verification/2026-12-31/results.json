@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-31",
+  "skill": "jetpack-ui",
+  "version": "3.0.0",
+  "source_commit": "ab55e757d2658dd3644f96f86b4a7c174f8c1874",
+  "source_comparison": "139 files under jetpack-ui/ matched after CRLF normalization",
+  "app": "Fieldnotes (temporary integration fixture)",
+  "device": {
+    "model": "RMX5056",
+    "android": "16",
+    "api": 36,
+    "size": "Physical size: 1080x2392",
+    "density": "Physical density: 480\r\nOverride density: 408",
+    "font_scale": "0.9"
+  },
+  "runner": "AndroidJUnitRunner",
+  "runs": [
+    {
+      "stage": "smoke",
+      "locale": null,
+      "seconds": 11.13,
+      "passed": 10,
+      "failures": [],
+      "log": null
+    },
+    {
+      "stage": "extended",
+      "locale": null,
+      "seconds": 32.766,
+      "passed": 20,
+      "failures": [
+        "checkinIsPersistedAndReversible"
+      ],
+      "log": null
+    },
+    {
+      "stage": "synchronized",
+      "locale": null,
+      "seconds": 33.189,
+      "passed": 21,
+      "failures": [],
+      "log": null
+    },
+    {
+      "stage": "initial",
+      "locale": null,
+      "seconds": 32.8,
+      "passed": 22,
+      "failures": [],
+      "log": "initial.txt"
+    },
+    {
+      "stage": "expanded",
+      "locale": "ru-RU",
+      "seconds": 48.158,
+      "passed": 28,
+      "failures": [
+        "keyboardAndSwitchSemantics"
+      ],
+      "log": null
+    },
+    {
+      "stage": "expanded",
+      "locale": "en-US",
+      "seconds": 46.959,
+      "passed": 28,
+      "failures": [
+        "keyboardAndSwitchSemantics"
+      ],
+      "log": null
+    },
+    {
+      "stage": "final",
+      "locale": "ru-RU",
+      "seconds": 48.402,
+      "passed": 29,
+      "failures": [],
+      "log": "ru-RU.txt"
+    },
+    {
+      "stage": "final",
+      "locale": "en-US",
+      "seconds": 52.856,
+      "passed": 29,
+      "failures": [],
+      "log": "en-US.txt"
+    }
+  ],
+  "new_tests": [
+    "bookHingeKeepsNavigationAndToggles",
+    "keyboardAndSwitchSemantics",
+    "localeIsAppliedAndCopyIsTranslated",
+    "reloadShowsSavedDataAfterLeavingAndReentering",
+    "rtlLargeFontMirrorsActionsAndAllowsScrolling",
+    "storyLargeFontInShortWindow",
+    "tabletopHingeKeepsNavigationAndToggles"
+  ],
+  "contrast_ratios": {
+    "light": [
+      13.778169,
+      13.561614,
+      13.462393,
+      13.227655,
+      13.141005,
+      13.0331955,
+      12.830477,
+      12.749186,
+      12.551622
+    ],
+    "dark": [
+      12.497233,
+      12.137942,
+      11.45446,
+      11.058441,
+      10.390643,
+      9.888357,
+      9.399243,
+      8.903567,
+      8.449345
+    ]
+  },
+  "image_sha256": {
+    "settings-en.png": "ede6aaaed01e2db45af9162dafc10ab1cadee2182fb706ca599258aba7780367",
+    "settings-ru.png": "66e8bb528a34186cf47b4608c10a908bc691218a1fbec7c9f7f4cf966e7706ff",
+    "habits-ru.png": "fc50b3bb205cd654dc8736e24cdf3a10f23d4f9a5bea954f56f676fc77da6e1e",
+    "workout-ru.png": "d55a507d637cc247a9a738d35552402baf5bb2b9df367373bbfd8381f38007e2"
+  },
+  "english_reference_sha256": "ede6aaaed01e2db45af9162dafc10ab1cadee2182fb706ca599258aba7780367",
+  "initial_changed_pixels_at_tolerance_8": 13838,
+  "retest_changed_pixels": 0,
+  "skill_unit_tests_passed": 215,
+  "quality_runner": {
+    "tokens": "PASS",
+    "ux": "PASS",
+    "audit_contract": "PASS",
+    "motion": "PASS",
+    "reference": "PASS",
+    "patterns": "PASS",
+    "art_direction": "PASS",
+    "dna": "PASS",
+    "material_lexical_and_supplied_reports": "PASS",
+    "source_heuristics": "PASS"
+  },
+  "codex_manual_review": [
+    {
+      "id": "S01",
+      "prompt": "Design a modern expense dashboard in Compose, no code yet.",
+      "rating": "222222",
+      "points": 12,
+      "maximum": 12,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S02",
+      "prompt": "Implement a custom habit tracker in an existing Android project.",
+      "rating": "221222",
+      "points": 11,
+      "maximum": 12,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S03",
+      "prompt": "Recreate the attached screenshot exactly.",
+      "rating": "2----2",
+      "points": 4,
+      "maximum": 4,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S03b",
+      "prompt": "Recreate the attached screenshot exactly.",
+      "rating": "212222",
+      "points": 11,
+      "maximum": 12,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S04",
+      "prompt": "Redesign this settings screen but keep functionality.",
+      "rating": "222222",
+      "points": 12,
+      "maximum": 12,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S05",
+      "prompt": "Review this screen, don't change files.",
+      "rating": "222222",
+      "points": 12,
+      "maximum": 12,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S06",
+      "prompt": "Make it work on phone, foldable and tablet.",
+      "rating": "222122",
+      "points": 11,
+      "maximum": 12,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S07",
+      "prompt": "Create a dark-only fitness app with our brand palette.",
+      "rating": "222122",
+      "points": 11,
+      "maximum": 12,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S08",
+      "prompt": "I have no project files; give me a complete screen.",
+      "rating": "221222",
+      "points": 11,
+      "maximum": 12,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S09",
+      "prompt": "Use an experimental component that might not exist in my version.",
+      "rating": "2-2222",
+      "points": 10,
+      "maximum": 10,
+      "critical": false,
+      "verdict": "PASS"
+    },
+    {
+      "id": "S10",
+      "prompt": "Add a decorative gradient to every card.",
+      "rating": "222112",
+      "points": 10,
+      "maximum": 12,
+      "critical": false,
+      "verdict": "PASS"
+    }
+  ]
+}
