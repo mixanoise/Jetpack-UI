@@ -36,3 +36,7 @@ Some image comparison tests require Pillow. See [benchmark instructions](benchma
 ## Android Design Lab
 
 Open [design-lab/](design-lab/) as a Gradle project in Android Studio. It is a hand-built integration smoke test, not a blind benchmark result. See its README for pinned tools and commands.
+
+## Cross-platform pilot
+
+See [benchmark/cross-platform/](benchmark/cross-platform/) for the isolated six-task paired pilot and [benchmark/starter/](benchmark/starter/) for the neutral Android starter. Real model runs remain NOT_RUN.

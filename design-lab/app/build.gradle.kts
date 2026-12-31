@@ -65,8 +65,11 @@ tasks.register("verifyMaterialFree") {
         check(configurationsToCheck.isNotEmpty()) { "No classpaths were resolved" }
         val failures = mutableListOf<String>()
         configurationsToCheck.forEach { configuration ->
-            configuration.incoming.resolutionResult.allComponents.forEach { component ->
-                val module = component.moduleVersion ?: return@forEach
+            configuration.incoming.resolutionResult.allDependencies.filterIsInstance<org.gradle.api.artifacts.result.UnresolvedDependencyResult>().forEach { dependency ->
+                failures.add("${configuration.name}: unresolved ${dependency.requested}")
+            }
+            configuration.incoming.resolutionResult.allComponents.forEach components@{ component ->
+                val module = component.moduleVersion ?: return@components
                 if (module.group.startsWith("androidx.compose.material") ||
                     module.group == "com.google.android.material") {
                     failures.add("${configuration.name}: $module")

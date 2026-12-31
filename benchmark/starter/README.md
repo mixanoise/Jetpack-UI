@@ -1,0 +1,14 @@
+# Compose benchmark starter
+
+Neutral empty Android project. No skill, custom theme, design tokens, example UI,
+reference solutions or task-specific code. Use the same snapshot for both arms.
+Requires JDK 17, Gradle 8.9, SDK 35; the pinned Gradle dependencies are identical
+to the Design Lab where applicable. No wrapper is bundled.
+
+    gradle :app:assembleDebug :app:verifyMaterialFree
+
+After the task, add the requested tests; capture actual emulator output. Audit-only
+tasks do not need an Android project. This starter is not a completed task.
+
+The evaluator, not the model, must independently inspect the resulting dependency
+graph and build output. Do not accept a modified guard task as evidence of compliance.

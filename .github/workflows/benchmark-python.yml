@@ -1,0 +1,25 @@
+name: Benchmark tooling
+on:
+  push:
+    paths:
+      - 'benchmark/**'
+      - 'jetpack-ui/**'
+      - '.github/workflows/benchmark-python.yml'
+  pull_request:
+    paths:
+      - 'benchmark/**'
+      - 'jetpack-ui/**'
+      - '.github/workflows/benchmark-python.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s benchmark/tests -p 'test_*.py'
+      - run: python -m unittest discover -s benchmark/cross-platform -p 'test_*.py'
