@@ -13,4 +13,4 @@
 | TL09 | Missing Gradle report | Quality runner remains incomplete |
 | TL10 | All bundled contracts valid | Android/render/accessibility remain NOT_RUN |
 
-Repeat in both supported clients using real project evidence.
+Repeat in a fresh Codex session using real project evidence.

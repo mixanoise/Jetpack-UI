@@ -7,10 +7,10 @@ your Git client, not the installer):
 
     git clone https://github.com/mixanoise/Jetpack-UI.git
     cd Jetpack-UI
-    python3 tools/manage_skill.py plan /path/to/project --client codex
-    python3 tools/manage_skill.py install /path/to/project --client codex
+    python3 tools/manage_skill.py plan /path/to/project
+    python3 tools/manage_skill.py install /path/to/project
 
-Use `--client claude-code` for Claude Code. For an explicit update, review a
+The installer targets Codex only. For an explicit update, review a
 new checkout and add `--update`. Local modifications and unmanaged installs
 are refused; backups are retained in project/.jetpack-ui-backups/. The manager
 does not fetch updates, edit global config or install optional subagents.

@@ -1,8 +1,7 @@
 # Release and delivery workflow
 
 Jetpack-UI 3.0 integrates all existing modules; it is a versioned skill package,
-not certification of every generated Android app. Supported clients are Claude
-Code and Codex only. Use Foundation/UI/Runtime/Animation, no Material 2/3,
+not certification of every generated Android app. Codex is the only supported client. Use Foundation/UI/Runtime/Animation, no Material 2/3,
 Material icons, ripple, adaptive libraries or classic Android Material.
 
 ## Integration checks (skill root)
@@ -26,7 +25,7 @@ Pillow is optional for image tools; missing capability must be disclosed.
   project; a demo build is not proof for another app.
 - Actual equivalent renders, compact/expanded, themes, text scaling,
   localization, keyboard/IME, focus, TalkBack and relevant interactions.
-- Real Claude Code and Codex discovery/activation, native agent permissions and
+- Real Codex discovery and activation, native agent permissions and
   delegation checks when used; no claim from templates alone.
 - Blind paired benchmark with frozen model versions and inputs before claiming
   measurable design or productivity improvement.

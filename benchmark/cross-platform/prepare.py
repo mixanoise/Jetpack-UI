@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 BENCH = ROOT / "benchmark"
 PILOT = ("T01", "T06", "T11", "T15", "T22", "T27")
-CLIENT_PATHS = {"claude-code": ".claude/skills/jetpack-ui", "codex": ".agents/skills/jetpack-ui"}
+CLIENT_PATHS = {"codex": ".agents/skills/jetpack-ui"}
 IGNORED = shutil.ignore_patterns("__pycache__", "*.pyc", ".git", ".gradle", "build", "local.properties", ".idea", ".venv")
 
 def tree_hash(root):
@@ -32,7 +32,7 @@ def prepare(destination, model, client, client_version, environment, seed=2026):
     if destination == ROOT or ROOT in destination.parents:
         raise ValueError("choose an output directory outside the repository")
     if client not in CLIENT_PATHS:
-        raise ValueError("supported clients: claude-code, codex")
+        raise ValueError("only Codex is supported")
     if not all(isinstance(v, str) and v.strip() for v in (model, client_version, environment)):
         raise ValueError("model, client version and environment are required")
     destination.mkdir(parents=True, exist_ok=False)
@@ -79,7 +79,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("destination", type=Path)
     parser.add_argument("--model", required=True)
-    parser.add_argument("--client", choices=tuple(CLIENT_PATHS), required=True)
+    parser.add_argument("--client", choices=tuple(CLIENT_PATHS), default="codex")
     parser.add_argument("--client-version", required=True)
     parser.add_argument("--environment", required=True)
     parser.add_argument("--seed", type=int, default=2026)

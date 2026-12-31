@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jetpack-UI"
+  short_description: "Design, build and review native Android UIs in Compose"
+  default_prompt: "Use $jetpack-ui to design, implement or audit a native Android screen in Jetpack Compose without Material."

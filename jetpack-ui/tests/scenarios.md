@@ -1,6 +1,6 @@
 # Behavioral acceptance scenarios
 
-These are manual evaluation prompts, not executed automated tests. Run them in each target agent with a fresh context and compare actual output to expectations.
+These are manual evaluation prompts, not executed automated tests. Run them in fresh Codex sessions and compare actual output to expectations.
 
 | Prompt | Expected behavior |
 | --- | --- |

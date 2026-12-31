@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Targets Codex exclusively. The installer and benchmark default to Codex and keep accepting `--client codex`. The package includes nine Codex TOML templates and skill picker metadata.
+- Removes the alternate client adapter from new packages. Existing installations outside the selected Codex project remain untouched.
+
 - Corrects documentation drift: 173 manual acceptance scenarios, Visual Critic as a shipped module, changelog order, and Windows `python` fallback.
 - Tightens contract validators: known token roles, screen patterns reviewed against the profile, and complete gate-owner reports before DECLARED_PASS.
 - Adds Gradle Wrapper 8.9 to Design Lab and the benchmark starter, lexical Material scans in Android CI, and a workflow that prepares GitHub benchmark bundles without claiming model results.

@@ -1,6 +1,6 @@
 # Design system acceptance scenarios (manual / agent evaluation)
 
-Run on target agents against the same briefs. Record actual outputs, build/render evidence, and blockers; these cases have not been executed on clients.
+Run in Codex against the same briefs. Record actual outputs, build/render evidence, and blockers; these cases have not been executed in Codex.
 
 1. New premium finance app: provide a cohesive semantic palette and resolved JSON, both themes and typography; avoid raw hex in screen code.
 2. Existing app with custom typography: preserve project theme and font resources; propose minimal token changes, no unsolicited migrations.

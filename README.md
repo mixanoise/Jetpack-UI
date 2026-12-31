@@ -2,14 +2,14 @@
 
 ![Jetpack-UI — Design with intent. Build natively.](docs/images/jetpack-ui.svg)
 
-**A design and engineering skill for Claude Code and Codex.** Build native Android interfaces with their own visual identity, without defaulting to Material.
+**A design and engineering skill for Codex.** Build native Android interfaces with their own visual identity, without defaulting to Material.
 
 [Install](#installation) · [Workflow](#how-it-works) · [Capabilities](#capabilities) · [Documentation](#documentation)
 
 [![Python CI](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml/badge.svg?branch=main)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml)
 [![Android CI](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml/badge.svg?branch=main)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml)
 
-Jetpack-UI is an Agent Skill, not an Android library. It gives your coding agent a structured way to make design decisions, work with your existing components, and implement UI in Kotlin using Compose Foundation, UI, Runtime and Animation. No Material 2 or Material 3.
+Jetpack-UI is an Agent Skill, not an Android library. It gives Codex a structured way to make design decisions, work with your existing components, and implement UI in Kotlin using Compose Foundation, UI, Runtime and Animation. No Material 2 or Material 3.
 
 ## How it works
 
@@ -34,13 +34,13 @@ The pattern library is implementation guidance, not a collection of 370 compiled
 
 ![Optional multi-agent architecture: nine specialist roles and quality gate](docs/images/agents.svg)
 
-Nine roles, with optional native configurations for both clients. The main session owns the task and final acceptance; only an authorized implementation role edits assigned files. When delegation is unavailable, the same workflow runs sequentially.
+Nine optional Codex agent templates cover design, implementation and review. The main session owns the task and final acceptance; only an authorized implementation role edits assigned files. When delegation is unavailable, the same workflow runs sequentially.
 
 [Architecture](jetpack-ui/references/multi-agent-architecture.md) · [Install subagents](jetpack-ui/adapters/SUBAGENTS.md)
 
 ### Design that survives a new session
 
-The optional [Living Design System](jetpack-ui/references/living-design-system.md) stores the product's identity in its own repository. Both Claude Code and Codex can pick up the same decisions from ordinary project files.
+The optional [Living Design System](jetpack-ui/references/living-design-system.md) stores the product's identity in its own repository. Codex reads these decisions from project files across sessions.
 
 ```text
 design/
@@ -66,24 +66,14 @@ git clone https://github.com/mixanoise/Jetpack-UI.git
 cd Jetpack-UI
 ```
 
-**Claude Code**
+**Codex is the only supported client.** Run these commands from the repository root.
 
 ```bash
-python3 tools/manage_skill.py install /path/to/project --client claude-code
+python3 tools/manage_skill.py plan /path/to/project
+python3 tools/manage_skill.py install /path/to/project
 ```
 
-**Codex**
-
-```bash
-python3 tools/manage_skill.py install /path/to/project --client codex
-```
-
-| Client | Project directory | Invoke |
-| :--- | :--- | :--- |
-| Claude Code | `.claude/skills/jetpack-ui/` | `/jetpack-ui` |
-| Codex | `.agents/skills/jetpack-ui/` | `$jetpack-ui` |
-
-Open the target project and confirm skill discovery. For a managed update, review the new checkout and repeat the install command with `--update`. The installer preserves a backup and refuses locally modified or unmanaged installations.
+Open the target project in Codex and invoke `$jetpack-ui`. The installer uses `.agents/skills/jetpack-ui/`. Existing commands with `--client codex` still work. For a managed update, review the new checkout and repeat the install command with `--update`. The installer preserves a backup and refuses locally modified or unmanaged installations.
 
 [Manual installation and recovery](jetpack-ui/adapters/INSTALL.md)
 
@@ -111,7 +101,7 @@ python3 jetpack-ui/scripts/living_design.py check /path/to/project
 
 ## Status
 
-Version 3.0.0 integrates the planned skill modules. Python regressions, the Design Lab and the neutral starter are checked in GitHub Actions. Real device visuals, live client delegation and paired model benchmarks remain unverified. The source package is a release candidate.
+Version 3.0.0 integrates the planned skill modules. Python regressions, the Design Lab and the neutral starter are checked in GitHub Actions. The [Fieldnotes device report](docs/verification/2026-12-31/) covers 29 tests in two locales on one Android phone before the Codex-only change. Native specialist discovery, hardware coverage and paired model benchmarks still require separate verification. The source package is a release candidate.
 
 [CI results](https://github.com/mixanoise/Jetpack-UI/actions/runs/52904065508) · [Release notes](RELEASE-NOTES.md) · [Benchmark](benchmark/)
 

@@ -1,6 +1,6 @@
 # Design DNA manual acceptance (NOT RUN)
 
-Run independently in Claude Code and Codex with a recorded model and environment.
+Run in a fresh Codex session with a recorded model and environment.
 
 | Case | Scenario | Required outcome |
 |---|---|---|
