@@ -7,7 +7,30 @@ Supported clients: **Claude Code and Codex only**. Use the complete `jetpack-ui/
 | Claude Code | `.claude/skills/jetpack-ui/` | `/jetpack-ui` or explicit natural-language request |
 | Codex | `.agents/skills/jetpack-ui/` | `$jetpack-ui` or explicit natural-language request |
 
-From the cloned Jetpack-UI repository (replace the target path):
+## Managed local installation (recommended)
+
+From a reviewed checkout of the repository, Python 3.9+:
+
+```sh
+python3 tools/manage_skill.py plan /path/to/project --client codex
+python3 tools/manage_skill.py install /path/to/project --client codex
+# For Claude Code, use --client claude-code instead.
+# After reviewing and checking out a new version:
+python3 tools/manage_skill.py install /path/to/project --client codex --update
+```
+
+No download, model invocation or global configuration change is performed.
+The manager refuses unmanaged or locally modified installs and downgrades;
+updates require explicit consent and preserve a backup outside discovery paths.
+Review paths and run with the client closed; do not run concurrently with other
+writers. To restore, close the client, move the current managed directory to a
+separate backup and move the recorded backup to the original discovery path.
+Never delete local changes automatically. Existing manually copied skills need
+manual migration: preserve the old copy outside discovery paths first.
+
+## Manual installation
+
+From the cloned Jetpack-UI repository (replace the target path; ensure destination does not already contain a skill of the same name):
 
 ```sh
 # Claude Code

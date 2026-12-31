@@ -1,0 +1,88 @@
+name: Publish Jetpack-UI 3.0 prerelease
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: jetpack-ui-v3-release
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install Pillow
+      - run: |
+          python -m unittest discover -s jetpack-ui/tests -p 'test_*.py'
+          python -m unittest discover -s tools/tests -p 'test_*.py'
+          python -m unittest discover -s benchmark/tests -p 'test_*.py'
+          python -m unittest discover -s benchmark/cross-platform -p 'test_*.py'
+          python jetpack-ui/scripts/find_patterns.py --check
+      - name: Validate living design context
+        run: |
+          python - <<'PY'
+          import sys
+          from pathlib import Path
+          sys.path.insert(0, 'jetpack-ui/scripts')
+          from living_design import check, load
+          assert check(Path('design-lab'))['status'] in ('CONTEXT_MATCH', 'REVIEW_REQUIRED')
+          assert load(Path('design-lab/design/TOKENS.json')) == load(Path('jetpack-ui/examples/design-tokens.json'))
+          PY
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+      - name: Verify both Android projects
+        run: |
+          (cd design-lab && gradle --no-daemon :app:assembleDebug :app:testDebugUnitTest :app:verifyMaterialFree)
+          (cd benchmark/starter && gradle --no-daemon :app:assembleDebug :app:verifyMaterialFree)
+      - name: Package exact version
+        run: |
+          mkdir dist
+          python tools/package_skill.py dist
+          cd dist
+          test -f jetpack-ui-v3.0.0.zip
+          sha256sum -c jetpack-ui-v3.0.0.zip.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-3.0.0
+          path: dist/
+          if-no-files-found: error
+  publish:
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-3.0.0
+          path: dist
+      - name: Publish new prerelease only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_SHA: ${{ github.sha }}
+        run: |
+          (cd dist && sha256sum -c jetpack-ui-v3.0.0.zip.sha256)
+          existing=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v3.0.0" --jq '.[] | select(.ref == "refs/tags/v3.0.0") | .ref')
+          if [ -n "$existing" ]; then
+            echo 'Tag already exists; refusing to overwrite.'
+            exit 1
+          fi
+          gh release create v3.0.0 dist/jetpack-ui-v3.0.0.zip dist/jetpack-ui-v3.0.0.zip.sha256 --target "$TARGET_SHA" --title "Jetpack-UI 3.0.0" --notes-file RELEASE-NOTES.md --prerelease

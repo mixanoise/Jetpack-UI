@@ -2,7 +2,7 @@
 name: jetpack-ui
 description: Design, implement, audit, and redesign native Android UI with Kotlin and Jetpack Compose. Use for Android UI/UX, custom Material-free design systems, screens, components, navigation, adaptive layout, accessibility, motion, visual critique, or screenshot-to-Compose implementation.
 metadata:
-  version: '2.6.0'
+  version: '3.0.0'
   language: 'en'
 ---
 
@@ -51,25 +51,15 @@ For substantial tasks, optionally coordinate relevant specialist roles; keep sma
 6. **Verify.** Run the relevant checks in Workflow and QA; for substantial work apply Visual Critic with evidence. Inspect actual renders if available, compare equivalent captures, and preserve approved baselines. Pixel metrics do not prove usability. The weighted design score is a target, not evidence of readiness. Critical defects block acceptance; required unrun checks block a verified-ready claim. Use at most two automatic refinement iterations by default; report remaining issues rather than looping. Check source imports, dependency declarations and actual Gradle reports for forbidden dependencies.
 7. **Deliver.** Provide the requested design/code/audit, concise rationale, changed files if applicable, assumptions, integration steps and a check ledger (PASS, FAIL, NOT RUN, N/A with evidence). Separate contract validation, source review, compilation, rendered UI, device behavior, accessibility and performance. Report critical defects and blockers. For audits include severity, location, observed evidence, impact, fix and verification for each issue.
 
-## Optional tools and templates
+## Optional tools
 
-Run from the skill directory with Python 3.9+ (or a compatible available runtime); use absolute paths for target files when needed. Inspect scripts before executing; never overwrite existing project files without permission. All core workflows have manual alternatives.
+Read [tooling and automation](references/tooling-automation.md) for exact commands and [release workflow](references/release-workflow.md) for integration checks. Use Python 3.9+ from the skill directory, inspect scripts first and provide explicit paths. No required shell or network. Never overwrite project files without permission.
 
-- Living design: `python3 scripts/living_design.py check /path/to/project`; explicit initialization and revision recording only with authorization, see living design system reference.
-- Tooling: `python3 scripts/ui_tools.py --help`; contrast, palette, inventory, heuristic lint and component/preview scaffolds. `python3 scripts/quality_runner.py --help` for bundled contract checks and optional source/report inputs.
-- Agent ledger: `python3 scripts/validate_agent_run.py examples/agent-run.json`; checks declarations, not actual agent execution.
-- Design DNA: `python3 scripts/design_dna.py validate examples/DESIGN-DNA.json --art examples/art-direction-contract.json --tokens examples/design-tokens.json`; [brief](assets/design-dna-brief.md).
-- Art direction: `python3 scripts/validate_art_direction.py examples/art-direction-contract.json`; [advanced brief](assets/advanced-art-direction-brief.md).
-- Patterns: `python3 scripts/find_patterns.py --query "finance dashboard" --category screens --limit 5`; load only relevant results. `--id CMP-005` retrieves one record.
-- Theme: `python3 scripts/generate_theme.py examples/design-tokens.json --check` or `--out <new-file>`; [tokens schema](schemas/design-tokens.schema.json), [theme example](examples/AppTheme.kt), [component contract](assets/component-contract.md).
-- UX: `python3 scripts/validate_ux_flow.py examples/ux-flow.json`; [brief](assets/ux-flow-brief.md).
-- Visual audit: `python3 scripts/validate_visual_audit.py examples/visual-audit.json`; [brief](assets/visual-audit-brief.md).
-- Motion: `python3 scripts/validate_motion.py examples/motion-contract.json --tokens examples/design-tokens.json`; [brief](assets/motion-brief.md).
-- Reference: `python3 scripts/validate_reference.py examples/reference-contract.json`; optional Pillow comparator `python3 scripts/compare_reference_images.py reference.png candidate.png --tolerance 8` (same dimensions and equivalent capture conditions); [brief](assets/reference-brief.md).
-- Dependencies: `python3 scripts/check_material_free.py <project-root> --report <actual-gradle-report>`; repeat reports for relevant configurations. A lexical scan alone is incomplete.
-- Planning: [screen brief](assets/screen-brief.md), [art direction brief](assets/art-direction-brief.md), [engineering checklist](assets/engineering-checklist.md).
-
-JSON validators check contracts, not actual UI behavior. Kotlin examples are starters, not a compiled library. Never treat a script's success as independent design validation.
+- Pattern lookup: `python3 scripts/find_patterns.py --query "finance dashboard" --category screens --limit 5`.
+- Theme and contracts: `scripts/generate_theme.py`, `scripts/validate_ux_flow.py`, `scripts/validate_visual_audit.py`, `scripts/validate_motion.py`, `scripts/validate_reference.py`, `scripts/validate_art_direction.py`, `scripts/design_dna.py`; use the related reference for inputs and flags.
+- Project context: `python3 scripts/living_design.py check /path/to/project`. Init/record require authorization; audit is read-only.
+- Diagnostics: `scripts/ui_tools.py`, `scripts/quality_runner.py`, `scripts/check_material_free.py` with actual resolved dependency reports, `scripts/compare_reference_images.py` for equivalent captures, `scripts/validate_agent_run.py`.
+- Use the relevant brief in assets/ and existing project design files. JSON validators check declarations, not actual UI. Kotlin examples are starters; check real host APIs and builds.
 
 ## Capability fallback
 

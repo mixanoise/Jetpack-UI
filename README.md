@@ -8,11 +8,14 @@ AI-скилл для Claude Code и Codex для дизайна и реализ�
 
 | Directory | Purpose | Version |
 |---|---|---|
-| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, 370 pattern specifications, UX, components, motion, audit, engineering | 2.6.0 |
+| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, 370 pattern specifications, UX, components, motion, audit, engineering | 3.0.0 |
 | [benchmark/](benchmark/) | 30 evaluation tasks, 5 fixtures, blind review protocol and scoring CLI | 1.0.0 |
 | [design-lab/](design-lab/) | Android integration sandbox, Focus Lab demo and device test plan | 0.1.0 |
 
 ## Installation
+
+Recommended managed local installation from a reviewed checkout: `python3 tools/manage_skill.py install /path/to/project --client codex` (or `--client claude-code`). Use `plan` first and `--update` for an explicit managed update. See [release guide](RELEASE.md). Manual copy is only for a fresh destination.
+
 
 Clone this repository and install the entire `jetpack-ui/` directory using the target client's skill discovery path. See [installation](jetpack-ui/adapters/INSTALL.md) and [SKILL.md](jetpack-ui/SKILL.md). Only Claude Code and Codex are supported targets; live acceptance is pending.
 
@@ -67,3 +70,7 @@ Optional nine-role workflow and native templates for Claude Code and Codex: [arc
 ## Living Design System
 
 [Project-owned design context](jetpack-ui/references/living-design-system.md) provides explicit initialization, revision planning/recording, screen declarations and baseline hash checks. Both supported clients read the same local files. No autonomous memory or visual certification is implied.
+
+## Version 3.0 release
+
+See [release guide](RELEASE.md) and [release notes](RELEASE-NOTES.md). Version 3.0 is the integrated package; live client, device and comparative benchmark acceptance remain separate.

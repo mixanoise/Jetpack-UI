@@ -10,3 +10,7 @@ local.properties
 /benchmark/pilot/
 /benchmark/full/
 /benchmark/*-report.json
+
+/dist/
+.jetpack-ui-backups/
+.jetpack-ui-stage-*/

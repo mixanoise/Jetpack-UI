@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.0.0 — Integrated Release
+
+- Integrates the full 20-stage architecture, keeps all 370 pattern specifications, 19 art directions (7 base and 12 advanced), eight DNA axes, nine agent roles, 18 native templates and the living design system.
+- Adds managed local installation/update, integrity checks, backup, deterministic ZIP packaging, release tools regression tests, and explicit release-candidate publication workflow.
+- Compresses the core tooling section and preserves progressive reference retrieval. Claude Code and Codex only, strict Material-free constraints.
+- Live client acceptance, real device visuals and comparative benchmarks remain unverified; release is a prerelease until the owner reviews evidence.
+
+
 ## 2.6.0 — Living Design System
 
 - Adds project-owned design context, explicit initialization, read-only drift checks, revision planning and exclusive snapshot recording.
