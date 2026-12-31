@@ -14,7 +14,7 @@ class UniversalReleaseTests(unittest.TestCase):
         self.assertLessEqual(len(name), 64)
         description = re.search(r'^description: (.+)$', header, re.M).group(1)
         self.assertTrue(0 < len(description) <= 1024)
-        self.assertIn("version: '2.1.0'", header)
+        self.assertIn("version: '2.2.0'", header)
         self.assertLess(len(text.splitlines()), 500)
 
     def test_core_references_resolve(self):
@@ -48,7 +48,7 @@ class UniversalReleaseTests(unittest.TestCase):
 
     def test_module_coverage(self):
         text = (ROOT/'SKILL.md').read_text(encoding='utf-8')
-        for name in ('art-direction','design-pattern-library','design-system-engine','component-library','ux-intelligence','visual-critic','motion-engine','reference-intelligence','compose-engineering','engineering-performance','dependency-guard'):
+        for name in ('art-direction','advanced-art-director','design-pattern-library','design-system-engine','component-library','ux-intelligence','visual-critic','motion-engine','reference-intelligence','compose-engineering','engineering-performance','dependency-guard'):
             self.assertIn(f'references/{name}.md', text)
 
     def test_release_files(self):

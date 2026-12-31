@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.0 — Advanced Art Director
+
+- Adds 12 operational art directions, controlled domain ownership for style blends, anti-template checks and pattern mapping.
+- Adds a brief, JSON schema, illustrative contract, optional validator and 15 automated plus 12 manual scenarios.
+- Keeps existing seven task-oriented directions and all 370 pattern specifications. Claude Code and Codex only; no Material dependencies introduced.
+- No verified visual quality, device performance or client benchmark claim.
+
 ## 2.1.0 — Design Pattern Library
 
 - Adds 370 concise pattern specifications in seven category JSON files, with task-specific misuse and verification guidance.

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "swiss",
+    "title": "Swiss-inspired",
+    "tags": [
+      "utility-first",
+      "data-first"
+    ],
+    "composition": "Disciplined grid, clear alignment, few levels of hierarchy; use whitespace instead of containers.",
+    "color": "Neutral foundation, one decisive accent; strong foreground/background pairs.",
+    "type": "Legible sans, explicit scale and tabular figures where available.",
+    "surface": "Flat surfaces, sharp or restrained corners, documentary imagery only when useful.",
+    "motion": "Fast, restrained, clear state changes.",
+    "fit": "Settings, finance ledgers, operations, navigation-heavy tools.",
+    "risk": "Grid rigidity with translations; permit reflow and preserve large text."
+  },
+  {
+    "id": "bauhaus",
+    "title": "Bauhaus-inspired",
+    "tags": [
+      "visual",
+      "expressive"
+    ],
+    "composition": "Organize content into simple geometric regions; repeat a deliberate proportion system.",
+    "color": "Limited accent family; assign colors by semantic purpose rather than decorating every shape.",
+    "type": "Direct, robust hierarchy; simple readable weights.",
+    "surface": "Geometric shape vocabulary; meaningful pictograms with labels.",
+    "motion": "Short geometric transformations for nonessential feedback.",
+    "fit": "Creative tools, learning, simple dashboards.",
+    "risk": "Visual play can obscure actions; keep control affordances conventional."
+  },
+  {
+    "id": "editorial",
+    "title": "Editorial",
+    "tags": [
+      "editorial",
+      "visual"
+    ],
+    "composition": "Use a dominant story or heading, rhythm of text and images, intentional asymmetry in larger windows.",
+    "color": "Quiet reading surfaces; image-independent contrast; restrained accents.",
+    "type": "Distinct display voice with readable body and consistent paragraph rhythm.",
+    "surface": "Flat sections, purposeful crops, no obligatory card framing.",
+    "motion": "Subtle transitions that preserve reading position.",
+    "fit": "Reading, culture, travel, discovery.",
+    "risk": "Oversized hero crowds the main task; prioritize content and allow text wrapping."
+  },
+  {
+    "id": "japanese-minimal",
+    "title": "Japanese-minimalism-inspired",
+    "tags": [
+      "premium-minimal",
+      "warm-human"
+    ],
+    "composition": "Make space between meaningful groups; balance asymmetric anchors and negative space.",
+    "color": "Muted neutrals, one accent; do not reduce text contrast to suggest calm.",
+    "type": "Restrained type scale and comfortable line heights; support all actual scripts.",
+    "surface": "Matte surfaces, simple edges, tactile detail sparingly.",
+    "motion": "Quiet state feedback, minimal decorative motion.",
+    "fit": "Focus, wellness, journals, high-frequency tools.",
+    "risk": "Aesthetic restraint must not hide navigation, labels or actions."
+  },
+  {
+    "id": "neo-brutalism",
+    "title": "Neo-brutalism-inspired",
+    "tags": [
+      "visual",
+      "expressive"
+    ],
+    "composition": "Bold anchors and clearly bounded sections; keep one primary action per task.",
+    "color": "High separation, carefully limited saturated accents, readable status pairs.",
+    "type": "Strong headlines and plain readable body; avoid excessive uppercase.",
+    "surface": "Visible boundaries, purposeful offsets only for decoration; simple shapes.",
+    "motion": "Direct pressed/focus feedback; avoid disruptive bounce.",
+    "fit": "Creative portfolios, events, playful discovery.",
+    "risk": "Heavy outlines and competing accents fatigue users; limit intensity to key zones."
+  },
+  {
+    "id": "functionalism",
+    "title": "Functionalism",
+    "tags": [
+      "utility-first",
+      "compact"
+    ],
+    "composition": "Order by task frequency and dependencies; compress secondary chrome before content.",
+    "color": "Functional semantic roles, accent only for meaningful actions or state.",
+    "type": "Unambiguous labels, readable body, consistent numeric formatting.",
+    "surface": "Flat groups, clear boundaries only where meaningful, recognizable icons.",
+    "motion": "Immediate, recoverable actions; animation never gates the task.",
+    "fit": "Forms, settings, repeated transactions, work tools.",
+    "risk": "Can become anonymous; use a small stable type/spacing signature."
+  },
+  {
+    "id": "organic",
+    "title": "Organic",
+    "tags": [
+      "warm-human",
+      "visual"
+    ],
+    "composition": "Soft grouping and flowing rhythm within ordinary responsive constraints.",
+    "color": "Grounded surface tones, accent tied to intent; accessible text pairs.",
+    "type": "Approachable but adult voice; readable weights and generous line height.",
+    "surface": "Soft shape family, natural imagery if licensed and relevant; avoid blobs behind text.",
+    "motion": "Gentle finite transitions with snap fallback.",
+    "fit": "Wellness, community, learning, personal organization.",
+    "risk": "Over-soft controls and vague grouping; preserve boundaries and explicit labels."
+  },
+  {
+    "id": "luxury",
+    "title": "Quiet luxury",
+    "tags": [
+      "premium-minimal",
+      "editorial"
+    ],
+    "composition": "Restrained composition, hero detail only when it serves a task, generous useful margins.",
+    "color": "Deliberate neutrals and a controlled accent; dark mode designed independently.",
+    "type": "Consider an available display serif or distinctive sans; body remains practical.",
+    "surface": "Matte finishes, precise spacing, authentic imagery; avoid stock glamour.",
+    "motion": "Calm restrained motion and clear focus.",
+    "fit": "Premium commerce, portfolio, high-value services.",
+    "risk": "Low-contrast gray and microscopic type are not quality; verify contrast and readable sizes."
+  },
+  {
+    "id": "industrial",
+    "title": "Industrial",
+    "tags": [
+      "technical-dark",
+      "data-first"
+    ],
+    "composition": "Structured modular regions; align labels, values and status columns.",
+    "color": "Utility neutrals with semantic signal colors and text alternatives.",
+    "type": "Compact but readable data labels, tabular numerals, no forced monospace.",
+    "surface": "Durable edge grammar and clear boundaries; technical imagery when meaningful.",
+    "motion": "Immediate feedback and purposeful progress indicators.",
+    "fit": "Monitoring, logistics, field operations.",
+    "risk": "Density and alarm overload; group by priority and provide detail on demand."
+  },
+  {
+    "id": "retro-futurism",
+    "title": "Retro-futurism-inspired",
+    "tags": [
+      "technical-dark",
+      "expressive"
+    ],
+    "composition": "Use a clear modern task hierarchy with limited period-inspired accents.",
+    "color": "Controlled luminous accents on stable surfaces; avoid glow-dependent contrast.",
+    "type": "Distinct display voice limited to key headings; ordinary body text.",
+    "surface": "Geometric accents, line motifs, restrained texture; no protected assets.",
+    "motion": "Short purposeful transitions; no continuous scanline or flashing effects.",
+    "fit": "Media, games companion, creative exploration.",
+    "risk": "Novelty can dominate usability; keep ordinary navigation and reduced motion."
+  },
+  {
+    "id": "experimental",
+    "title": "Experimental",
+    "tags": [
+      "visual",
+      "expressive"
+    ],
+    "composition": "Prototype one unusual composition around a stable task flow; compare with conventional alternative.",
+    "color": "Allow a novel identity palette only after semantic pairs are secured.",
+    "type": "One deliberate typographic experiment, accessible body and fallback.",
+    "surface": "Distinct visual motif; test actual constraints rather than layering decoration.",
+    "motion": "One meaningful transition hypothesis, with static equivalent.",
+    "fit": "Creative discovery, campaigns, optional explorations.",
+    "risk": "Unfamiliar interaction increases cost; avoid experiments on critical workflows."
+  },
+  {
+    "id": "contemporary",
+    "title": "Contemporary",
+    "tags": [
+      "utility-first",
+      "editorial"
+    ],
+    "composition": "Content-first modern grid; scale and spacing guide hierarchy without template cards.",
+    "color": "Balanced neutral surfaces, selective accents; independent light/dark mapping.",
+    "type": "Flexible role-based scale and available fonts.",
+    "surface": "Coherent shape grammar; meaningful imagery and icons only.",
+    "motion": "Concise feedback, interruptible transitions.",
+    "fit": "Broad product UI, dashboards, everyday consumer tools.",
+    "risk": "Trend imitation; distinguish identity through repeatable task-relevant choices."
+  }
+]

@@ -22,7 +22,7 @@ Read for new visual design, redesign, style exploration and cross-screen consist
 | Technical / dark | Monitoring, media, specialist workflows | Compact structured rows, clear status, readable metrics | Layered dark tones, sparse accents | Neon overload or assumed dark-only; honor theme scope and test contrast |
 | Utility-first | Settings, forms, repeated transactions | Familiar alignment, obvious actions, minimal navigation overhead | Flat groups, separators when needed | Generic appearance; build identity with type, spacing and one coherent accent |
 
-Mix at most a primary direction and a supporting influence by default; blend more only when the brief justifies it. Brand constraints may override every style suggestion. Do not imitate another product's protected assets or imply affiliation; use references as appropriate and label unavailable assets.
+For substantial art direction use [Advanced Art Director](advanced-art-director.md): one primary direction and optionally one supporting influence with one or two explicit domains. No blend for faithful references. Brand constraints may override every style suggestion. Do not imitate another product's protected assets or imply affiliation; use references as appropriate and label unavailable assets.
 
 ## Selection matrix
 
