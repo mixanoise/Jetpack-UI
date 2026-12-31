@@ -7,6 +7,11 @@ import re
 import sys
 from pathlib import Path
 
+# Also support a standalone file import by the audit fixtures.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from strict_json import load as read_json
+
 ID = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
 CONF = ('observed','inferred','unknown')
 
@@ -56,12 +61,14 @@ def validate(d):
     roots=[k for k,r in nodes.items() if r['parent'] is None]
     if len(roots)!=1: e.append('Exactly one root required')
     elif nodes[roots[0]]['role']!='container' or nodes[roots[0]]['bounds']!=b: e.append('Root must cover content bounds and be a container')
+    visited=set()
     for k in nodes:
         cur=k; seen=set()
-        while cur is not None:
+        while cur is not None and cur not in visited:
             if cur in seen: e.append(f'{k}: cyclic parent chain'); break
             if cur not in nodes: e.append(f'{k}: missing parent {cur}'); break
             seen.add(cur); cur=nodes[cur]['parent']
+        visited.update(seen)
     for category,keys,identifier in [('colors','name hex confidence evidence','name'),('assets','id status notes','id')]:
         rows=d[category]; seen=set()
         if not isinstance(rows,list): e.append(f'Invalid {category}'); continue
@@ -88,7 +95,7 @@ def unique(pairs):
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('contract',type=Path); a=p.parse_args()
     try:
-        d=json.loads(a.contract.read_text(encoding='utf-8'),object_pairs_hook=unique)
+        d=read_json(a.contract)
         errors=validate(d)
     except (OSError,ValueError,RecursionError) as exc: errors=[str(exc)]
     if errors:

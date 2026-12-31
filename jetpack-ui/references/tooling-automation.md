@@ -51,9 +51,7 @@ review context. No matches is not proof of correctness. The dependency scanner
 can flag literal guard strings or BOM constraints: inspect the actual graph
 and provenance; never suppress a true Material dependency.
 
-Quality runner executes only eight fixed bundled contract examples and
-optional project scans; it does not validate arbitrary project contracts or
-invoke models, Gradle, emulator, screenshots or accessibility services.
+Quality runner executes the bundled contract examples, role consistency, a product option query and optional project scans. It does not validate arbitrary project contracts or invoke models, Gradle, an emulator, screenshots or accessibility services.
 Without project inputs its overall status is INCOMPLETE even when all examples
 pass. Exit 0 means only the listed checks passed; exit 1 indicates a failed
 check, exit 2 incomplete/review. Neither a zero exit nor generated code
@@ -68,3 +66,9 @@ logs. Do not weaken the graph gate or hide Material with broad exclusions.
 Use the same neutral starter and independent environment for both Benchmark
 arms. The benchmark scripts remain in the repository's benchmark directory,
 not inside the installed skill.
+
+The default runner includes the role and product-option self-checks. The bundled visual report is deliberately incomplete, so the runner validates only its structure. To assess a real report, call `validate_visual_audit.py` without `--structure-only`. Use `validate_agent_run.py` on the actual current ledger. A pending audit, agent ledger or DNA comparison returns 2. Keep these separate from release approval.
+
+Pass `--ledger /path/to/review.json` to include the actual review ledger in the run. Its exit status affects the result. Without it, `agent_ledger` explicitly reads `NOT_SUPPLIED`. Even a complete ledger authenticates neither actors nor visual decisions. Inspect the real delegated tasks, actions and evidence separately.
+
+For local, ordered, lossless interaction captures use [frame inspection](fast-previews.md) with `scripts/inspect_motion_frames.py`. It reads one physical-pixel region, requires an explicit box, and reports local changes and final stability. It does not grade design, motion quality, semantics or speed. The ordinary contract validator checks only declared values.

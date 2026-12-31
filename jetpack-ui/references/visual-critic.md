@@ -10,6 +10,8 @@ For comparisons, hold screen state, viewport, density, font scale, theme, locale
 
 ## 2. Inspect systematically
 
+For a product UI check task completion, legibility, alignment, relevant records, navigation and recovery. Do not criticize a familiar convention simply for recurring. For new layouts and product comparisons apply [Independent product layouts](product-alternatives.md). Check both the body structure and a user benefit for every screen. Flag dependence on the same generic layout when a distinct alternative was requested. Preserve first renders for evaluations and label repairs.
+
 | Lens | Inspect | Typical targeted correction |
 |---|---|---|
 | Composition | focal point, alignment, edge rhythm, whitespace, grouping, scroll boundaries | reduce competing surfaces; align to a shared content grid |
@@ -33,12 +35,26 @@ Severity: critical = core task impossible, serious accessibility blocker, data l
 
 ## 4. Refine and compare
 
-Prioritize critical then high, then task impact and recurrence. Fix root token/component problems before scattered overrides. Propose a minimal correction and verification for each issue; preserve working states and existing design identity. If asked to implement, patch only relevant files; use actual render/test tools if authorized. In audit-only mode, deliver recommendations. Default to at most two refinement rounds per build/redesign, stop when agreed scope and gates are satisfied, or when further progress needs missing evidence. Do not run repeated edits merely to inflate a score. Retain before/after findings; mark resolved only with appropriate new evidence. A new critical regression blocks the new revision even if its score rises.
+Prioritize critical then high, then task impact and recurrence. Fix root token/component problems before scattered overrides. Propose a minimal correction and verification for each issue; preserve working states and existing design identity. If asked to implement, patch only relevant files; use actual render/test tools if authorized. In audit-only mode, deliver recommendations. Stop when the agreed scope and checks are satisfied, the user's budget is reached or further progress needs unavailable evidence. Recheck fixes that change a consequential state. Do not run repeated edits merely to inflate a score. Retain before/after findings; mark resolved only with appropriate new evidence. A new critical regression blocks the new revision even if its score rises.
 
 ## 5. Report quality without false confidence
 
-Use the original seven weights and 0–4 anchors in `design-critique.md`. For each criterion report rating or NOT RUN/N/A, evidence basis and actual evidence. Use the portable report format in `visual-audit-format.md` when useful. Coverage is rated weight / applicable weight; a partial score is provisional. Never compare ratings unless scope, rated criteria, evidence basis and capture context match. A numerical comparison is advisory, not objective proof of superiority.
+For a premium product review, perform the [phone-scale craft check](product-craft.md) before any scoring. Record which visible decision, alignment or state is stronger, where the alternative is better and what would reverse your judgement. Permit a tie or a loss. An unusual composition with poorer legibility or reach fails the task. When the root defect is structural, rework the body or interaction instead of limiting the fix to spacing.
+
+When a score is requested or useful, use the original seven weights and 0–4 anchors in `design-critique.md`. For each criterion report rating or NOT RUN/N/A, evidence basis and actual evidence. Use the portable report format in `visual-audit-format.md` when useful. Coverage is rated weight / applicable weight; a partial score is provisional. Never compare ratings unless scope, rated criteria, evidence basis and capture context match. A numerical comparison is advisory, not objective proof of superiority.
 
 For build scope, gates include visual render, UX interaction tests, accessibility runtime checks, Android build and Material-free dependency checks. For design-only scope, runtime gates may be N/A, but visual/UX/accessibility design checks remain relevant. Explicitly document reasons for N/A and NOT RUN. An observed critical finding, failed gate or unresolved suspected critical finding prevents verified-ready; required checks not run also prevent that claim. A validator can confirm report structure and arithmetic, not the truth of evidence or usability. A high score does not waive gates. The 90-point threshold is aspirational. Use `workflow-qa.md` for detailed checks and official Android documentation for tooling.
 
 Deliver: brief and scope, evidence inventory, top findings, concrete fixes, score/coverage (if assessed), gate outcomes, unresolved uncertainties and next verification. If no screenshots or build tools, state what was not inspected rather than inventing results.
+
+## Paired render inspection
+
+Compare the same screen and state across variants first, then compare the two states within each variant. For each screen identify a concrete benefit, a cost or lost cue if observed, and the region that supports the observation. Verify the first screen after returning from the action. Look for displaced controls, mismatched totals, lost units, decorative scales and illegible small annotations. Check whether a meaningful chart, map or explanation was replaced with a decorative repeat. Use component bounds and semantics when available, and compare them with the pixels. A visible state in a preview supplies no evidence of runtime transitions. Keep unrendered cases and repairs in the report. Never infer a general advantage from a few handpicked examples.
+
+## When a revision loses
+
+Keep the stronger prior result visible in the comparison. Identify the decision that regressed, including a lost brand cue or a summary that has dropped information. Reopen the affected composition if polishing small details would leave the same issue. Ask the writer to address an observed cost in their own design without giving them the competing interface in a blind trial. Do not choose a revision because it used more agents. When a tested earlier version of the user's own product is stronger, recommend retaining the relevant proven behavior and mark any proposed integration as untested until it is re-rendered. Preserve the verdict for every frozen iteration. Compare like-for-like time budgets before claiming a general improvement.
+
+## Interactions between frames
+
+For an interactive product inspect [contact and change](interaction-feedback.md). Pause just after release, during maximum overlap and near rest, in both directions. Check text against moving borders and masks, contrast of already active choices, clipping at inner padding, duplicate selection and content that lies across reachable targets. Compare the hit region with the visible region on the same frame. Check a second tap and keyboard focus. A correct beginning and end can still hide a broken transition.

@@ -6,6 +6,11 @@ import re
 import sys
 from pathlib import Path
 
+# Also support a standalone file import by the audit fixtures.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from strict_json import load as read_json
+
 ID = re.compile(r"[a-z][a-z0-9_]*\Z")
 KINDS = {"screen", "overlay", "success", "exit"}
 TERMINAL = {"success", "exit"}
@@ -90,7 +95,7 @@ def main():
     p.add_argument("flow", type=Path)
     args = p.parse_args()
     try:
-        data = json.loads(args.flow.read_text(encoding="utf-8"), object_pairs_hook=unique_object)
+        data = read_json(args.flow)
         errors = validate(data)
     except (OSError, ValueError, RecursionError) as exc:
         errors = [str(exc)]

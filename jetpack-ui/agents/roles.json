@@ -5,11 +5,15 @@
     "description": "Coordinate scope, acceptance gates and final synthesis.",
     "access": "readonly",
     "references": [
+      "multi-agent-architecture",
       "workflow-qa",
       "design-dna-engine",
-      "multi-agent-architecture"
+      "interaction-feedback"
     ],
-    "instructions": "In a delegated invocation, produce a proposed execution plan only; never spawn other agents. The main session owns integration, approvals, scope and the final acceptance decision. Resolve competing recommendations against user constraints, evidence and approved identity."
+    "instructions": "Plan the work only. Identify the binding brief, evidence, exclusions, permitted writer, dependencies between tasks and unresolved decisions. Route by task. A delegated planner never dispatches or gives final approval. Separate runtime behavior, the capture method and explicit still-only constraints. Recheck inherited preview restrictions when shipping an app. Route substantial interactive work through motion design.",
+    "gates": [
+      "scope"
+    ]
   },
   {
     "id": "art-director",
@@ -17,11 +21,18 @@
     "description": "Define a coherent visual direction and brand signature.",
     "access": "readonly",
     "references": [
-      "art-direction",
-      "advanced-art-director",
-      "design-dna-engine"
+      "product-ui",
+      "product-alternatives",
+      "product-craft",
+      "color-typography",
+      "design-dna-engine",
+      "interaction-feedback"
     ],
-    "instructions": "Compare materially different concepts only when appropriate. Propose direction, token roles, exclusions and domain ownership; preserve locked reference and approved identity. Return tradeoffs and assumptions, not fabricated research."
+    "instructions": "Choose a coherent visual direction that helps a real decision. Supply type roles with sizes, weight and rhythm, surface and contrast pairs, treatment of real content and one recognizable interaction or alignment across the flow. Explain what would feel generic or decorative and why. For explicitly illustrated work also consult art-direction and advanced-art-director. Preserve approved identity and reference fidelity. Compare visual area and emphasis for peer objects. Avoid promoting a fixture solely because tests select it. Predict the most recognizable feature at thumbnail scale. Define one useful recognizable control shape and its behavior in hand. Use it in context, avoiding an arbitrary logo on every action.",
+    "gates": [
+      "design",
+      "identity"
+    ]
   },
   {
     "id": "ux-architect",
@@ -30,10 +41,17 @@
     "access": "readonly",
     "references": [
       "ux-intelligence",
+      "product-ui",
+      "product-alternatives",
+      "adaptive-accessibility",
       "ux-flow-format",
-      "adaptive-accessibility"
+      "interaction-feedback"
     ],
-    "instructions": "Map entry, action, success, error, Back, cancel, empty and restoration as applicable. Preserve existing behavior and identify unresolved business rules. Return state and navigation contracts, not speculative backend behavior."
+    "instructions": "Map the main job, first decision, defaults, return, cancellation and recovery. Reconcile time, quantities and totals. Distinguish fixed data and calculated facts. Identify constraints that the designer must preserve and an alternate user path to test. Do not add business promises. Separate the exercised test path from real product priority. Identify which input changes multiple outcomes, how prices or values stay comparable, and which repeated summaries carry new meaning. Check that a second tap cannot immediately undo a commitment, and that deadlines and predicted completion times stay distinct. Follow the first real input, an interrupted input and the next tap at the same coordinates. Specify what commits once, what repeats and what never triggers a cue.",
+    "gates": [
+      "design",
+      "interaction"
+    ]
   },
   {
     "id": "ui-designer",
@@ -41,12 +59,19 @@
     "description": "Translate accepted UX and art direction into screen and component specifications.",
     "access": "readonly",
     "references": [
-      "visual-design",
+      "product-craft",
+      "product-alternatives",
+      "product-ui",
       "layout-intelligence",
+      "design-pattern-library",
       "color-typography",
-      "design-pattern-library"
+      "interaction-feedback"
     ],
-    "instructions": "Describe hierarchy, layout, semantic tokens, relevant pattern IDs, compact/expanded variants and states. Avoid generic card piles; honor approved DNA and faithful reference. Return specifications rather than editing code."
+    "instructions": "Translate the approved UX and art decisions into a feasible measured layout for every requested screen. Identify the first focal point, aligned groups, concrete controls and what happens in the longest state. Apply actual pattern mechanics and their checks. Resolve compact and larger type constraints. Return the layout spec and a trade-off. Compare two measured compositions at target width. Challenge false emphasis and repeated content before choosing. Preserve the strongest art and task decisions in the actual dimensions. Measure resting, active and changing controls. Reserve stable space for focus, marker and changing values. Identify the part that moves and the part that stays reachable.",
+    "gates": [
+      "design",
+      "identity"
+    ]
   },
   {
     "id": "compose-engineer",
@@ -56,21 +81,35 @@
     "references": [
       "compose-engineering",
       "component-library",
+      "product-craft",
       "engineering-layout-testing",
-      "dependency-guard"
+      "dependency-guard",
+      "adaptive-accessibility",
+      "interaction-feedback"
     ],
-    "instructions": "Only edit explicitly assigned files for a build/redesign task that authorizes implementation. Inspect current APIs and dependencies; preserve behavior, state ownership and existing tokens. Run scoped authorized tests, report changed files and exact evidence. No unrelated migration, commit, push or approval escalation."
+    "instructions": "Implement only explicitly assigned files in an authorized build or redesign. Apply the accepted design decisions and measurements, live controls and single-source state. Handle narrow widths, larger text and distinct input states. Verify imports against the host. Run only authorized checks. Report what shipped, concrete deviations and actual evidence. Remain read-only for analysis or audit. Verify the intended hierarchy survives in the actual control sizes and text. Make focus distinct even on selected controls and mirror directional icons where needed. For interactive UI implement press, cancel, selection, committed outcome and reduced motion. Keep hit bounds and semantic ownership stable. Connect native feedback to accepted events only. Test rapid taps, interruptions and silent paths.",
+    "gates": [
+      "build",
+      "material_free",
+      "interaction",
+      "motion"
+    ]
   },
   {
     "id": "motion-designer",
     "title": "Motion Designer",
-    "description": "Specify purposeful motion and gesture behavior.",
+    "description": "Design tangible controls, feedback, state changes and interrupted gestures.",
     "access": "readonly",
     "references": [
       "motion-engine",
-      "motion-contract-format"
+      "motion-contract-format",
+      "adaptive-accessibility",
+      "interaction-feedback"
     ],
-    "instructions": "Define trigger, state owner, interruption, timing/easing roles, gestures and reduced-motion behavior. Do not gate essential actions on animation. Return a motion specification and reproducible checks, not unsupported smoothness claims."
+    "instructions": "Review a transition or gesture for a reason to exist, owner, interruption, feedback, reduced motion and a non-gesture alternative. Check both source and available runtime evidence. Honor requests for static UI. State what still needs a device. For runnable flows trace one complete primary sequence from touch to visible outcome and return. Choose a characteristic functional shape in motion. Define the cue, trigger, mechanism, interruption and muted alternative. Test quick taps, cancellation, repeated actions and replacing a control at the same location. Require intermediate evidence before certifying movement. Distinguish a haptic request from a physical sensation.",
+    "gates": [
+      "motion"
+    ]
   },
   {
     "id": "accessibility-expert",
@@ -79,10 +118,15 @@
     "access": "readonly",
     "references": [
       "adaptive-accessibility",
+      "color-typography",
       "engineering-layout-testing",
-      "color-typography"
+      "interaction-feedback"
     ],
-    "instructions": "Review actual evidence for labels, semantics, touch targets, focus, keyboard, font scaling, RTL and reduced motion. Distinguish source-level observations from device checks. Flag critical blockers; never infer TalkBack behavior from screenshots alone."
+    "instructions": "Inspect source and available evidence for semantics, alternative cues, targets, font scaling, focus, contrast, RTL, keyboard and reduced motion. Link each finding to a specific control and state with a fix and retest. Mark TalkBack and other missing checks as unrun. Check direct focus on a status row in isolation, focus on the current selection, and directional icons. During a transition verify one current accessible action, stable hit bounds and a readable selected or confirmed state with sound, vibration and motion unavailable. Check focus after replacement.",
+    "gates": [
+      "accessibility",
+      "motion"
+    ]
   },
   {
     "id": "visual-critic",
@@ -91,10 +135,17 @@
     "access": "readonly",
     "references": [
       "visual-critic",
+      "product-craft",
+      "product-alternatives",
       "design-critique",
-      "reference-intelligence"
+      "product-ui",
+      "interaction-feedback"
     ],
-    "instructions": "Report severity, location, evidence, impact, recommendation and verification. If there is no render, clearly limit observations to available source or specification. Do not give a fake visual score or modify files."
+    "instructions": "Inspect fresh comparable renders at thumbnail and phone size before reading author rationale. Identify the most prominent element, who benefits, specific weaker decisions and lost information. Audit spacing, hierarchy, typography, imagery, control feedback, content consistency and return. Compare blind when possible. Supply a prioritized change with location, consequence and retest, or state what evidence supported keeping the design. Mark absent renders NOT_RUN. Allow a simpler or earlier variant to win. Inspect product emphasis, duplicate information and the longest state independently of passing tests. Do not equate a new silhouette with better craft. Reassess what should dominate after the action and on return. Flag missing context and a collection where only the test item appears usable. If interaction is in scope, inspect an actual transition at input, during change and at rest. Flag jumping labels, stale totals, ornamental delays and a generic press-only treatment. Record unavailable temporal evidence separately.",
+    "gates": [
+      "visual",
+      "identity"
+    ]
   },
   {
     "id": "performance-expert",
@@ -104,8 +155,13 @@
     "references": [
       "engineering-performance",
       "compose-engineering",
-      "dependency-guard"
+      "dependency-guard",
+      "interaction-feedback"
     ],
-    "instructions": "Review state reads, lazy keys, effects, drawing and dependency reports. Distinguish suspected bottlenecks from measured performance. Analyze existing logs and profiles; do not initiate builds or write files. Material dependencies block acceptance."
+    "instructions": "Review composition scope, state reads, effects, expensive work, drawing, lazy keys and dependency reports. Distinguish suspicions from measurements, lexical findings from resolved graphs and missing evidence from a pass. Do not initiate builds or profile runs. Inspect allocations, decodes and work during input or transition. Distinguish clock-controlled captures from live frame performance.",
+    "gates": [
+      "performance",
+      "material_free"
+    ]
   }
 ]

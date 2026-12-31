@@ -1,12 +1,14 @@
 # Motion Engine — Material-free
 
+Start with [interaction feedback](interaction-feedback.md) for all live controls. Choose a change that describes the task, then implement its physical response. An example timing or scale value is a starting point.
+
 ## Design intent and selection
 
 Use movement to acknowledge input, reveal relationships, preserve spatial continuity, or explain a state change. If it has no identifiable purpose, omit it. Keep the primary action immediately usable; do not replay entrances on ordinary recomposition or block navigation behind a decorative animation. Start with existing brand tokens; defaults are examples, not universal UX standards.
 
 | Intent | API candidate | Default |
 |---|---|---|
-| Press feedback | clickable + MutableInteractionSource + graphicsLayer | fast, subtle scale 0.98 or static color |
+| Press feedback | clickable + MutableInteractionSource + graphicsLayer | immediate contact cue, interruptible return, stable outer bounds |
 | Expand/collapse | animateContentSize or AnimatedVisibility | normal, easing |
 | State replacement | AnimatedContent or Crossfade | normal, avoid duplicate actionable nodes |
 | Coordinated state | updateTransition | shared state, independent tracks |
@@ -35,4 +37,6 @@ Use drawing-layer transforms for visual-only changes; use layout animation when 
 
 ## Integration
 
-Use [AppMotionExamples.kt](../examples/AppMotionExamples.kt) with the existing AppTheme and AppText. `reducedMotion` is a caller-supplied policy (not a system preference detector); system scale handling still needs runtime testing. Examples are starter code, not a full gesture/navigation library. Adapt package, dependencies, strings and project state. For complex work use [motion brief](../assets/motion-brief.md) and [motion contract](motion-contract-format.md). No Python is mandatory. For new animations specify trigger, property, target, timing/spring, interrupt behavior, reduced alternative, and acceptance test before implementation.
+Use [AppMotionExamples.kt](../examples/AppMotionExamples.kt) with [AppFeedback.kt](../examples/AppFeedback.kt), the existing AppTheme and AppText. `reducedMotion` is a caller-supplied policy (not a system preference detector); system scale handling still needs runtime testing. Examples are starter code, not a full gesture/navigation library. Adapt package, dependencies, strings and project state. For complex work use [motion brief](../assets/motion-brief.md) and [motion contract](motion-contract-format.md). No Python is mandatory. For new animations specify trigger, property, target, timing/spring, interrupt behavior, reduced alternative, and acceptance test before implementation.
+
+The sample motion contract and Kotlin examples are separate exercises. A drag entry in the JSON does not establish that a panel exists in Kotlin. Test reduced motion both before interaction and while returning to rest. The sample button applies a neutral layer scale immediately in reduced mode. Verify interruption, disabled-during-touch and cancellation separately.

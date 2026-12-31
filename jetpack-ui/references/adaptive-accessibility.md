@@ -20,3 +20,5 @@ Respect edge-to-edge system bars, cutouts, gestures and IME. Apply root/content 
 ## Test matrix (adapt to scope)
 
 Compact/medium/expanded widths; light/dark; large font; long localized strings; RTL; keyboard open; empty/loading/error/success; screen reader and keyboard; rotate/resize preserving state; relevant system bars and cutouts. Record which checks were actually run. Do not equate previews with accessibility certification.
+
+For a grouped list, move focus directly to an item without first reading the section heading. Include the item's essential state exactly once in its semantics if the heading carries meaning on its own. Check focus on items that are already selected. A selection outline and a focus outline must remain distinguishable. Mirror directional glyphs according to layout direction.

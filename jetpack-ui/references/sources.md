@@ -41,3 +41,12 @@ Prefer project-local dependency information and official documentation for versi
 - Compose performance best practices: https://developer.android.com/develop/ui/compose/performance/bestpractices
 - Compose phases: https://developer.android.com/develop/ui/compose/performance/phases
 - Gradle dependencies and dependency insight: https://docs.gradle.org/current/userguide/viewing_debugging_dependencies.html
+
+## Interaction and feedback
+
+- [Compose interaction events and same-frame changes](https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions)
+- [Animation tests with the Compose clock](https://developer.android.com/develop/ui/compose/animation/testing)
+- [Duration scaling in Compose](https://developer.android.com/reference/kotlin/androidx/compose/ui/MotionDurationScale)
+- [Haptic design guidance](https://developer.android.com/develop/ui/views/haptics/haptics-principles)
+- [View feedback and system preferences](https://developer.android.com/develop/ui/views/haptics/haptics-apis)
+- [Android effect constants by API level](https://developer.android.com/reference/android/view/HapticFeedbackConstants)

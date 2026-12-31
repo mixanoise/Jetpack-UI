@@ -8,6 +8,8 @@ All patterns are Material-free; choose verified Compose Foundation/UI/Runtime/
 Animation APIs available in the host project. A recipe is a starting point,
 not a guarantee of compilation or accessibility.
 
+For open product layouts, use [Independent product layouts](product-alternatives.md) and `python3 -B scripts/product_options.py JOB [JOB ...]` to compare alternatives for each user decision. Use the listed records as ingredients and verify the selected behavior.
+
 ## Progressive retrieval
 
 From the skill root (Python is optional):
@@ -16,6 +18,9 @@ From the skill root (Python is optional):
     python3 scripts/find_patterns.py --category layouts --tag adaptive --limit 6
     python3 scripts/find_patterns.py --id CMP-005
     python3 scripts/find_patterns.py --check
+    python3 scripts/find_patterns.py --study industrial LAY-012 LAY-023 DAT-027
+
+Use a task query by default. The optional `--study` combines a direction and pattern IDs for a brief explicitly requesting art direction.
 
 Search indexes titles, tags, recipes, avoid and verify fields. Query words
 match lexically (English catalogue); translate user terms when necessary.
@@ -57,9 +62,13 @@ For a substantial task:
    in audit-only mode cite pattern IDs as recommendations without editing source.
 
 Example Kotlin building blocks: [components](../examples/AppComponents.kt),
-[motion](../examples/AppMotionExamples.kt), [engineering](../examples/AppEngineeringExamples.kt),
+[feedback](../examples/AppFeedback.kt), [motion](../examples/AppMotionExamples.kt), [engineering](../examples/AppEngineeringExamples.kt),
 [theme](../examples/AppTheme.kt). These examples cover a subset; they are
 not individual implementations for all IDs. Use the existing project system first.
+
+## Task-specific lookup
+
+For ordinary product work, [product options](../scripts/product_options.py) starts with the decision and narrows the catalogue by real facts. Follow [the selection process](product-alternatives.md). Add the relevant screen, navigation, data or motion pattern from the catalogue when the task benefits from it. Do not force a fixed count. A pattern suggestion does not overrule measured fit or the original brief.
 
 ## Maintenance
 

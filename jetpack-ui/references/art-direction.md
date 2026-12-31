@@ -1,12 +1,12 @@
 # Design Intelligence: art direction and style selection
 
-Read for new visual design, redesign, style exploration and cross-screen consistency. A style is a coordinated set of decisions, not a list of fashionable effects. Explicit brand/reference requirements take precedence over inferred aesthetics; usability and accessibility are non-negotiable. For faithful reproduction, analyze the given direction instead of inventing alternatives.
+Use for explicit art direction or extending an established visual identity. For ordinary interfaces, begin with [Product UI](product-ui.md). Respect user constraints, usability and accessibility.
 
 ## Decision process
 
 1. Record the task, audience, frequency of use, context (one-handed, outdoors, hurried, focused), data density, trust requirements, existing assets and constraints. Label uncertain facts as assumptions, not research.
 2. Set three useful attributes with behavioral implications (e.g. calm, precise, efficient -> quiet surfaces, aligned figures, immediately visible controls). Add two anti-attributes (e.g. playful, ornamental). Do not use vague terms such as premium without specifying observable consequences.
-3. For open-ended briefs consider two genuinely different directions, varying layout, typography, surfaces and visual focal point rather than just colors. Select the better fit using the matrix below. For a constrained or small task choose one without unnecessary ceremony. If user asks for options, present them rather than silently choosing.
+3. Use the [product workflow](product-ui.md) for everyday applications. For requested artistic alternatives, follow [creative composition](original-composition.md) within the approved scope.
 4. Produce an art-direction contract: purpose, focal point, reading order, surface treatment, semantic palette strategy, type voice, spacing density, shape family, imagery/icon approach, interaction tone, dark/adaptive treatment, deliberate exclusions. Use the template in `../assets/art-direction-brief.md`.
 5. Apply this contract to all screens in scope. Reuse stable landmarks, typography, spacing, components and icon grammar; let different tasks vary hierarchy/density. For redesign identify features to preserve, remove, or change with a reason. Do not break existing behavior for visual novelty.
 
@@ -26,7 +26,7 @@ For substantial art direction use [Advanced Art Director](advanced-art-director.
 
 ## Selection matrix
 
-Rate each candidate 0 (conflicts), 1 (adequate), 2 (strong fit) for task clarity, audience/context fit, brand fit, content/state coverage, and native implementation feasibility. Mark unknowns, reject any candidate with a critical accessibility or task conflict, prefer the simpler reversible direction in a tie. These are reasoned judgments, not user testing or measured quality. Avoid generating numbers if a short rationale is sufficient.
+Evaluate choices by task clarity, fit, state coverage, accessibility and feasibility. Prefer the simpler usable option in a tie. Keep a strong existing convention.
 
 ## Design signature
 

@@ -6,6 +6,11 @@ import re
 import sys
 from pathlib import Path
 
+# Also support a standalone file import by the audit fixtures.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from strict_json import load as read_json
+
 ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = {
     "screens": ("SCR", 100), "layouts": ("LAY", 50),
@@ -22,7 +27,7 @@ def load_catalog(root=ROOT / "patterns"):
     ids = set()
     for category, (prefix, count) in CATEGORIES.items():
         path = root / (category + ".json")
-        rows = json.loads(path.read_text(encoding="utf-8"))
+        rows = read_json(path)
         if not isinstance(rows, list) or len(rows) != count:
             raise ValueError(f"{category}: expected {count} records")
         titles = set()
@@ -73,6 +78,23 @@ def search(catalog, query="", category=None, tags=(), pattern_id=None, limit=6):
     matches.sort(key=lambda item: (-item[0], item[1]))
     return [row for _, _, row in matches[:limit]]
 
+def study(catalog, direction, pattern_ids):
+    """Return selected records only, with no automatic style or layout choice."""
+    if not pattern_ids:
+        raise ValueError("--study requires a direction ID and one or more pattern IDs")
+    path = ROOT / "art-direction" / "directions.json"
+    directions = {item["id"]: item for item in read_json(path)}
+    key = direction.casefold()
+    if key not in directions:
+        raise ValueError(f"unknown direction: {direction}")
+    by_id = {row["id"]: row for row in catalog}
+    ids = [value.upper() for value in pattern_ids]
+    for item in ids:
+        if item not in by_id:
+            raise ValueError(f"unknown pattern: {item}")
+    return {"direction": directions[key], "patterns": [by_id[item] for item in ids]}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--query", default="")
@@ -81,9 +103,15 @@ def main():
     parser.add_argument("--id", dest="pattern_id")
     parser.add_argument("--limit", type=int, default=6)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--study", nargs="+", metavar="ID",
+                        help="direction ID followed by one or more exact pattern IDs")
     args = parser.parse_args()
     catalog = load_catalog()
-    if args.check:
+    if args.study:
+        if args.check or args.query or args.category or args.tag or args.pattern_id or args.limit != 6:
+            parser.error("--study is a separate lookup, use only direction and pattern IDs")
+        print(json.dumps(study(catalog, args.study[0], args.study[1:]), indent=2))
+    elif args.check:
         print(json.dumps({"status": "PASS", "count": len(catalog),
                           "categories": {k: v[1] for k, v in CATEGORIES.items()}}, indent=2))
     else:

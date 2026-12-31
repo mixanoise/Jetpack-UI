@@ -9,6 +9,7 @@ from collections import Counter
 from pathlib import Path
 
 from generate_theme import contrast, KEYWORDS
+from check_material_free import FORBIDDEN
 
 SKIP = {"build", "out", "node_modules", "__pycache__", "generated"}
 SOURCE = {".kt", ".java", ".kts", ".gradle", ".toml", ".properties", ".xml"}
@@ -32,16 +33,10 @@ def palette(path, limit=8):
         raise ValueError("limit must be 1..16")
     from PIL import Image
     with Image.open(path) as image:
-        if not 0 < image.width * image.height <= MAX_PIXELS:
-            raise ValueError("unsupported pixel count")
-        if image.mode not in ("RGB", "RGBA") or image.info.get("icc_profile") or image.info.get("transparency") is not None:
-            raise ValueError("Normalize to opaque sRGB RGB/RGBA without embedded profile")
-        if getattr(image, "n_frames", 1) != 1 or image.getexif().get(274, 1) != 1:
-            raise ValueError("Use a single frame with normal orientation")
-        if image.mode == "RGBA" and image.getchannel("A").getextrema() != (255, 255):
-            raise ValueError("Composite transparent pixels explicitly first")
-        rgb = image.convert("RGB")
-        data = rgb.get_flattened_data() if hasattr(rgb, "get_flattened_data") else rgb.getdata()
+        from image_input import check_image
+        check_image(image, MAX_PIXELS)
+        pixels = image.load()
+        data = (pixels[x, y][:3] for y in range(image.height) for x in range(image.width))
         # 16 levels per channel: bounded histogram with actual first pixel representative.
         counts, representatives = Counter(), {}
         for r, g, b in data:
@@ -56,7 +51,7 @@ def palette(path, limit=8):
         return {"palette": entries, "pixel_count": total, "method": "16-level RGB bin histogram",
                 "scope": "approximate dominant pixel colors; not semantic tokens or inferred brand palette"}
 
-def project_files(root):
+def project_files(root, *, kotlin_only=False):
     root = Path(root)
     if not root.is_dir() or root.is_symlink():
         raise ValueError("Project root must be an existing non-symlink directory")
@@ -74,11 +69,12 @@ def project_files(root):
                 if path.stat().st_size > 2_000_000:
                     skipped.append(path.relative_to(root).as_posix())
                     continue
-                text = path.read_text(encoding="utf-8")
+                if kotlin_only and path.suffix != ".kt":
+                    continue
             except (OSError, UnicodeError) as exc:
                 errors.append(str(exc))
                 continue
-            found.append((path.relative_to(root).as_posix(), text))
+            found.append((path.relative_to(root).as_posix(), path))
     return found, skipped, errors
 
 def analyze(root):
@@ -93,17 +89,20 @@ def analyze(root):
             "scope": "file inventory, not a resolved module graph or Android build"}
 
 def lint(root):
-    files, skipped, errors = project_files(root)
+    files, skipped, errors = project_files(root, kotlin_only=True)
     rules = [
-        ("FORBIDDEN_IMPORT", re.compile(r"^\s*import\s+(?:androidx\.compose\.material(?:3)?|com\.google\.android\.material)(?:\.|\s|$)"), "error"),
+        ("FORBIDDEN_IMPORT", FORBIDDEN, "error"),
         ("GLOBAL_SCOPE", re.compile(r"\bGlobalScope\s*\."), "review"),
-        ("BLOCKING_CALL", re.compile(r"\b(?:Thread\.sleep|runBlocking)\s*\("), "review"),
+        ("BLOCKING_CALL", re.compile(r"\b(?:Thread\.sleep\s*\(|runBlocking\s*[\(\{])"), "review"),
         ("UNBOUNDED_EFFECT", re.compile(r"\bLaunchedEffect\s*\(\s*Unit\s*\)"), "review"),
     ]
     findings = []
     scanned = 0
-    for path, text in files:
-        if not path.endswith(".kt"):
+    for path, source in files:
+        try:
+            text = source.read_text(encoding="utf-8-sig")
+        except (OSError, UnicodeError) as exc:
+            errors.append(str(exc))
             continue
         scanned += 1
         for no, line in enumerate(text.splitlines(), 1):
@@ -117,7 +116,7 @@ def lint(root):
 
 def identifiers(package, name, theme_package):
     for p in (package, theme_package):
-        if not PACKAGE.fullmatch(p) or any(s in KEYWORDS for s in p.split(".")):
+        if not PACKAGE.fullmatch(p) or FORBIDDEN.match(p) or any(s in KEYWORDS for s in p.split(".")):
             raise ValueError("Invalid Kotlin package")
     if not NAME.fullmatch(name):
         raise ValueError("Name must be a simple PascalCase Kotlin identifier")
@@ -141,14 +140,18 @@ def scaffold(package, name, theme_package, kind, preview=False):
     if package != theme_package:
         imports.append("import " + theme_package + "." + primitive)
     if preview:
-        imports.append("import androidx.compose.ui.tooling.preview.Preview")
+        imports.extend(["import androidx.compose.ui.tooling.preview.Preview",
+                        "import androidx.compose.foundation.background",
+                        "import androidx.compose.foundation.layout.Box"])
+        if package != theme_package:
+            imports.append("import " + theme_package + ".AppTokens")
         if package != theme_package:
             imports.append("import " + theme_package + ".AppTheme")
     result = "// Generated scaffold: adapt labels, state and tests; compile in host project.\npackage " + package + "\n\n" + "\n".join(imports)
     result += f"\n\n@Composable\nfun {name}({signature}) {{\n    {body}\n}}\n"
     if preview:
         for label, width, dark in (("CompactLight", 360, "false"), ("ExpandedDark", 840, "true")):
-            result += f"\n@Preview(widthDp = {width}, showBackground = true)\n@Composable\nprivate fun {name}{label}Preview() {{\n    AppTheme(darkTheme = {dark}) {{ {name}({fixture}) }}\n}}\n"
+            result += f"\n@Preview(widthDp = {width}, showBackground = true)\n@Composable\nprivate fun {name}{label}Preview() {{\n    AppTheme(darkTheme = {dark}) {{ Box(Modifier.background(AppTokens.colors.surface)) {{ {name}({fixture}) }} }}\n}}\n"
     return result
 
 def write_new(path, content):
@@ -194,7 +197,7 @@ def main():
         result = palette(a.image, a.limit)
     else:
         result = analyze(a.root) if a.command == "project" else lint(a.root)
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+    print(json.dumps(result, indent=2, ensure_ascii=True))
     return 1 if result.get("status") == "FAIL" else 2 if result.get("status") in ("INCOMPLETE", "REVIEW_REQUIRED") else 0
 
 if __name__ == "__main__":

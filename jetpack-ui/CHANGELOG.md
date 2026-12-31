@@ -1,6 +1,33 @@
 # Changelog
 
+## Unreleased · interaction review 2026-12-31.2
+
+- Distinguish a still capture from an interactive build. Include motion design by default on substantial interactive work and support explicit static routing.
+- Teach stable control shapes, press cancellation, interrupted choices, replacement under the finger, reduced motion and restrained native feedback.
+- Distinguish an accepted event, a View request, an OS completion and the felt result. Cover unsupported step feedback on Android hardware.
+- Add local ordered-frame diagnostics for changing and reduced-motion states. Inspect reverse transitions, moving outlines and caption overlap.
+- Add reusable Foundation feedback code, exercise short presses and switch movement, and separate event traces from device observation.
+
+## Unreleased · local audit 2026-12-31
+
+- Route major design tasks to ordinary Codex subagents using role-specific briefs and independent render reviews. Keep named profile examples inside the skill.
+- Ground product options in actual data, editorial hierarchy, photographs, comparison costs and compact reflow. Separate identity from individual screen layout.
+- Add pressed and selected feedback, reduced-motion handling and per-run Robolectric captures.
+- Tighten report validation, dependency scanning, JSON parsing, component contrast and revision consistency. Record declared actor identities in agent ledgers 1.1. An incomplete ledger, audit or identity comparison returns 2. See each command reference for the precise scope.
+
 ## Unreleased
+
+- Explore independent layouts for everyday product tasks. Add decision-based catalogue lookup, per-screen comparison checks and a blind trial procedure. Preserve reference fidelity and limited edits.
+
+- Default to functional product UI across Codex, specialist roles and review. Reserve illustration prompts and composition studies for explicit creative requests. Add task-oriented regression cases.
+
+- Choose a visual concept before layout, using contrasting direction studies and previous rejected features. Check the thumbnail impression with artwork visible. Add batch capture guidance for Layoutlib and a native Robolectric example.
+
+- Check the dominant region separately from the footer. Add a local text bounds diagnostic for Android CLI preview trees.
+
+- Route original UI through structural alternatives, selected art direction and pattern records, and a same-state silhouette review. Add combined catalogue lookup and regression cases. Preserve faithful layouts and constrained patches.
+
+- Improve visual hierarchy, overview and detail compositions, readable diagram labels and reversible state feedback. Add a Kotlin preview path and constructor-scope checks.
 
 - Targets Codex exclusively. The installer and benchmark default to Codex and keep accepting `--client codex`. The package includes nine Codex TOML templates and skill picker metadata.
 - Removes the alternate client adapter from new packages. Existing installations outside the selected Codex project remain untouched.

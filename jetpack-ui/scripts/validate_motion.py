@@ -7,6 +7,11 @@ import re
 import sys
 from pathlib import Path
 
+# Also support a standalone file import by the audit fixtures.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from strict_json import load as read_json
+
 ROLES = ('instant', 'fast', 'normal', 'slow')
 FIELDS = {'id','intent','trigger','property','spec','interrupt','reducedMotion','acceptance'}
 
@@ -62,7 +67,7 @@ def unique_object(pairs):
     return obj
 
 def read(path):
-    return json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique_object)
+    return read_json(path)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

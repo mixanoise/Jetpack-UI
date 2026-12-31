@@ -28,7 +28,7 @@ android {
 
 val syncJetpackUi by tasks.registering(Sync::class) {
     from(rootProject.file("../jetpack-ui/examples")) {
-        include("AppTheme.kt", "AppComponents.kt", "AppMotionExamples.kt", "AppEngineeringExamples.kt")
+        include("AppTheme.kt", "AppComponents.kt", "AppFeedback.kt", "AppMotionExamples.kt", "AppEngineeringExamples.kt")
     }
     into(layout.buildDirectory.dir("generated/jetpackUi"))
 }

@@ -25,7 +25,7 @@
   "decisions": {
     "composition": {
       "owner": "swiss",
-      "decision": "Balance first; period control and trend second; recent transactions third. Reflow on narrow widths.",
+      "decision": "Give the current financial object one focal value. Keep its units, period and change together when present. Group supporting records by the task and reflow on narrow widths.",
       "token_roles": [
         "spacing.screenGap",
         "spacing.xl"
@@ -33,7 +33,7 @@
     },
     "color": {
       "owner": "swiss",
-      "decision": "Use neutral surfaces and semantic action/status pairs; verify both themes.",
+      "decision": "Use neutral surfaces and semantic action/status pairs. Verify both themes.",
       "token_roles": [
         "colors.background",
         "colors.onBackground",

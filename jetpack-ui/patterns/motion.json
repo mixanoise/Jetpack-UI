@@ -6,9 +6,9 @@
       "microinteraction",
       "action"
     ],
-    "recipe": "InteractionSource + animateFloatAsState or color",
-    "avoid": "Shrink hit area",
-    "verify": "48dp target stays stable"
+    "recipe": "Share the Foundation interaction source, pair press, release and cancel, animate a local return only when useful",
+    "avoid": "Losing a same-frame tap, shrinking hit bounds or waiting to commit",
+    "verify": "Quick tap registers once, held contact is visible, scroll cancels, 48 dp target stays stable"
   },
   {
     "id": "MOT-002",
@@ -28,9 +28,9 @@
       "microinteraction",
       "settings"
     ],
-    "recipe": "animateDpAsState from controlled checked value",
-    "avoid": "Animated value as state source",
-    "verify": "Rapid toggles converge"
+    "recipe": "Move the thumb inside fixed insets, driven by the controlled value and layout direction",
+    "avoid": "Using a moving pixel as truth or reading direction twice",
+    "verify": "Rapid toggles converge, RTL endpoints fit, disabled state is immediate"
   },
   {
     "id": "MOT-004",
@@ -39,9 +39,9 @@
       "microinteraction",
       "selection"
     ],
-    "recipe": "AnimatedVisibility check with stable bounds",
-    "avoid": "Check delays state change",
-    "verify": "Semantics immediate"
+    "recipe": "Draw the check inside a stable box and update the accessible value immediately",
+    "avoid": "Celebration before acceptance or a second effect after restoration",
+    "verify": "Checked semantics, uncheck and rapid reversal stay synchronized"
   },
   {
     "id": "MOT-005",
@@ -50,9 +50,9 @@
       "microinteraction",
       "selection"
     ],
-    "recipe": "animateFloatAsState inner mark",
-    "avoid": "Selection inferred from animation",
-    "verify": "Exactly one selected"
+    "recipe": "Animate the inner mark without moving its center. Keep focus and selection independent",
+    "avoid": "Inferring selection from a fading mark or relying on color",
+    "verify": "Exactly one selection, clear off state, no flash on return"
   },
   {
     "id": "MOT-006",
@@ -83,9 +83,9 @@
       "data-first",
       "feedback"
     ],
-    "recipe": "AnimatedContent for changed text, bounded layout",
-    "avoid": "Digits reflow entire screen",
-    "verify": "Value readable immediately"
+    "recipe": "Keep outer actions fixed. Move just the changed numeral or marker using one live value",
+    "avoid": "Digit width moving adjacent buttons or both totals remaining accessible",
+    "verify": "Try 9 to 10 and 99 to 100, rapid reversal, immediate sum and stable hit centers"
   },
   {
     "id": "MOT-009",
@@ -94,9 +94,9 @@
       "feedback",
       "state"
     ],
-    "recipe": "Crossfade status with stable identity",
-    "avoid": "Old interactive node remains",
-    "verify": "Only current action focusable"
+    "recipe": "Keep one live status, reveal its supporting content after space clears",
+    "avoid": "A departing action under the same finger, partial words behind a moving surface",
+    "verify": "Test repeated contact at the same coordinate and one accessible target during the change"
   },
   {
     "id": "MOT-010",
@@ -248,9 +248,9 @@
       "navigation",
       "motion"
     ],
-    "recipe": "AnimatedContent with direction-aware offsets",
-    "avoid": "Always left to right",
-    "verify": "Back direction and RTL correct"
+    "recipe": "Give the new screen one accessible owner. Relate movement to direction and Back",
+    "avoid": "Translating into a clipped inner window or duplicating actions",
+    "verify": "Inspect edges in both directions, reverse before rest, check focus and RTL"
   },
   {
     "id": "MOT-024",
@@ -259,9 +259,9 @@
       "navigation",
       "visual"
     ],
-    "recipe": "Compatible shared transition API or simple fade",
-    "avoid": "Assume experimental API available",
-    "verify": "Fallback works"
+    "recipe": "Carry real content between measured endpoints using a supported transition or simple fallback",
+    "avoid": "Re-decoding the same resource per frame or assuming an experimental API",
+    "verify": "Inspect the crop throughout, interrupt with Back and preserve the origin scroll"
   },
   {
     "id": "MOT-025",
@@ -270,9 +270,9 @@
       "navigation",
       "selection"
     ],
-    "recipe": "Animate indicator, state owner controls tab",
-    "avoid": "Indicator decides selected tab",
-    "verify": "Semantics immediate"
+    "recipe": "Move one marker between measured choices while labels and hit targets stay fixed",
+    "avoid": "Sweeping a high-contrast border through text or using the marker as state",
+    "verify": "Inspect a middle frame in both directions. Retarget quickly and verify one selected node"
   },
   {
     "id": "MOT-026",
@@ -314,9 +314,9 @@
       "feedback",
       "microinteraction"
     ],
-    "recipe": "Short decorative animation after real success",
-    "avoid": "Animation implies success before result",
-    "verify": "Failure never shows success"
+    "recipe": "Acknowledge a real result with a persistent summary and optional single native confirmation",
+    "avoid": "Buzzing on recomposition or claiming success on press",
+    "verify": "Cancelled, failed, unchanged and restored inputs produce no false confirmation"
   },
   {
     "id": "MOT-030",
@@ -325,8 +325,8 @@
       "accessibility",
       "motion"
     ],
-    "recipe": "Honor system scale and user preference; snap when appropriate",
-    "avoid": "Disabling essential feedback",
-    "verify": "All actions remain functional"
+    "recipe": "Use platform duration scaling and an independent reduced alternative with stable visual feedback",
+    "avoid": "Multiplying the duration twice or removing the meaning of the action",
+    "verify": "First committed frame is final in instant mode. Test before interaction and during motion"
   }
 ]

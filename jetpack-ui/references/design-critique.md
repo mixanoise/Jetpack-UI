@@ -27,7 +27,9 @@ Do not ban cards, gradients, expressive shapes or any legitimate style. Diagnose
 
 ## Weighted quality rubric
 
-Use 0–4 per applicable criterion: 0 absent/contradictory, 1 major problems, 2 partial, 3 meets brief with minor gaps, 4 strong with supporting evidence. Record one sentence of evidence per rated criterion and the basis (spec/static/render/test). Mark N/A only for genuinely out-of-scope criteria; mark NOT RUN when a relevant criterion cannot be assessed. Avoid decimal-level pseudo-precision.
+For an independent product comparison review the same fixture and state at both scales. Use [Product craft](product-craft.md). Preserve the first judgement before hearing author rationale. Evaluate taste, utility and accessibility separately. A high weighted score cannot certify AAA quality. An observed regression carries more weight than the number of patterns used.
+
+If a quantitative report is appropriate, use 0–4 per applicable criterion: 0 absent/contradictory, 1 major problems, 2 partial, 3 meets brief with minor gaps, 4 strong with supporting evidence. Record one sentence of evidence per rated criterion and the basis (spec/static/render/test). Mark N/A only for genuinely out-of-scope criteria; mark NOT RUN when a relevant criterion cannot be assessed. Avoid decimal-level pseudo-precision.
 
 | Criterion | Weight | Evidence for high rating |
 | --- | ---: | --- |
@@ -36,7 +38,7 @@ Use 0–4 per applicable criterion: 0 absent/contradictory, 1 major problems, 2 
 | Hierarchy | 15 | Obvious focal point, meaningful grouping, readable type and alignment |
 | Design-system coherence | 15 | Semantic roles, consistent components, spacing and states |
 | Compose engineering | 15 | Native compatible code, state, resources, previews; actual build status separately |
-| Originality / brief fit | 10 | Product-specific visual signature, or faithful reference when requested |
+| Product and brief fit | 10 | Realistic content, appropriate patterns, precision or requested fidelity. No novelty bonus. |
 | Accessibility | 5 | Contrast, touch targets, semantics, scaling and alternative cues assessed |
 
 Observed score = 100 * sum(weight * rating/4 for rated criteria) / sum(weight for rated criteria). Coverage = 100 * sum(rated weights) / sum(applicable weights including NOT RUN). Report integer score, coverage, evidence basis and exclusions; if nothing rated, report no score. When coverage <100%, label the score provisional. A design-only score may be complete for its own scope, but never certifies implementation. A 90/100 target is an aspirational rubric threshold, not a guarantee or a benchmark result.

@@ -8,12 +8,13 @@ Material icons, ripple, adaptive libraries or classic Android Material.
 
     python3 -m unittest discover -s tests -p 'test_*.py'
     python3 scripts/find_patterns.py --check
+    python3 scripts/agent_brief.py check
     python3 scripts/quality_runner.py
     python3 scripts/living_design.py check /path/to/project
     python3 scripts/validate_agent_run.py examples/agent-run.json
 
 Quality runner without project inputs is incomplete by design. The agent example
-is a synthetic incomplete declaration. For actual project checks, supply real
+is a synthetic incomplete declaration. Both intentionally return 2. For actual project checks, supply real
 dependency reports, build outputs, renders and device evidence separately.
 Pillow is optional for image tools; missing capability must be disclosed.
 

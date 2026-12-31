@@ -9,7 +9,15 @@
     "font_scale": "unknown",
     "locale": "en",
     "fixture": "sample profile",
-    "renderer": "none"
+    "renderer": "none",
+    "density": "unknown",
+    "insets": "unknown",
+    "keyboard": "unknown",
+    "revision": "unknown",
+    "input_mode": "unknown",
+    "screen_class": "unknown",
+    "direction": "unknown",
+    "capture_method": "unknown"
   },
   "criteria": {
     "aesthetics": {

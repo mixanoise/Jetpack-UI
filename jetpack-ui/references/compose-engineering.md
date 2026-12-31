@@ -35,3 +35,9 @@ Use the [Material-free engineering examples](../examples/AppEngineeringExamples.
 ## Preview and interaction
 
 Create representative `@Preview` cases using deterministic sample data, without a ViewModel, network or real permissions. Include dark theme and large text when relevant. Provide previews for loading, empty, error and important interaction states. Previews do not prove actual device behavior; use instrumentation or device testing where available.
+
+## Kotlin-only preview requests
+
+Keep the real screen composable shared between previews and the host. Inject deterministic data and initial route and state values, and keep user changes local or hoisted. Use small parameterless @Preview wrappers, one per required frame. Use real text and controls over Canvas when precision or accessibility matters. Fit the illustration within a measured box and isolate drawing transforms from text and hit areas. Capture theme colors and localized labels before entering DrawScope. Use stable seeds and cache heavy geometry instead of allocating thousands of marks per frame.
+
+Before handing off Kotlin, check constructor scope, drawing receivers, numeric overloads, imports and references to resources. A constructor parameter read from a member function must be stored in a property or passed explicitly. For example, use `class Texture(private val density: Int)` when a method reads density. Check RowScope, ColumnScope and BoxWithConstraintsScope boundaries. Keep preview-only tooling out of the delivered runtime. A static source check cannot establish compilation.

@@ -87,3 +87,5 @@ not verify component APIs, actual Kotlin token usage, completeness of the screen
 inventory or decision history. Baseline metadata and approval are declarations.
 Real builds, device checks, accessibility and visual review remain mandatory
 when applicable. Audit-only means do not initialize or record. Codex can read these files without a separate memory service.
+
+The identity fingerprint covers the profile, art direction and tokens. The revision reason, screen declaration and capture notes are separate declarations. The tool checks the PNG signature and recorded byte digest. It cannot prove that a screenshot corresponds to the declaration or that the pixels are usable. Inspect the actual render and its capture conditions before approving it.

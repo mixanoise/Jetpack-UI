@@ -6,21 +6,53 @@ import os
 from pathlib import Path
 import re
 
-FORBIDDEN = re.compile(r'(?<![\w.])(?:androidx\.compose\.material(?:3)?(?=[.:\s"\'`]|$)|com\.google\.android\.material(?=[.:\s"\'`]|$))')
+# Whitespace and backticks may occur between segments in Kotlin declarations.
+DOT = r"\x60?[ \t]*\.[ \t]*\x60?"
+FORBIDDEN = re.compile(r"(?<![\w.])\x60?(?:androidx"+DOT+r"compose"+DOT+
+                       r"material(?:3)?|com"+DOT+r"google"+DOT+r"android"+DOT+
+                       r"material)\x60?(?![\w])")
+# A complete exclusion statement removes a dependency. Never ignore a line
+# containing a declaration or a second expression.
+EXCLUSION = re.compile(r"""^\s*exclude\s*(?:\(\s*)?group\s*[:=]\s*["'](?:androidx\.compose\.material3?|com\.google\.android\.material)["'](?:\s*,\s*module\s*[:=]\s*["'][\w.-]+["'])?\s*\)?\s*;?\s*$""")
+ANSI_SGR = re.compile(r"\x1b\[[0-9;:]*m")
+BAD_CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
 SKIP = {"build", "out", "node_modules", "__pycache__"}
-TREE = re.compile(r'(?m)^\s*(?:[| ]*\+---|[| ]*\\---)\s+\S|^\s*No dependencies\s*$')
+BRANCH = re.compile(r"^[\s|]*(?:\+|\\)---\s*(.*)$")
+COORD = re.compile(r"(?:[A-Za-z0-9_][\w.-]*:[\w.-]+(?::[^\s:]+|\s+->\s+\S+)|project\s+:[\w.:-]*)(?:\s|$)")
 UNRESOLVED = re.compile(r'(?im)\bFAILED\b|\bUNRESOLVED\b|\(n\)|could not resolve|could not find')
+
+def report_issue(content):
+    if BAD_CONTROL.search(content):
+        return "Unsupported control sequence"
+    if UNRESOLVED.search(content):
+        return "Unresolved dependency or failed report"
+    found = False
+    for line in content.splitlines():
+        if line.strip() == "No dependencies":
+            found = True
+            continue
+        node = BRANCH.match(line)
+        if not node:
+            continue
+        if not COORD.match(node.group(1)):
+            return "Malformed or unrecognized dependency node"
+        found = True
+    return None if found else "No recognized dependency tree"
 
 def scan(root, reports=()):
     root = Path(root)
     findings, problems, scanned, checked = [], [], [], []
     def inspect(path, kind):
         try:
-            content = path.read_text(encoding="utf-8")
+            content = path.read_text(encoding="utf-8-sig")
+            if kind == "report":
+                content = ANSI_SGR.sub("", content)
         except (OSError, UnicodeError) as exc:
             problems.append(f"Cannot read {path}: {exc}")
             return None
         for line_no, line in enumerate(content.splitlines(), 1):
+            if kind == "source" and path.name.endswith((".gradle",".gradle.kts")) and EXCLUSION.fullmatch(line):
+                continue
             for match in FORBIDDEN.finditer(line):
                 findings.append(dict(file=str(path), line=line_no, token=match.group(), kind=kind))
         return content
@@ -35,7 +67,7 @@ def scan(root, reports=()):
                 p = Path(base)/name
                 if p.is_symlink() or name.startswith('.'):
                     continue
-                if p.suffix in {'.kt', '.kts', '.java', '.gradle', '.toml', '.properties'}:
+                if p.suffix in {'.kt', '.kts', '.java', '.gradle', '.toml', '.properties', '.xml'}:
                     if inspect(p, 'source') is not None:
                         scanned.append(str(p))
     if not scanned:
@@ -46,10 +78,9 @@ def scan(root, reports=()):
         p = Path(report)
         content = inspect(p, 'report')
         if content is not None:
-            if not TREE.search(content):
-                problems.append(f'No recognized dependency tree in {p}')
-            elif UNRESOLVED.search(content):
-                problems.append(f'Unresolved dependency or failed report in {p}')
+            issue = report_issue(content)
+            if issue:
+                problems.append(f'{issue} in {p}')
             else:
                 checked.append(str(p))
     status = 'findings' if findings else 'incomplete' if problems else 'clean_in_scanned_scope'
@@ -63,7 +94,7 @@ def main():
     parser.add_argument('--report', type=Path, action='append', default=[])
     args = parser.parse_args()
     result = scan(args.root, args.report)
-    print(json.dumps(result, ensure_ascii=False, indent=2))
+    print(json.dumps(result, ensure_ascii=True, indent=2))
     return {'findings': 1, 'incomplete': 2, 'clean_in_scanned_scope': 0}[result['status']]
 
 if __name__ == '__main__':

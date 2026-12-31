@@ -57,3 +57,7 @@ Both commands are read-only; there is no automatic theme rewrite.
 Example files are synthetic and draft, not user research or approved brand
 assets. Actual contrast from the token validator covers its defined opaque
 pairs only. Render and Android checks remain NOT_RUN.
+
+## Identity across multiple screens
+
+Store reusable decisions about typography, hierarchy, interaction and recognizable product details. Place the specific order of modules in the individual screen specification. Two screens can serve different decisions with different geometry while preserving identity. A new pattern is reviewable. An undocumented change to a protected decision is a conflict. Revisions are integers from 1 through 99999999, matching the eight-digit registry format. The comparison command returns 0 for MATCH, 1 for conflict or invalid data, and 2 for REVIEW_REQUIRED. Validation of a draft alone is a structural check.

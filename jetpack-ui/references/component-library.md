@@ -1,6 +1,8 @@
 # Component Library — Foundation only
 
-Reuse the host design system first. Do not import Material 2/3, their icons, ripples or adaptive libraries. Use Foundation interaction primitives and custom visual states. The bundled `../examples/AppComponents.kt` contains seven starter implementations, not a complete production kit. Copy together with the generated `AppTheme.kt` or adapt token access to the project. No pinned dependency versions; use compatible Runtime/UI/Foundation versions in the host.
+Reuse the host design system first. Do not import Material 2/3, their icons, ripples or adaptive libraries. Use Foundation interaction primitives and custom visual states. The bundled `../examples/AppComponents.kt` contains seven starter implementations, not a complete production kit. Copy together with the generated `AppTheme.kt` or adapt token access to the project. No pinned dependency versions; use compatible Runtime, UI, Animation and Foundation versions in the host. The optional Android haptic helper uses compileSdk 34+ with guarded runtime constants. For an older compile SDK use an available semantic equivalent or omit that optional helper.
+
+Use [AppFeedback.kt](../examples/AppFeedback.kt) alongside the sample components. Check [interaction feedback](interaction-feedback.md) for the mechanics of each stateful component. Adapt the shape of the selected marker, track or changing value to the task. A large target does not require a large decorative surface.
 
 ## Catalog and contracts
 

@@ -55,6 +55,46 @@
           "type": "string",
           "minLength": 1,
           "pattern": "\\S"
+        },
+        "density": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "insets": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "keyboard": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "input_mode": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "screen_class": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "direction": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "capture_method": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
         }
       },
       "required": [

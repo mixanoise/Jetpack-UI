@@ -4,9 +4,11 @@
 
 Inventory content and interactions; classify each as primary task, supporting information, secondary action, navigation or feedback. Order by user need, not by available components. Identify one visual anchor for a focused screen; dense workflows can have multiple coordinated anchors. Define the reading order, scroll boundaries, and how each section leads to the next action. Use proximity/alignment/whitespace first; introduce a distinct surface when it communicates grouping, interaction, elevation or state.
 
-Before coding, describe a compact screen as ordered regions: system insets, navigation, task header, dominant content/action, supporting sections, optional contextual actions. Do not invent a top bar, bottom bar or sticky CTA if the flow does not need it. A header must not crowd out the task. A sticky action is useful when it is repeatedly needed or would otherwise be hard to reach; keep content visible above navigation/IME and ensure scroll-to-focus behavior.
+Use [Product UI](product-ui.md). Distinguish logical reading order from placement. Use a single column, grid or combined regions according to the task and screen. Keep bars and sticky actions only if useful. Protect scroll and focus with IME visible.
 
-## Layout recipes
+## Layout recipes for familiar tasks
+
+Use these as content checklists. Arrows indicate dependencies. A screen may express several dependencies at once in a shared spatial region.
 
 | Screen | Prioritize | Structure | Compose starting point |
 | --- | --- | --- | --- |
@@ -25,7 +27,7 @@ Start with a small scale, e.g. 4, 8, 12, 16, 24, 32, 48 dp. Choose compact outer
 
 ## Adaptive transformation
 
-- Compact: one reading column; minimize competing fixed elements; keep frequent actions reachable.
+- Compact windows need one clear reading path. Use a single column for sustained reading. Allow local side-by-side, interlocking or layered regions when the relationship benefits from them and labels fit. Reflow if space is insufficient.
 - Wider: choose increased content width, centered readable max width, additional grid columns, list-detail or supporting pane only when task benefits. Do not simply stretch controls or duplicate navigation.
 - Short height/landscape: prioritize scroll access; avoid fixed headers and bottom elements consuming all available space.
 - Large text/long translations: allow wrapping and growth, reorder or stack actions as needed. Keep critical labels and numbers intact. Use start/end alignment and verify RTL if relevant.

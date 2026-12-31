@@ -1,12 +1,14 @@
 # Advanced Art Director
 
-Use for substantial new visual directions, redesign or explicit style exploration. Read [base art direction](art-direction.md), [color/type](color-typography.md) and [pattern library](design-pattern-library.md) when relevant. The [12 directions](../art-direction/directions.json) are original operational interpretations for Android UI, not authoritative definitions of historical movements or fixed templates. They supplement the seven existing task-oriented directions. No direction requires Material or external fonts/assets.
+Use for explicitly requested art direction or illustrated experiences. For product work follow [Product UI](product-ui.md). Use [direction cards](../art-direction/directions.json) as optional references.
 
 ## Choose and combine
 
+On an art-led brief, limit [creative composition](original-composition.md) to the requested area. Keep native controls and familiar conventions.
+
 1. Separate facts, assumptions, brand requirements, locked reference features, audience, content and task constraints. Define three observable attributes and two exclusions. For faithful reproduction, analyze the source, preserve the approved composition and state any required accessibility deviations; do not invent a style blend.
 2. For an open brief compare two meaningfully different primary directions: layout and reading order, typographic voice, surface and contrast, imagery and motion. Reject any critical UX/accessibility conflict before selecting. Use evidence and rationale, not invented aesthetic scores.
-3. Choose one primary direction and optionally one supporting influence. Primary owns composition, type hierarchy, surface grammar and interaction tone. Assign the supporting influence at most two explicit non-overlapping domains; resolve any tension in favor of the user task, brand and accessibility. Do not average palettes, font scales or corner radii. Each domain has exactly one owner.
+3. Choose one primary direction and optionally one supporting influence. The primary direction owns all domains except those explicitly transferred. If a supporting influence is used, assign it one or two domains. Resolve any tension in favor of the user task, brand and accessibility. Do not average palettes, font scales or corner radii. Each domain has exactly one owner.
 4. Write repeatable signature decisions: one focal hierarchy, one alignment rhythm, a semantic accent strategy, a coherent shape treatment and purposeful interaction feedback. Define explicit exceptions for dense screens and approved references.
 5. Retrieve a small set of patterns by task and tags; a style tag is a retrieval hint, not an eligibility gate. Use IDs and adapt them to actual content. A financial workflow may use an editorial visual identity without abandoning accessible numeric comparison.
 6. Map direction decisions to existing token roles (color pairs and states, typography roles, spacing, shapes, motion). Do not invent fonts, license rights, assets or dependency versions. Use available fonts and record fallbacks. If building, inspect current project APIs and generate only native Foundation/UI/Runtime/Animation code.
@@ -28,7 +30,7 @@ Design the content order first; decide which region deserves first-view emphasis
 
 ## Anti-template review
 
-Do not mistake "premium" for low contrast, ubiquitous rounded cards, oversized headings, glass effects, gradients, neon, or unnecessary motion. Remove each container that has no grouping or interaction purpose. If replacing type and accent would make two directions identical, revise composition or reading order rather than adding decoration. Retain familiar interaction for risky or frequent tasks. Check visual identity across at least two distinct screen states when in scope.
+Remove containers with no grouping or interaction purpose. Check legibility, identity and state clarity. Only compare artistic variants when explicitly in scope.
 
 ## Handoff
 
@@ -37,3 +39,9 @@ Use the optional [advanced brief](../assets/advanced-art-direction-brief.md) or 
     python3 scripts/validate_art_direction.py examples/art-direction-contract.json
 
 Without Python, review the same rules manually. Scope only the relevant directions; do not load every pattern or reference.
+
+## Subject and craft
+
+For illustration work choose an appropriate subject, scale, medium and perspective. Respect content bounds, aspect ratios, contrast and optical alignment. Omit decorative images from standard task screens.
+
+Check that each view answers its intended question. Reuse familiar UI where that reduces effort.

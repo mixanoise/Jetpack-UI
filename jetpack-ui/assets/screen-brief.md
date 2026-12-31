@@ -5,7 +5,9 @@
 - Mode: design / build / redesign / reference / audit / design system
 - Existing project / dependencies:
 - Brand and reference assets:
-- Visual direction:
+- Existing product identity, navigation and interaction conventions
+- Main user job, primary data and comparison needs
+- Visible controls, after-action state and return behavior
 - Information hierarchy / main action:
 - Navigation and interactions:
 - Content and state matrix:

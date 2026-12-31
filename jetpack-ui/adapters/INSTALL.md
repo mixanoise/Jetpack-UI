@@ -38,7 +38,7 @@ cp -R jetpack-ui /path/to/project/.agents/skills/
 
 Do not install duplicate copies in a client's discovery paths. Refresh the client as documented. The installed directory must contain SKILL.md, references, assets, schemas, examples, scripts and tests. Tests travel with the skill for integrity and maintainer checks; SKILL.md does not load the manual acceptance corpus unless a release or evaluation task asks for it. No Android Gradle changes are required to install the skill.
 
-Optional native role templates: see [SUBAGENTS.md](SUBAGENTS.md). Installing the skill alone does not install subagents.
+The skill uses ordinary Codex subagents with scoped briefs. Keep the role catalogue and example profiles inside the skill. See [SUBAGENTS.md](SUBAGENTS.md).
 
 ## Smoke check
 

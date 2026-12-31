@@ -36,3 +36,7 @@ For financial/data interfaces align decimals and units, use locale-aware formatt
 ## Implementation handoff
 
 Produce a compact role table: token, semantic use, light/dark value or existing theme role, foreground partner, required variants and verification. For type provide role, family/fallback, weight, size, line height and usage. Map to AppTokens.colors and AppTokens.typography or the project's existing custom theme. Add custom semantic tokens only for unmapped needs. Keep raw values centralized in the theme. Never claim runtime contrast or font rendering verified from the token table alone.
+
+## Check the type that actually rendered
+
+A generic family name leaves the font choice to the renderer and device. When an approved device capture is available compare Cyrillic, figures, currency, width, actual weight and baseline with the same state in the preview. Keep user font settings intact. If the primary visual signature depends on a typeface, use a licensed project font when available and approved. Otherwise keep a recognizable rhythm, spacing, imagery and mark when a fallback family is substituted. Record any visible difference and avoid promising exact glyphs on every device.

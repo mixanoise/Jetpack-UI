@@ -1,5 +1,8 @@
 package io.github.mixanoise.jetpackui.designsystem
 
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.snap
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -9,6 +12,7 @@ import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.runtime.*
@@ -23,7 +27,9 @@ import androidx.compose.ui.semantics.error
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
+import kotlin.math.roundToInt
 
 @Composable
 fun AppText(text: String, modifier: Modifier = Modifier, style: TextStyle = AppTokens.typography.bodyMedium, color: Color = AppTokens.colors.onSurface) {
@@ -31,18 +37,20 @@ fun AppText(text: String, modifier: Modifier = Modifier, style: TextStyle = AppT
 }
 
 @Composable
-fun AppButton(label: String, onClick: () -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true, secondary: Boolean = false) {
+fun AppButton(label: String, onClick: () -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true, secondary: Boolean = false, reducedMotion: Boolean = false) {
     val c = AppTokens.colors
     val s = AppTokens.spacing
     val shape = AppTokens.shapes.medium
     val interactions = remember { MutableInteractionSource() }
     val pressed by interactions.collectIsPressedAsState()
+    val contact = rememberContactDepth(interactions, enabled, reducedMotion)
     val focused by interactions.collectIsFocusedAsState()
-    val bg = if (!enabled || pressed || secondary) c.secondaryContainer else c.primary
-    val fg = if (!enabled || pressed || secondary) c.onSecondaryContainer else c.onPrimary
+    val filled = enabled && (pressed == secondary)
+    val bg = if (!enabled) c.surfaceVariant else if (filled) c.primary else c.secondaryContainer
+    val fg = if (!enabled) c.onSurfaceVariant else if (filled) c.onPrimary else c.onSecondaryContainer
     Box(modifier.defaultMinSize(minWidth = s.touchTarget, minHeight = s.touchTarget)
-        .clip(shape).background(bg)
-        .then(if (focused) Modifier.border(2.dp, fg, shape) else if (!enabled) Modifier.border(1.dp, fg, shape) else Modifier)
+        .clip(shape).background(bg).contactTint(contact, fg)
+        .then(if (focused && enabled) Modifier.border(2.dp, fg, shape) else if (!enabled) Modifier.border(1.dp, c.outline, shape) else Modifier)
         .clickable(interactionSource = interactions, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
         .padding(horizontal = s.lg, vertical = s.sm), contentAlignment = Alignment.Center) {
         AppText(label, style = AppTokens.typography.labelLarge, color = fg)
@@ -50,20 +58,36 @@ fun AppButton(label: String, onClick: () -> Unit, modifier: Modifier = Modifier,
 }
 
 @Composable
-fun AppChoice(label: String, selected: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true) {
+fun AppChoice(label: String, selected: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true, reducedMotion: Boolean = false) {
     val c = AppTokens.colors
     val s = AppTokens.spacing
     val shape = AppTokens.shapes.medium
     val interactions = remember { MutableInteractionSource() }
     val pressed by interactions.collectIsPressedAsState()
+    val contact = rememberContactDepth(interactions, enabled, reducedMotion)
     val focused by interactions.collectIsFocusedAsState()
-    val bg = if (selected && !pressed) c.primary else c.secondaryContainer
-    val fg = if (selected && !pressed) c.onPrimary else c.onSecondaryContainer
-    Box(modifier.defaultMinSize(minWidth = s.touchTarget, minHeight = s.touchTarget)
-        .clip(shape).background(bg)
-        .then(if (focused) Modifier.border(2.dp, fg, shape) else if (!enabled) Modifier.border(1.dp, fg, shape) else Modifier)
+    val bg = when {
+        !enabled -> c.surfaceVariant
+        pressed -> c.primaryContainer
+        selected -> c.primary
+        else -> c.secondaryContainer
+    }
+    val fg = when {
+        !enabled -> c.onSurfaceVariant
+        pressed -> c.onPrimaryContainer
+        selected -> c.onPrimary
+        else -> c.onSecondaryContainer
+    }
+    Row(modifier.defaultMinSize(minWidth = s.touchTarget, minHeight = s.touchTarget)
+        .clip(shape).background(bg).contactTint(contact, fg)
+        .then(if (focused && enabled) Modifier.border(2.dp, fg, shape) else if (!enabled) Modifier.border(1.dp, c.outline, shape) else Modifier)
         .selectable(selected = selected, enabled = enabled, role = Role.RadioButton, interactionSource = interactions, indication = null, onClick = onClick)
-        .padding(horizontal = s.lg, vertical = s.sm), contentAlignment = Alignment.Center) {
+        .padding(horizontal = s.md, vertical = s.sm), verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(s.sm)) {
+        Box(Modifier.size(20.dp).border(if (pressed && enabled) 3.dp else 2.dp, fg, CircleShape),
+            contentAlignment = Alignment.Center) {
+            if (selected) Box(Modifier.size(10.dp).background(fg, CircleShape))
+        }
         AppText(label, style = AppTokens.typography.labelLarge, color = fg)
     }
 }
@@ -75,24 +99,37 @@ fun AppCard(modifier: Modifier = Modifier, content: @Composable ColumnScope.() -
 }
 
 @Composable
-fun AppToggleRow(label: String, checked: Boolean, onCheckedChange: (Boolean) -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true) {
+fun AppToggleRow(label: String, checked: Boolean, onCheckedChange: (Boolean) -> Unit, modifier: Modifier = Modifier, enabled: Boolean = true, reducedMotion: Boolean = false) {
     val c = AppTokens.colors
     val s = AppTokens.spacing
     val interactions = remember { MutableInteractionSource() }
     val focused by interactions.collectIsFocusedAsState()
     val pressed by interactions.collectIsPressedAsState()
+    val contact = rememberContactDepth(interactions, enabled, reducedMotion)
     val shape = AppTokens.shapes.small
-    Row(modifier.defaultMinSize(minHeight = s.touchTarget).clip(shape)
-        .background(if (pressed) c.secondaryContainer else c.surface)
-        .then(if (focused) Modifier.border(2.dp, c.onSurface, shape) else Modifier)
+    val position = if (checked) 1f else 0f
+    val travel by animateFloatAsState(
+        targetValue = position,
+        animationSpec = if (reducedMotion || !enabled) snap() else tween(AppTokens.motion.fast),
+        label = "toggleTravel",
+    )
+    val labelColor = if (!enabled) c.onSurfaceVariant else if (pressed) c.onSecondaryContainer else c.onSurface
+    Row(modifier.defaultMinSize(minWidth = s.touchTarget, minHeight = s.touchTarget).clip(shape)
+        .background(if (!enabled) c.surfaceVariant else if (pressed) c.secondaryContainer else c.surface)
+        .contactTint(contact, labelColor)
+        .then(if (enabled && focused) Modifier.border(2.dp, labelColor, shape) else Modifier)
         .toggleable(value = checked, enabled = enabled, role = Role.Switch, interactionSource = interactions, indication = null, onValueChange = onCheckedChange)
         .padding(s.sm), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(s.sm)) {
-        AppText(label, modifier = Modifier.weight(1f), color = if (pressed) c.onSecondaryContainer else c.onSurface)
+        AppText(label, modifier = Modifier.weight(1f), color = labelColor)
         Box(Modifier.size(width = 44.dp, height = 28.dp).clip(shape)
-            .background(if (checked) c.primary else c.surfaceVariant)
-            .border(1.dp, if (checked) c.onPrimary else c.onSurfaceVariant, shape).padding(4.dp),
-            contentAlignment = if (checked) Alignment.CenterEnd else Alignment.CenterStart) {
-            Box(Modifier.size(20.dp).clip(AppTokens.shapes.extraLarge).background(if (checked) c.onPrimary else c.onSurfaceVariant))
+            .background(if (enabled && checked) c.primary else c.surfaceVariant)
+            .border(1.dp, if (enabled && checked) c.onPrimary else c.onSurfaceVariant, shape).padding(4.dp),
+            contentAlignment = Alignment.CenterStart) {
+            // 44 dp track, two 4 dp insets, 20 dp thumb. offset follows layout direction.
+            Box(Modifier.offset {
+                val fraction = if (reducedMotion || !enabled) position else travel
+                IntOffset((16.dp.toPx() * fraction).roundToInt(), 0)
+            }.size(20.dp).clip(AppTokens.shapes.extraLarge).background(if (enabled && checked) c.onPrimary else c.onSurfaceVariant))
         }
     }
 }
@@ -108,9 +145,9 @@ fun AppField(value: String, onValueChange: (String) -> Unit, label: String, modi
         AppText(label, style = AppTokens.typography.labelLarge)
         BasicTextField(value = value, onValueChange = onValueChange, enabled = enabled, singleLine = true,
             interactionSource = interactions, visualTransformation = visualTransformation,
-            textStyle = AppTokens.typography.bodyLarge.copy(color = c.onSurface), cursorBrush = SolidColor(c.primary),
+            textStyle = AppTokens.typography.bodyLarge.copy(color = if (enabled) c.onSurface else c.onSurfaceVariant), cursorBrush = SolidColor(c.primary),
             modifier = Modifier.fillMaxWidth().semantics { contentDescription = label; if (errorText != null) error(errorText) }.defaultMinSize(minHeight = s.touchTarget)
-                .clip(shape).background(c.surface).border(if (focused) 2.dp else 1.dp,
+                .clip(shape).background(if (enabled) c.surface else c.surfaceVariant).border(if (enabled && focused) 2.dp else 1.dp,
                     if (errorText != null) c.error else if (focused) c.primary else c.outline, shape).padding(s.sm),
             decorationBox = { inner -> Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.CenterStart) { inner() } })
         if (errorText != null) AppText(errorText, color = c.error)

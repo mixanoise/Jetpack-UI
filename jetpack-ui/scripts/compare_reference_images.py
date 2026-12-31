@@ -8,23 +8,24 @@ MAX_PIXELS=20_000_000
 
 def compare(reference,candidate,tolerance=8):
     if type(tolerance) is not int or not 0<=tolerance<=255: raise ValueError('Tolerance must be integer 0..255')
-    from PIL import Image
+    from PIL import Image, ImageChops
+    from image_input import check_image
     with Image.open(reference) as a, Image.open(candidate) as b:
         if a.size!=b.size: raise ValueError('Image dimensions differ; no automatic scaling')
         w,h=a.size
-        if not 0<w*h<=MAX_PIXELS: raise ValueError('Image pixel count exceeds limit')
         for im in (a,b):
-            if im.mode not in ('RGB','RGBA'): raise ValueError('Use normalized opaque RGB or RGBA images')
-            if im.info.get('icc_profile') or im.info.get('transparency') is not None: raise ValueError('Normalize profile or transparency explicitly')
-            if getattr(im,'n_frames',1)!=1 or im.getexif().get(274,1)!=1: raise ValueError('Use single-frame images with normal orientation')
-            if im.mode=='RGBA' and im.getchannel('A').getextrema()!=(255,255): raise ValueError('Nonopaque pixels; agree common background first')
-        x=a.convert('RGB'); y=b.convert('RGB')
+            check_image(im, MAX_PIXELS)
         changed=total=maximum=0
-        pixels_x = x.get_flattened_data() if hasattr(x, "get_flattened_data") else x.getdata()
-        pixels_y = y.get_flattened_data() if hasattr(y, "get_flattened_data") else y.getdata()
-        for p,q in zip(pixels_x,pixels_y):
-            diff=[abs(i-j) for i,j in zip(p,q)]; m=max(diff)
-            changed+=m>tolerance; total+=sum(diff); maximum=max(maximum,m)
+        # Process bounded strips. Counting per-channel histograms alone loses pixel identity.
+        rows=max(1, 262144//w)
+        for top in range(0,h,rows):
+            region=(0,top,w,min(h,top+rows))
+            diff=ImageChops.difference(a.crop(region).convert("RGB"),b.crop(region).convert("RGB"))
+            total+=sum((i%256)*v for i,v in enumerate(diff.histogram()))
+            red,green,blue=diff.split()
+            peak=ImageChops.lighter(ImageChops.lighter(red,green),blue)
+            changed+=sum(peak.histogram()[tolerance+1:])
+            maximum=max(maximum,peak.getextrema()[1])
         n=w*h
         return {'widthPx':w,'heightPx':h,'tolerance':tolerance,'changedPixels':changed,'changedPixelFraction':changed/n,'meanAbsoluteChannelError':total/(3*n),'maxChannelError':maximum,'interpretation':'diagnostic only; not a perceptual similarity or usability score'}
 

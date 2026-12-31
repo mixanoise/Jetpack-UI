@@ -9,7 +9,7 @@ from pathlib import Path, PurePosixPath
 
 import design_dna as dna
 from generate_theme import load
-from validate_art_direction import fields, nonempty, texts, require
+from validate_art_direction import fields, nonempty, texts, require, library_snapshot
 
 DOCS = ("DESIGN-SYSTEM.md", "COMPONENTS.md", "PATTERNS.md", "DESIGN-DECISIONS.md")
 INPUTS = ("DESIGN-DNA.json", "ART-DIRECTION.json", "TOKENS.json")
@@ -63,6 +63,7 @@ def revision_entry(profile, art, tokens, previous, reason):
             "previous_fingerprint": previous, "fingerprint": dna.fingerprint(profile, art, tokens),
             "reason": reason, "profile": profile, "art": art, "tokens": tokens}
 
+@library_snapshot()
 def history(root):
     folder = directory(root / "REVISIONS")
     entries = []
@@ -88,6 +89,7 @@ def history(root):
     require(bool(entries), "no recorded revision")
     return entries
 
+@library_snapshot()
 def initialize(project, profile, art, tokens):
     project = directory(Path(project))
     dna.validate(profile, art, tokens)
@@ -117,6 +119,7 @@ def locked_values(profile, tokens):
                         if category in ("colors", "status") else tokens[category][name])
     return result
 
+@library_snapshot()
 def revision_plan(project):
     root = root_design(project)
     profile, art, tokens, fp = current(root)
@@ -135,6 +138,7 @@ def revision_plan(project):
             "fingerprint": fp, "changed_or_unlocked_roles": sorted(changed),
             "approval": profile["approval"], "approval_authenticated": False}
 
+@library_snapshot()
 def record(project, reason):
     root = root_design(project)
     nonempty(reason, "decision reference and reason")
@@ -148,6 +152,7 @@ def record(project, reason):
     return {"status": "RECORDED", "revision": profile["revision"], "fingerprint": fp,
             "approval_authenticated": False, "note": "Review and migrate screen declarations/baselines separately."}
 
+@library_snapshot()
 def check(project):
     root = root_design(project)
     profile, art, tokens, fp = current(root)
@@ -227,7 +232,7 @@ def main():
         result = revision_plan(a.project)
     else:
         result = record(a.project, a.reason)
-    print(json.dumps(result, indent=2, ensure_ascii=False))
+    print(json.dumps(result, indent=2, ensure_ascii=True))
     return 1 if result["status"] == "CONFLICT" else 2 if result["status"] == "REVIEW_REQUIRED" else 0
 
 if __name__ == "__main__":

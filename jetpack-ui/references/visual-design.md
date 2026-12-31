@@ -1,8 +1,8 @@
 # Visual design playbook
 
-## Art direction
+## Product review
 
-Start from the product's use case, not a component library. For example, an analytics app may need a compact, aligned, number-first composition; a reading app may need restrained typography and generous line spacing; a consumer discovery app may benefit from expressive imagery. These are options, not mandatory styles. Choose one cohesive direction and describe what it changes in layout, type, color and interaction. For a redesign, identify what already works and preserve it.
+Use [Everyday Android product UI](product-ui.md) for everyday products. Verify the task, first useful records, real controls, readable states and efficient return. Keep established conventions. Artwork, a surprising silhouette and multiple concepts are optional and only appropriate when the brief calls for them. For explicitly art-led work see [Visual concepts](visual-concepts.md).
 
 ## Hierarchy and layout
 
@@ -37,4 +37,4 @@ Use realistic but clearly fictional sample content. No lorem ipsum in final UI u
 
 ## Extended guidance (v1.1)
 
-For substantial new visual work, use [Art direction](art-direction.md), [Layout intelligence](layout-intelligence.md), [Color and typography](color-typography.md), and [Design critique](design-critique.md) for explicit decision rules and pre-delivery review. These extend, rather than replace, the basic playbook.
+For explicitly art-directed visual work, use [Art direction](art-direction.md), [Layout intelligence](layout-intelligence.md), [Color and typography](color-typography.md), and [Design critique](design-critique.md) for explicit decision rules and pre-delivery review. These extend, rather than replace, the basic playbook.

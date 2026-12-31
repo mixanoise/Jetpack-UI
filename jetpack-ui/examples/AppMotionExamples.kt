@@ -1,11 +1,6 @@
 package io.github.mixanoise.jetpackui.designsystem
 
 import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.EnterTransition
-import androidx.compose.animation.ExitTransition
-import androidx.compose.animation.core.FastOutSlowInEasing
-import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.snap
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -43,12 +38,7 @@ fun AppMotionButton(
     val interactions = remember { MutableInteractionSource() }
     val pressed by interactions.collectIsPressedAsState()
     val focused by interactions.collectIsFocusedAsState()
-    val target = if (enabled && pressed && !reducedMotion) 0.98f else 1f
-    val scale by animateFloatAsState(
-        targetValue = target,
-        animationSpec = if (reducedMotion) snap() else tween(AppTokens.motion.fast, easing = FastOutSlowInEasing),
-        label = "buttonScale",
-    )
+    val depth = rememberContactDepth(interactions, enabled, reducedMotion)
     val alternate = !enabled || pressed
     val foreground = if (alternate) colors.onSecondaryContainer else colors.onPrimary
     Box(
@@ -58,7 +48,11 @@ fun AppMotionButton(
     ) {
         Box(
             Modifier.defaultMinSize(minWidth = spacing.touchTarget, minHeight = spacing.touchTarget)
-                .graphicsLayer { scaleX = scale; scaleY = scale }
+                .graphicsLayer {
+                    val renderedScale = 1f - 0.02f * depth.value
+                    scaleX = renderedScale
+                    scaleY = renderedScale
+                }
                 .clip(shape).background(if (alternate) colors.secondaryContainer else colors.primary)
                 .then(if (focused) Modifier.border(2.dp, foreground, shape) else if (!enabled) Modifier.border(1.dp, foreground, shape) else Modifier)
                 .padding(horizontal = spacing.lg, vertical = spacing.sm),
@@ -70,11 +64,15 @@ fun AppMotionButton(
 // Noninteractive decoration only. For actionable content, explicitly manage exit semantics/focus.
 @Composable
 fun AppDecorativeReveal(visible: Boolean, reducedMotion: Boolean, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    if (reducedMotion) {
+        if (visible) Box(modifier) { content() }
+        return
+    }
     val duration = AppTokens.motion.normal
     AnimatedVisibility(
         visible = visible,
         modifier = modifier,
-        enter = if (reducedMotion) EnterTransition.None else fadeIn(tween(duration)),
-        exit = if (reducedMotion) ExitTransition.None else fadeOut(tween(duration)),
+        enter = fadeIn(tween(duration)),
+        exit = fadeOut(tween(duration)),
     ) { content() }
 }

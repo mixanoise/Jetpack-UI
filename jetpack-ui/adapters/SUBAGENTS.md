@@ -1,27 +1,9 @@
-# Optional Codex agents
+# Ordinary Codex subagents
 
-[Install Jetpack-UI](INSTALL.md) first. Review the nine optional templates in
-`adapters/codex/agents/`. Copy only the roles you need into the project's
-`.codex/agents/` directory. Preserve existing agent definitions.
+Keep [the role catalogue](../agents/roles.json), role instructions and examples in Jetpack-UI. The main Codex session sends scoped prompts to ordinary subagents. See [routing and handoffs](../references/multi-agent-architecture.md). The helper prints instructions and checks consistency. Only the parent session invokes Codex workers.
 
-Example for all nine roles from the repository root:
+The nine TOML files in `adapters/codex/agents` are reference copies for compatibility. They do not register themselves. Leave them here. Do not copy them to a shared directory or change any Codex configuration. The task ID and snapshot identify the assignment. A role label never proves that an agent ran.
 
-    mkdir -p /path/to/project/.codex/agents
-    cp -n jetpack-ui/adapters/codex/agents/*.toml /path/to/project/.codex/agents/
+If tools or policy prevent delegation, run the relevant checks locally, identify the missing independent evidence and continue within scope. Each delegate inherits applicable permissions. A read-only prompt does not create a separate operating system sandbox.
 
-Inspect existing names before copying: cp -n skips collisions, so update
-intentionally if a previous template exists. Restart/reload as required.
-No model ID is pinned. Use parent model/settings and supported tool access.
-The role name is jetpack-ui-<role-id>. Main session coordinates; the
-orchestrator template is for read-only planning, not recursive orchestration.
-
-Ask the main session to use jetpack-ui, delegate relevant independent reviews
-to named specialists, wait for results, and consolidate. The parent supplies
-the installed skill path and handoff context. Codex templates describe read-only behavior but
-inherit the parent sandbox; enforce permissions externally if required.
-Do not use elevated approval modes. Do not change global configuration to
-enable delegation without consent. If discovery/delegation is unavailable,
-execute the role checklist sequentially in the main session.
-
-Check template discovery, delegation and effective permissions in your own
-Codex session. See [Codex subagents](https://developers.openai.com/codex/subagents/).
+See [Codex subagents](https://developers.openai.com/codex/subagents/).

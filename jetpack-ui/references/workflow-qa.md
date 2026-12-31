@@ -21,7 +21,7 @@ Inspect source and screenshots if available. For each issue give: severity (crit
 
 ## Motion
 
-Apply [Motion Engine](motion-engine.md) for motion tasks. Test interruption, reduced motion, system scale and actual final states; record runtime checks separately from contract validation.
+For runnable work check [interaction feedback](interaction-feedback.md) and apply [Motion Engine](motion-engine.md). Check a quick tap, drag to cancel, deliberate repeat, replacement under the same finger, and return. Record visible movement, accepted effects and device observations separately. Test interruption, reduced motion, system scale and actual final states; record runtime checks separately from contract validation.
 
 Use motion to clarify transitions, state change, spatial continuity or feedback. Keep timing purposeful, avoid excessive entrance effects, and avoid animation that delays essential interaction. Use appropriate Compose animation APIs compatible with the project, e.g. AnimatedVisibility, animate*AsState or transitions. Respect reduced motion; verify behavior rather than assuming every custom animation follows system settings. Avoid rebuilding large lists or running costly drawing every frame without measurement.
 

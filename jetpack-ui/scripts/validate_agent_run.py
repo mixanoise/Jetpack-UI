@@ -45,11 +45,14 @@ def gate_map(rows, label):
 def validate(run):
     fields(run, {"version", "task_id", "scope", "execution_mode", "review_snapshot", "dna_fingerprint",
                  "required_gates", "reports", "final_gates", "blockers"}, "run")
-    require(run["version"] == "1.0", "unsupported version")
+    require(run["version"] in ("1.0","1.1"), "unsupported version")
+    tracked = run["version"] == "1.1"
     nonempty(run["task_id"], "task ID")
     nonempty(run["review_snapshot"], "snapshot")
     require(isinstance(run["scope"], str) and run["scope"] in BASE, "unknown scope")
-    require(run["execution_mode"] in ("native", "sequential"), "invalid mode")
+    mode = run["execution_mode"]
+    require(mode in (("native", "mixed", "sequential") if tracked else ("sequential",)),
+            "use 1.1 for native or mixed reports and declare actors")
     dna = run["dna_fingerprint"]
     require(dna is None or isinstance(dna, str) and re.fullmatch(r"[a-f0-9]{64}", dna), "invalid DNA fingerprint")
     texts(run["required_gates"], 1, len(GATES), "required gates")
@@ -61,12 +64,25 @@ def validate(run):
     require(required <= set(final), "missing final gate")
     require(all(final[g]["status"] != "N/A" for g in required), "required gate cannot be N/A")
     require(isinstance(run["reports"], list) and len(run["reports"]) <= 9, "invalid reports")
-    seen, reports = set(), {}
+    seen, reports, delegates, local = set(), {}, set(), set()
     for report in run["reports"]:
-        fields(report, {"role", "task_id", "snapshot", "dna_fingerprint", "changed_files", "findings", "gates"}, "report")
+        keys = {"role", "task_id", "snapshot", "dna_fingerprint", "changed_files", "findings", "gates"}
+        fields(report, keys | ({"actor"} if tracked else set()), "report")
         role = report["role"]
         require(isinstance(role, str) and role in ROLES and role not in seen, "unknown or duplicate role")
         seen.add(role)
+        if tracked:
+            actor = report["actor"]
+            nonempty(actor, "agent or parent")
+            require(actor == actor.strip(), "invalid actor")
+            if actor == "parent":
+                if role != "orchestrator":
+                    local.add(role)
+            else:
+                require(role != "orchestrator", "final scope belongs to parent")
+                require(actor not in delegates, "a single actor cannot claim independent roles")
+                delegates.add(actor)
+                require(report["gates"] or report["findings"], "empty delegate report")
         require(report["task_id"] == run["task_id"], "task mismatch")
         require(report["snapshot"] == run["review_snapshot"], "stale review snapshot")
         require(report["dna_fingerprint"] == dna, "stale DNA fingerprint")
@@ -76,6 +92,9 @@ def validate(run):
         for gid, gate in gate_map(report["gates"], role).items():
             require(role in GATE_OWNERS[gid], "gate outside role ownership")
             reports.setdefault(gid, []).append((role, gate))
+    if tracked:
+        actual = "mixed" if delegates and local else "native" if delegates else "sequential"
+        require(mode == actual, "execution mode disagrees with actor declarations")
     require(set(reports) <= set(final), "specialist gate omitted from final ledger")
     for gid, gate in final.items():
         peers = reports.get(gid, [])
@@ -84,13 +103,17 @@ def validate(run):
             require(gate["status"] == "FAIL", "failed specialist gate cannot be overridden")
         if gate["status"] == "PASS":
             reported = {role for role, _ in peers}
-            require(GATE_OWNERS[gid] <= reported, "PASS lacks reports from every gate owner")
+            if tracked:
+                require(bool(reported), "PASS requires an eligible owner")
+            else:
+                require(GATE_OWNERS[gid] <= reported, "PASS lacks reports from every gate owner")
             require(all(status == "PASS" for status in statuses), "PASS masks incomplete specialist check")
     failed = sorted(g for g, row in final.items() if row["status"] == "FAIL")
     pending = sorted(g for g in required if final[g]["status"] != "PASS")
     status = "BLOCKED" if failed or run["blockers"] else "INCOMPLETE" if pending else "DECLARED_PASS"
     return {"status": status, "failed_gates": failed, "pending_required_gates": pending,
-            "execution_mode": run["execution_mode"], "independent_review_verified": False,
+            "execution_mode": mode, "declared_delegates": sorted(delegates),
+            "independent_review_verified": False,
             "evidence_authenticated": False, "release_approved": False}
 
 def main():
@@ -99,7 +122,7 @@ def main():
     args = p.parse_args()
     result = validate(load(args.ledger))
     print(json.dumps(result, indent=2))
-    return 1 if result["status"] == "BLOCKED" else 0
+    return {"BLOCKED": 1, "INCOMPLETE": 2, "DECLARED_PASS": 0}[result["status"]]
 
 if __name__ == "__main__":
     try:

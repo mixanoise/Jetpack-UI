@@ -9,7 +9,6 @@ from pathlib import Path
 
 import generate_theme as theme
 import validate_art_direction as art
-from find_patterns import load_catalog
 
 ROOT = Path(__file__).resolve().parents[1]
 AXES = ("minimalism", "expressiveness", "geometry", "density", "contrast", "dynamism", "emotion", "asymmetry")
@@ -30,7 +29,7 @@ def token_roles():
     return theme.token_roles()
 
 def fingerprint(*docs):
-    canonical = json.dumps(docs, sort_keys=True, separators=(",", ":"), ensure_ascii=False, allow_nan=False)
+    canonical = json.dumps(docs, sort_keys=True, separators=(",", ":"), ensure_ascii=True, allow_nan=False)
     return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
 def guidance(traits):
@@ -45,16 +44,17 @@ def guidance(traits):
 
 def check_patterns(ids, limit):
     art.texts(ids, 0, limit, "pattern IDs")
-    valid = {r["id"] for r in load_catalog()}
+    valid = art.pattern_ids()
     require(set(ids) <= valid, "unknown pattern ID")
 
+@art.library_snapshot()
 def validate(profile, contract, tokens):
     art.validate(contract)
     theme.validate(tokens)
     art.fields(profile, PROFILE_FIELDS, "DNA")
     require(profile["version"] == "1.0", "unsupported DNA version")
     slug(profile["product_id"])
-    integer(profile["revision"], 1, 2**53-1)
+    integer(profile["revision"], 1, 99999999)
     require(profile["approval"] in ("draft", "approved"), "invalid approval")
     art.fields(profile["traits"], AXES, "traits")
     for n in profile["traits"].values():
@@ -75,13 +75,14 @@ def validate(profile, contract, tokens):
             "guidance": guidance(profile["traits"]), "visual_validation": "NOT_RUN",
             "android_validation": "NOT_RUN"}
 
+@art.library_snapshot()
 def compare(profile, screen, contract, tokens):
     checked = validate(profile, contract, tokens)
     art.fields(screen, SCREEN_FIELDS, "screen")
     require(screen["version"] == "1.0", "unsupported screen version")
     slug(screen["screen_id"])
     slug(screen["product_id"])
-    integer(screen["dna_revision"], 1, 2**53-1)
+    integer(screen["dna_revision"], 1, 99999999)
     require(screen["verification"] == "NOT_RUN", "declaration cannot certify rendering")
     art.fields(screen["direction"], {"primary", "supporting"}, "screen direction")
     art.texts(screen["signature"], 3, 5, "screen signature")
@@ -151,7 +152,7 @@ def main():
     result = (validate(profile, contract, tokens) if args.command == "validate" else
               compare(profile, theme.load(args.screen), contract, tokens))
     print(json.dumps(result, indent=2, ensure_ascii=False))
-    return 1 if result["status"] == "CONFLICT" else 0
+    return {"CONFLICT":1,"REVIEW_REQUIRED":2,"PROFILE_VALID":0,"MATCH":0}[result["status"]]
 
 if __name__ == "__main__":
     try:

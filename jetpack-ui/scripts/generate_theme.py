@@ -2,9 +2,16 @@
 """Validate a resolved token JSON and generate a standalone Material-free theme file."""
 import argparse
 import json
+import sys
 import math
 import re
 from pathlib import Path
+
+# Also support a standalone file import by the audit fixtures.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from strict_json import load as read_json
+from check_material_free import FORBIDDEN
 
 COLOR_ROLES = '''primary onPrimary primaryContainer onPrimaryContainer secondary onSecondary secondaryContainer onSecondaryContainer tertiary onTertiary tertiaryContainer onTertiaryContainer error onError errorContainer onErrorContainer background onBackground surface onSurface surfaceVariant onSurfaceVariant outline outlineVariant inverseSurface inverseOnSurface inversePrimary surfaceTint scrim surfaceDim surfaceBright surfaceContainerLowest surfaceContainerLow surfaceContainer surfaceContainerHigh surfaceContainerHighest'''.split()
 EXT_ROLES = 'success onSuccess successContainer onSuccessContainer warning onWarning warningContainer onWarningContainer'.split()
@@ -30,7 +37,7 @@ def exact(obj, keys, where):
         raise ValueError(f'{where}: expected exactly {", ".join(keys)}')
 
 def num(v, lo, hi, where, integer=False):
-    if isinstance(v, bool) or not isinstance(v, (int,float)) or not math.isfinite(v) or not lo <= v <= hi or (integer and not isinstance(v,int)):
+    if isinstance(v, bool) or not isinstance(v, (int,float)) or not lo <= v <= hi or not math.isfinite(v) or (integer and not isinstance(v,int)):
         raise ValueError(f'{where}: invalid numeric value ({lo}..{hi})')
 
 def lum(hexcolor):
@@ -46,7 +53,7 @@ def validate(d):
     exact(d, ['schemaVersion','package','colors','typography','spacing','shapes','elevation','motion'], 'root')
     if d['schemaVersion'] != '1.0': raise ValueError('Unsupported token schema version')
     pkg=d['package']
-    if not isinstance(pkg,str) or not re.fullmatch(r'[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+',pkg) or any(x in KEYWORDS for x in pkg.split('.')): raise ValueError('Invalid Kotlin package')
+    if not isinstance(pkg,str) or not re.fullmatch(r'[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+',pkg) or FORBIDDEN.match(pkg) or any(x in KEYWORDS for x in pkg.split('.')): raise ValueError('Invalid Kotlin package')
     exact(d['colors'], ['light','dark'], 'colors')
     results={}
     for mode, colors in d['colors'].items():
@@ -56,6 +63,12 @@ def validate(d):
         for bg,fg in PAIRS:
             score=contrast(colors[bg],colors[fg]); results[f'{mode}.{fg}/{bg}']=score
             if score<4.5: raise ValueError(f'{mode}: {fg} on {bg} contrast {score:.2f} < 4.5')
+        # Components use these directly on their host, outside filled color pairs.
+        for surface in ('surface','surfaceContainer'):
+            for role,minimum in (('primary',3),('outline',3),('error',4.5),('onSurfaceVariant',4.5)):
+                ratio=contrast(colors[role],colors[surface])
+                if ratio < minimum:
+                    raise ValueError(f'{mode}: {role} on {surface} contrast {ratio:.2f} < {minimum}')
     exact(d['typography'],TYPE_ROLES,'typography')
     for key,t in d['typography'].items():
         exact(t,['sizeSp','lineHeightSp','letterSpacingSp','weight'],'typography.'+key)
@@ -128,7 +141,7 @@ def no_duplicates(items):
         result[k]=v
     return result
 
-def load(path): return json.loads(Path(path).read_text(encoding='utf-8'),object_pairs_hook=no_duplicates)
+load = read_json
 
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('tokens',type=Path); p.add_argument('--out',type=Path); p.add_argument('--check',action='store_true'); p.add_argument('--force',action='store_true'); a=p.parse_args()
@@ -140,7 +153,7 @@ def main():
             if a.out.suffix!='.kt' or a.out.resolve()==a.tokens.resolve(): raise ValueError('Output must be a separate .kt file')
             a.out.parent.mkdir(parents=True,exist_ok=True)
             with a.out.open('w' if a.force else 'x',encoding='utf-8',newline='\n') as f: f.write(generate(d))
-        print(f'PASS: {len(scores)} color pairs; minimum {min(scores.values()):.2f}:1. '+('Generated '+str(a.out) if a.out else 'No files changed.'))
+        print(f'PASS: {len(scores)} base color pairs, minimum {min(scores.values()):.2f}:1 plus 16 component checks. '+('Generated '+str(a.out) if a.out else 'No files changed.'))
     except (ValueError,OSError,TypeError) as e: p.exit(1,f'ERROR: {e}\n')
 
 if __name__=='__main__': main()

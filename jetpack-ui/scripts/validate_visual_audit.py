@@ -2,10 +2,17 @@
 """Validate a report, not an actual screenshot, application, or test result."""
 import argparse
 import json
+import sys
 from pathlib import Path
+
+# Also support a standalone file import by the audit fixtures.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from strict_json import load as read_json
 
 WEIGHTS = dict(aesthetics=20, usability=20, hierarchy=15, system=15, engineering=15, brief_fit=10, accessibility=5)
 GATES = ('visual', 'ux', 'accessibility', 'build', 'material_free')
+EXTRA_CONTEXT = set(["density","insets","keyboard","revision","input_mode","screen_class","direction","capture_method"])
 CONTEXT = ('screen_state', 'viewport', 'theme', 'font_scale', 'locale', 'fixture', 'renderer')
 BASES = ('spec', 'static', 'render', 'test')
 
@@ -29,7 +36,9 @@ def summarize(report):
     scope = report['scope']
     require(scope in ('design', 'build'), 'invalid scope')
     require(nonempty(report['subject']), 'subject required')
-    exact_keys(report['context'], CONTEXT, 'context')
+    ctx=report['context']
+    require(isinstance(ctx,dict) and set(CONTEXT) <= set(ctx) <= set(CONTEXT) | EXTRA_CONTEXT,
+            'context: missing required or unknown fields')
     require(all(nonempty(v) for v in report['context'].values()), 'context must contain text or unknown')
     exact_keys(report['criteria'], WEIGHTS, 'criteria')
     rated = applicable = weighted = 0
@@ -95,13 +104,16 @@ def unique_object(pairs):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('report', type=Path)
+    p.add_argument('--structure-only',action='store_true',help='Validate report format without using its result as an exit gate')
     args = p.parse_args()
     try:
-        report = json.loads(args.report.read_text(encoding='utf-8'), object_pairs_hook=unique_object)
-        print(json.dumps(summarize(report), indent=2, ensure_ascii=False))
+        report = read_json(args.report)
+        result=summarize(report)
+        print(json.dumps(result, indent=2, ensure_ascii=True))
+        return 0 if args.structure_only else {"REVIEW_COMPLETE":0,"BLOCKED":1,"INCOMPLETE":2}[result["report_status"]]
     except (ValueError, OSError) as exc:
-        p.exit(2, f'Invalid report: {exc}\n')
+        p.exit(1, f'Invalid report: {exc}\n')
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())
