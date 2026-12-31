@@ -2,7 +2,7 @@
 name: jetpack-ui
 description: Design, implement, audit, and redesign native Android UI with Kotlin and Jetpack Compose. Use for Android UI/UX, custom Material-free design systems, screens, components, navigation, adaptive layout, accessibility, motion, visual critique, or screenshot-to-Compose implementation.
 metadata:
-  version: '2.3.0'
+  version: '2.4.0'
   language: 'en'
 ---
 
@@ -24,6 +24,7 @@ Select Design, Build, Redesign, Design System, Reference to Code (faithful, insp
 | Task | Read when relevant |
 |---|---|
 | New design / redesign | [Visual design](references/visual-design.md), [art direction](references/art-direction.md), [layout](references/layout-intelligence.md), [color and typography](references/color-typography.md) |
+| Complex multi-role work / independent reviews | [Multi-agent architecture](references/multi-agent-architecture.md) |
 | Persistent product identity / cross-screen consistency | [Design DNA engine](references/design-dna-engine.md) |
 | Substantial art direction / style blends | [Advanced art director](references/advanced-art-director.md) |
 | Pattern selection for substantial design/build | [Design pattern library](references/design-pattern-library.md) |
@@ -38,6 +39,8 @@ Select Design, Build, Redesign, Design System, Reference to Code (faithful, insp
 
 ## Workflow
 
+For substantial tasks, optionally coordinate relevant specialist roles; keep small tasks single-agent. Use native delegation only if available and authorized, otherwise use sequential role review and disclose it. Parent owns scope and final gates; one authorized writer, fresh review snapshot, no permission escalation. See the multi-agent architecture.
+
 1. **Understand.** Identify audience, main job, content, primary action, constraints, assets, targets and deliverable. Inspect project instructions, modules, version catalog, existing UI primitives, state, navigation and tests before editing. For substantial UI work read the project's design/DESIGN-DNA.json if present; preserve approved identity and record conflicts. Infer safe reversible defaults; ask only for missing decisions that materially alter the outcome. Record assumptions.
 2. **Plan UX.** For substantial tasks, map entry, success, Back, cancel, errors, retry and state restoration. Choose information hierarchy and meaningful screen states (loading, content, empty, error, offline, permission, disabled, submitting, success as applicable). Preserve existing navigation or justify changes. Use action-specific labels and recoverable error copy.
 3. **Design.** For unconstrained substantial designs, consider two distinct directions and choose by task, brand and audience; present alternatives only if useful. For substantial open briefs use the advanced art director: choose one primary direction, optionally one supporting influence with explicit domain ownership; preserve faithful references. Select relevant design patterns for substantial work; reuse existing project patterns first and do not override a faithful reference. Define a clear focal point, realistic content, consistent alignment, spacing and typography. Avoid default-looking component piles, excess pills, nested cards, arbitrary gradients, shadows and borders. No single aesthetic is mandatory. For faithful reference tasks preserve original structure and explain deviations needed for native behavior/accessibility. Record source dimensions, content bounds, known density, colors, geometry, typography, assets and unknowns. Never infer exact font or convert px to dp without scale evidence; never flatten a screenshot into fake UI.
@@ -50,6 +53,7 @@ Select Design, Build, Redesign, Design System, Reference to Code (faithful, insp
 
 Run from the skill directory with Python 3.9+ (or a compatible available runtime); use absolute paths for target files when needed. Inspect scripts before executing; never overwrite existing project files without permission. All core workflows have manual alternatives.
 
+- Agent ledger: `python3 scripts/validate_agent_run.py examples/agent-run.json`; checks declarations, not actual agent execution.
 - Design DNA: `python3 scripts/design_dna.py validate examples/DESIGN-DNA.json --art examples/art-direction-contract.json --tokens examples/design-tokens.json`; [brief](assets/design-dna-brief.md).
 - Art direction: `python3 scripts/validate_art_direction.py examples/art-direction-contract.json`; [advanced brief](assets/advanced-art-direction-brief.md).
 - Patterns: `python3 scripts/find_patterns.py --query "finance dashboard" --category screens --limit 5`; load only relevant results. `--id CMP-005` retrieves one record.

@@ -8,7 +8,7 @@ AI-скилл для Claude Code и Codex для дизайна и реализ�
 
 | Directory | Purpose | Version |
 |---|---|---|
-| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, 370 pattern specifications, UX, components, motion, audit, engineering | 2.3.0 |
+| [jetpack-ui/](jetpack-ui/) | Agent Skills package, custom design system, 370 pattern specifications, UX, components, motion, audit, engineering | 2.4.0 |
 | [benchmark/](benchmark/) | 30 evaluation tasks, 5 fixtures, blind review protocol and scoring CLI | 1.0.0 |
 | [design-lab/](design-lab/) | Android integration sandbox, Focus Lab demo and device test plan | 0.1.0 |
 
@@ -55,3 +55,7 @@ See [advanced art direction](jetpack-ui/references/advanced-art-director.md) for
 ## Design DNA
 
 See [Design DNA Engine](jetpack-ui/references/design-dna-engine.md) for persistent versioned identity, token-role mapping, and read-only screen declaration checks. The supplied profile is illustrative and draft, not visual approval.
+
+## Multi-agent architecture
+
+Optional nine-role workflow and native templates for Claude Code and Codex: [architecture](jetpack-ui/references/multi-agent-architecture.md), [installation](jetpack-ui/adapters/SUBAGENTS.md). Live delegation is not yet verified.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.4.0 — Multi-Agent Architecture
+
+- Adds nine roles, 18 optional native templates, bounded delegation, single-writer ownership and a review ledger validator.
+- Adds 17 automated tests and 12 manual acceptance scenarios. No actual model delegation or verified independent review claim.
+- Claude Code and Codex only; existing Material-free constraints remain unchanged.
+
+
 ## 2.3.0 — Design DNA Engine
 
 - Adds eight independent preference axes with low/mid/high guidance, persistent versioned identity and explicit approval status.

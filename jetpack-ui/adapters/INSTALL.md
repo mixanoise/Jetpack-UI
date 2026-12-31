@@ -21,6 +21,8 @@ cp -R jetpack-ui /path/to/project/.agents/skills/
 
 Do not install duplicate copies in a client's discovery paths. Refresh the client as documented. The installed directory must contain SKILL.md, references, assets, schemas, examples, scripts and tests. No Android Gradle changes are required to install the skill.
 
+Optional native role templates: see [SUBAGENTS.md](SUBAGENTS.md). Installing the skill alone does not install subagents.
+
 ## Smoke check
 
 1. Confirm discovery of `jetpack-ui` in the selected client.

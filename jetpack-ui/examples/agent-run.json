@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "task_id": "finance-review",
+  "scope": "audit",
+  "execution_mode": "sequential",
+  "review_snapshot": "example-snapshot-not-a-real-commit",
+  "dna_fingerprint": null,
+  "required_gates": [
+    "scope",
+    "visual",
+    "accessibility",
+    "material_free"
+  ],
+  "reports": [
+    {
+      "role": "visual-critic",
+      "task_id": "finance-review",
+      "snapshot": "example-snapshot-not-a-real-commit",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Synthetic example: no rendered evidence provided."
+      ],
+      "gates": [
+        {
+          "id": "visual",
+          "status": "NOT_RUN",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "role": "accessibility-expert",
+      "task_id": "finance-review",
+      "snapshot": "example-snapshot-not-a-real-commit",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [],
+      "gates": [
+        {
+          "id": "accessibility",
+          "status": "NOT_RUN",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "role": "performance-expert",
+      "task_id": "finance-review",
+      "snapshot": "example-snapshot-not-a-real-commit",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [],
+      "gates": [
+        {
+          "id": "material_free",
+          "status": "NOT_RUN",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "final_gates": [
+    {
+      "id": "scope",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "visual",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "accessibility",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "material_free",
+      "status": "NOT_RUN",
+      "evidence": []
+    }
+  ],
+  "blockers": []
+}
