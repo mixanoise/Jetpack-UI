@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_brand">Тропа</string>
+    <string name="tr_region">Сахалин</string>
+    <string name="tr_chapter">ПОДБОРКА № 01</string>
+    <string name="tr_weekend">Выходные у моря</string>
+    <string name="tr_further">ЕЩЁ В ПОДБОРКЕ</string>
+    <string name="tr_cape">Мыс Великан</string>
+    <string name="tr_bay">Бухта Тихая</string>
+    <string name="tr_light">Маяк Анива</string>
+    <string name="tr_level">Средний</string>
+    <string name="tr_length">8,4 км</string>
+    <string name="tr_time">3 ч 10 мин</string>
+    <string name="tr_gain">320 м</string>
+    <string name="tr_bay_length">5,2 км</string>
+    <string name="tr_bay_time">2 ч</string>
+    <string name="tr_light_length">4,1 км</string>
+    <string name="tr_light_time">1 ч 30 мин</string>
+    <string name="tr_back">Подборка</string>
+    <string name="tr_open">Открыть маршрут</string>
+    <string name="tr_length_label">Длина</string>
+    <string name="tr_time_label">Время</string>
+    <string name="tr_gain_label">Подъём</string>
+    <string name="tr_level_label">Сложность</string>
+    <string name="tr_profile">Профиль высоты</string>
+    <string name="tr_stops">Точки пути</string>
+    <string name="tr_start">Стоянка</string>
+    <string name="tr_forest">Кедровый лес</string>
+    <string name="tr_arch">Арка</string>
+    <string name="tr_end">Мыс</string>
+    <string name="tr_km0">0 км</string>
+    <string name="tr_km1">3,2 км</string>
+    <string name="tr_km2">6,1 км</string>
+    <string name="tr_h0">0 м</string>
+    <string name="tr_h1">80 м</string>
+    <string name="tr_h2">160 м</string>
+    <string name="tr_save">Сохранить маршрут</string>
+    <string name="tr_saved">Маршрут сохранён</string>
+    <string name="tr_unsave">Отменить сохранение</string>
+    <string name="tr_map">Схема маршрута от стоянки до мыса</string>
+    <string name="tr_scene">Скальная арка мыса Великан на берегу Охотского моря</string>
+</resources>

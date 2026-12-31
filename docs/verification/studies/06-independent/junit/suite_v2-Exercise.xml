@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.Exercise" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-31T17:31:36" hostname="local" time="17.501">
+  <properties/>
+  <testcase name="stocka" classname="lab.round.Exercise" time="12.645"/>
+  <testcase name="stockb" classname="lab.round.Exercise" time="0.645"/>
+  <testcase name="runa" classname="lab.round.Exercise" time="0.597"/>
+  <testcase name="runb" classname="lab.round.Exercise" time="0.498"/>
+  <testcase name="cafea" classname="lab.round.Exercise" time="0.899"/>
+  <testcase name="cafeb" classname="lab.round.Exercise" time="0.837"/>
+  <testcase name="homea" classname="lab.round.Exercise" time="0.375"/>
+  <testcase name="homeb" classname="lab.round.Exercise" time="0.452"/>
+  <testcase name="mobilea" classname="lab.round.Exercise" time="0.267"/>
+  <testcase name="mobileb" classname="lab.round.Exercise" time="0.284"/>
+  <system-out><![CDATA[EXTRA stocka 2317
+EXTRA stockb 481
+EXTRA runa 473
+EXTRA runb 399
+EXTRA cafea 784
+EXTRA cafeb 757
+EXTRA homea 285
+EXTRA homeb 354
+EXTRA mobilea 186
+EXTRA mobileb 204
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

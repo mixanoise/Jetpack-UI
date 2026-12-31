@@ -1,0 +1,86 @@
+Printing with useUnmergedTree = 'true'
+Node #6222 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #6231 at (l=0.0, t=0.0, r=1166.0, b=2096.0)px
+ | IsTraversalGroup = 'true'
+ | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ | Actions = [ScrollBy, ScrollByOffset]
+ |  |-Node #6236 at (l=159.0, t=66.0, r=360.0, b=149.0)px
+ |  | Text = '[Линия]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6240 at (l=836.0, t=85.0, r=1111.0, b=130.0)px
+ |  | Text = '[Номер активен]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6242 at (l=55.0, t=210.0, r=715.0, b=310.0)px
+ |  | Text = '[+7 900 000-42-16]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6244 at (l=55.0, t=318.0, r=781.0, b=370.0)px
+ |  | Text = '[Личный номер  ·  Тариф «Город 30»]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6246 at (l=113.0, t=563.0, r=262.0, b=615.0)px
+ |  | Text = '[Баланс]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6248 at (l=113.0, t=621.0, r=450.0, b=775.0)px
+ |  | Text = '[840 ₽]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6253 at (l=113.0, t=854.0, r=534.0, b=902.0)px
+ |  | Text = '[Следующее списание]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6255 at (l=729.0, t=852.0, r=1053.0, b=904.0)px
+ |  | Text = '[590 ₽ · 22 июня]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6257 at (l=113.0, t=1148.0, r=616.0, b=1225.0)px
+ |  | Text = '[Остатки пакетов]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6259 at (l=113.0, t=1231.0, r=629.0, b=1279.0)px
+ |  | Text = '[До 21 июня включительно]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6261 at (l=113.0, t=1345.0, r=1053.0, b=1532.0)px
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #6265 at (l=204.0, t=1352.0, r=410.0, b=1406.0)px
+ |  |  | Text = '[Интернет]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #6267 at (l=724.0, t=1345.0, r=883.0, b=1413.0)px
+ |  |  | Text = '[2,4 ГБ]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #6268 at (l=883.0, t=1361.0, r=1053.0, b=1409.0)px
+ |  |  | Text = '[ из 30 ГБ]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #6274 at (l=113.0, t=1487.0, r=440.0, b=1532.0)px
+ |  |    Text = '[Потрачено 27,6 ГБ]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6276 at (l=113.0, t=1598.0, r=1053.0, b=1785.0)px
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #6280 at (l=204.0, t=1605.0, r=378.0, b=1659.0)px
+ |  |  | Text = '[Минуты]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #6282 at (l=820.0, t=1598.0, r=919.0, b=1666.0)px
+ |  |  | Text = '[186]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #6283 at (l=919.0, t=1614.0, r=1053.0, b=1662.0)px
+ |  |  | Text = '[ из 500]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #6289 at (l=113.0, t=1740.0, r=460.0, b=1785.0)px
+ |  |    Text = '[Потрачено 314 мин]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #6291 at (l=113.0, t=1851.0, r=1053.0, b=2038.0)px
+ |    MergeDescendants = 'true'
+ |     |-Node #6295 at (l=204.0, t=1858.0, r=300.0, b=1912.0)px
+ |     | Text = '[SMS]'
+ |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #6297 at (l=852.0, t=1851.0, r=919.0, b=1919.0)px
+ |     | Text = '[74]'
+ |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #6298 at (l=919.0, t=1867.0, r=1053.0, b=1915.0)px
+ |     | Text = '[ из 100]'
+ |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #6304 at (l=113.0, t=1993.0, r=446.0, b=2038.0)px
+ |       Text = '[Потрачено 26 SMS]'
+ |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #6226 at (l=55.0, t=2162.0, r=1111.0, b=2327.0)px, Tag: 'open'
+   Focused = 'false'
+   Role = 'Button'
+   Actions = [OnClick, RequestFocus]
+   MergeDescendants = 'true'
+    |-Node #6229 at (l=404.0, t=2216.0, r=848.0, b=2274.0)px
+      Text = '[Добавить интернет]'
+      Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

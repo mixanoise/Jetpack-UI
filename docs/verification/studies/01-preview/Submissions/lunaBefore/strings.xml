@@ -1,0 +1,40 @@
+<resources>
+    <string name="phase">ФАЗА</string>
+    <string name="village">Териберка</string>
+    <string name="night">Сегодня ночью</string>
+    <string name="august">14 августа</string>
+    <string name="clear_sky">Ясное небо</string>
+    <string name="chance" formatted="false">86%</string>
+    <string name="highlight">ОБЪЕКТ НОЧИ</string>
+    <string name="saturn">Сатурн</string>
+    <string name="saturn_time">00:40</string>
+    <string name="southeast">Юго-восток</string>
+    <string name="saturn_up">24°</string>
+    <string name="others">Ещё на небе</string>
+    <string name="vega">Вега</string>
+    <string name="star">Звезда</string>
+    <string name="vega_time">23:10</string>
+    <string name="vega_up">51°</string>
+    <string name="moon">Луна</string>
+    <string name="satellite">Спутник Земли</string>
+    <string name="moon_time">02:15</string>
+    <string name="moon_up">12°</string>
+    <string name="journal">Наблюдения</string>
+    <string name="none_done">0 из 3</string>
+    <string name="one_done">1 из 3</string>
+    <string name="return_night">Назад к подборке</string>
+    <string name="bearing">Направление</string>
+    <string name="altitude">Высота</string>
+    <string name="azimuth">Азимут</string>
+    <string name="saturn_az">132°</string>
+    <string name="window_title">Окно наблюдения</string>
+    <string name="window_range">00:20–01:10</string>
+    <string name="midnight">00:00</string>
+    <string name="half_past">00:30</string>
+    <string name="one">01:00</string>
+    <string name="one_half">01:30</string>
+    <string name="tip">Начните с малого увеличения. Для колец понадобится телескоп.</string>
+    <string name="record">Отметить наблюдение</string>
+    <string name="recorded">Наблюдение записано</string>
+    <string name="undo_record">Отменить отметку</string>
+</resources>

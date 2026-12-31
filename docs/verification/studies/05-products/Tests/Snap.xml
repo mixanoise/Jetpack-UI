@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.Snap" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-31T17:03:33" hostname="local" time="21.595">
+  <properties/>
+  <testcase name="wallet" classname="lab.round.Snap" time="16.681"/>
+  <testcase name="inbox" classname="lab.round.Snap" time="3.107"/>
+  <testcase name="reserve" classname="lab.round.Snap" time="1.807"/>
+  <system-out><![CDATA[SNAP wallet Home0 2662
+SNAP wallet Detail0 3386
+SNAP wallet Detail1 3787
+SNAP wallet Home1 4343
+SNAP inbox Home0 1735
+SNAP inbox Detail0 2168
+SNAP inbox Detail1 2480
+SNAP inbox Home1 2952
+SNAP reserve Home0 543
+SNAP reserve Detail0 940
+SNAP reserve Detail1 1244
+SNAP reserve Home1 1694
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

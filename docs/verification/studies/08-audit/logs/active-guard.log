@@ -1,0 +1,36 @@
+{
+  "status": "clean_in_scanned_scope",
+  "findings": [],
+  "problems": [],
+  "scanned_files": [
+    "<workspace>\\work\\audit\\android\\gradle.properties",
+    "<workspace>\\work\\audit\\android\\settings.gradle.kts",
+    "<workspace>\\work\\audit\\android\\app\\build.gradle.kts",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\AndroidManifest.xml",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\AppComponents.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\AppEngineeringExamples.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\AppMotionExamples.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\AppTheme.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\OfferButton.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\OfferField.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\OfferToggle.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\lab\\round\\MenuPhoto.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\lab\\round\\Product.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\main\\java\\lab\\round\\cycle\\Product.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\test\\java\\BatchPreviews.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\test\\java\\ControlsTest.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\test\\java\\DecodeTest.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\test\\java\\FlowTest.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\test\\java\\Transfer.kt",
+    "<workspace>\\work\\audit\\android\\app\\src\\test\\java\\Trial.kt",
+    "<workspace>\\work\\audit\\android\\gradle\\wrapper\\gradle-wrapper.properties"
+  ],
+  "checked_reports": [
+    "<workspace>\\work\\audit\\logs\\debugCompileClasspath.txt",
+    "<workspace>\\work\\audit\\logs\\debugRuntimeClasspath.txt",
+    "<workspace>\\work\\audit\\logs\\releaseCompileClasspath.txt",
+    "<workspace>\\work\\audit\\logs\\releaseRuntimeClasspath.txt"
+  ],
+  "incomplete": false,
+  "limitations": "Lexical scan only; aliases, dynamically constructed coordinates, skipped paths, report provenance and configuration coverage require manual review."
+}

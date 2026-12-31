@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.FlowTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-31T18:52:28" hostname="local" time="3.464">
+  <properties/>
+  <testcase name="keyboardFocus" classname="lab.round.FlowTest" time="0.511"/>
+  <testcase name="hotOatAndReturn" classname="lab.round.FlowTest" time="1.509"/>
+  <testcase name="largeTypeAndRtl" classname="lab.round.FlowTest" time="1.012"/>
+  <testcase name="directEntry" classname="lab.round.FlowTest" time="0.431"/>
+  <system-out><![CDATA[EXTRA Semantics focus independent of selection OK
+EXTRA two-oat layoutsChecked=19
+EXTRA real-touch filter/oat/size/reprice/double/back/remove/reset OK
+EXTRA RTL-home layoutsChecked=17
+EXTRA RTL-editor layoutsChecked=15
+EXTRA RTL-added layoutsChecked=19
+EXTRA RTL-return layoutsChecked=20
+EXTRA RTL compact interaction OK
+EXTRA direct-entry active detail and return OK
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,94 @@
+Starting a Gradle Daemon, 4 incompatible Daemons could not be reused, use --status for details
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:mergeDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:processDebugResources
+> Task :app:packageDebugUnitTestForUnitTest
+> Task :app:generateDebugUnitTestConfig
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:processDebugJavaRes
+
+> Task :app:compileDebugUnitTestKotlin
+w: file:///<workspace>/work/audit/android/app/src/test/java/ControlsTest.kt:46:25 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :app:testDebugUnitTest
+
+BatchPreviews > render STANDARD_OUT
+    PREVIEW_DIR shots\preview-13196408031942882885
+    SNAP example Home0 draw_ms=1781 total_ms=1989
+    SNAP example Home1 draw_ms=66 total_ms=296
+    SNAP example Detail0 draw_ms=21 total_ms=210
+    SNAP example Detail1 draw_ms=22 total_ms=245
+    BATCH example duration_ms=2756 overall_ms=4846
+
+BatchPreviews > render PASSED
+
+ControlsTest > dark STANDARD_OUT
+    EXTRA dark/secondary changedPx=135644
+    EXTRA dark/choice changedPx=135640
+    EXTRA dark/chosen changedPx=135644
+    EXTRA dark/primary changedPx=135644
+    EXTRA dark/toggle changedPx=127298
+    EXTRA dark/motion changedPx=29120
+
+ControlsTest > dark FAILED
+    java.lang.AssertionError: Assert failed: The component is not displayed!
+        at androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:34)
+        at lab.round.ControlsTest.exercise(ControlsTest.kt:120)
+        at lab.round.ControlsTest.dark(ControlsTest.kt:31)
+
+ControlsTest > light STANDARD_OUT
+    EXTRA light/secondary changedPx=135644
+    EXTRA light/choice changedPx=135640
+    EXTRA light/chosen changedPx=135644
+    EXTRA light/primary changedPx=135644
+    EXTRA light/toggle changedPx=127289
+    EXTRA light/motion changedPx=29120
+
+ControlsTest > light FAILED
+    java.lang.AssertionError: Assert failed: The component is not displayed!
+        at androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:34)
+        at lab.round.ControlsTest.exercise(ControlsTest.kt:120)
+        at lab.round.ControlsTest.light(ControlsTest.kt:30)
+
+3 tests completed, 2 failed
+
+> Task :app:testDebugUnitTest FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///<workspace>/work/audit/android/app/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 1m 15s
+26 actionable tasks: 14 executed, 12 up-to-date
+Elapsed: 75910

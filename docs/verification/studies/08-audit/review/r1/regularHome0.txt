@@ -1,0 +1,102 @@
+Printing with useUnmergedTree = 'true'
+Node #1 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #5 at (l=0.0, t=0.0, r=1166.0, b=2109.0)px
+ | IsTraversalGroup = 'true'
+ | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ | Actions = [ScrollBy, ScrollByOffset]
+ |  |-Node #8 at (l=55.0, t=77.0, r=367.0, b=196.0)px
+ |  | Text = '[Зерно]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #12 at (l=854.0, t=84.0, r=1111.0, b=136.0)px
+ |  | Text = '[Большая, 12]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #14 at (l=584.0, t=142.0, r=1111.0, b=190.0)px
+ |  | Text = '[Самовывоз через 10 минут]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #16 at (l=55.0, t=290.0, r=312.0, b=400.0)px
+ |  | Text = '[Меню]'
+ |  | [Heading]
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #20 at (l=55.0, t=422.0, r=740.0, b=571.0)px
+ |  | HorizontalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ |  | IsTraversalGroup = 'true'
+ |  | [SelectableGroup]
+ |  | Actions = [ScrollBy, ScrollByOffset]
+ |  |  |-Node #21 at (l=55.0, t=422.0, r=187.0, b=571.0)px, Tag: 'all'
+ |  |  | Focused = 'false'
+ |  |  | Role = 'Tab'
+ |  |  | Selected = 'true'
+ |  |  | Actions = [OnClick, RequestFocus]
+ |  |  | MergeDescendants = 'true'
+ |  |  |  |-Node #22 at (l=82.0, t=466.0, r=160.0, b=520.0)px
+ |  |  |    Text = '[Все]'
+ |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #23 at (l=264.0, t=422.0, r=441.0, b=571.0)px, Tag: 'hot'
+ |  |  | Focused = 'false'
+ |  |  | Role = 'Tab'
+ |  |  | Selected = 'false'
+ |  |  | Actions = [OnClick, RequestFocus]
+ |  |  | MergeDescendants = 'true'
+ |  |  |  |-Node #24 at (l=264.0, t=466.0, r=441.0, b=520.0)px
+ |  |  |    Text = '[Горячие]'
+ |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #25 at (l=518.0, t=422.0, r=740.0, b=571.0)px, Tag: 'cold'
+ |  |    Focused = 'false'
+ |  |    Role = 'Tab'
+ |  |    Selected = 'false'
+ |  |    Actions = [OnClick, RequestFocus]
+ |  |    MergeDescendants = 'true'
+ |  |     |-Node #26 at (l=518.0, t=466.0, r=740.0, b=520.0)px
+ |  |       Text = '[Холодные]'
+ |  |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #31 at (l=627.0, t=643.0, r=917.0, b=904.0)px
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #32 at (l=627.0, t=643.0, r=917.0, b=720.0)px
+ |  |  | Text = '[Капучино]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #34 at (l=627.0, t=734.0, r=875.0, b=786.0)px
+ |  |  | Text = '[200–400 мл]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #36 at (l=627.0, t=833.0, r=864.0, b=904.0)px
+ |  |    Text = '[от 210 ₽]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #38 at (l=627.0, t=1028.0, r=1111.0, b=1171.0)px, Tag: 'open'
+ |  | Focused = 'false'
+ |  | Role = 'Button'
+ |  | Actions = [OnClick, RequestFocus]
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #39 at (l=734.0, t=1073.0, r=925.0, b=1127.0)px
+ |  |    Text = '[Выбрать]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #45 at (l=55.0, t=1328.0, r=385.0, b=1810.0)px
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #49 at (l=55.0, t=1691.0, r=183.0, b=1745.0)px
+ |  |  | Text = '[Латте]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #51 at (l=55.0, t=1756.0, r=175.0, b=1810.0)px
+ |  |    Text = '[280 ₽]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #52 at (l=418.0, t=1328.0, r=748.0, b=1810.0)px
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #56 at (l=418.0, t=1691.0, r=663.0, b=1745.0)px
+ |  |  | Text = '[Американо]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #58 at (l=418.0, t=1756.0, r=538.0, b=1810.0)px
+ |  |    Text = '[170 ₽]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #59 at (l=781.0, t=1328.0, r=1111.0, b=1810.0)px
+ |    MergeDescendants = 'true'
+ |     |-Node #63 at (l=781.0, t=1691.0, r=997.0, b=1745.0)px
+ |     | Text = '[Айс-латте]'
+ |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #65 at (l=781.0, t=1756.0, r=901.0, b=1810.0)px
+ |       Text = '[320 ₽]'
+ |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #70 at (l=55.0, t=2162.0, r=1111.0, b=2327.0)px
+   MergeDescendants = 'true'
+    |-Node #72 at (l=157.0, t=2218.0, r=993.0, b=2272.0)px
+    | Text = '[Корзина пуста]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #73 at (l=1026.0, t=2211.0, r=1111.0, b=2279.0)px
+      Text = '[0 ₽]'
+      Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

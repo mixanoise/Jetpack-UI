@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.Transfer" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-31T18:52:32" hostname="local" time="2.973">
+  <properties/>
+  <testcase name="order" classname="lab.round.Transfer" time="1.787"/>
+  <testcase name="compact" classname="lab.round.Transfer" time="1.186"/>
+  <system-out><![CDATA[SNAP regular Home0 379
+SNAP regular Detail0 740
+SNAP regular Detail1 1063
+EXTRA book=Offset(583.0, 2239.0) cancelRect=Rect.fromLTRB(55.0, 1530.0, 1111.0, 1684.0) overlapCenter=false
+SNAP regular Home1 1423
+EXTRA cycle reopen, cancel, reselect, end time and back OK regular
+SNAP compact Home0 229
+SNAP compact Detail0 453
+SNAP compact Detail1 663
+EXTRA book=Offset(440.0, 1738.0) cancelRect=Rect.fromLTRB(33.0, 1265.0, 847.0, 1419.0) overlapCenter=false
+SNAP compact Home1 895
+EXTRA cycle reopen, cancel, reselect, end time and back OK compact
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

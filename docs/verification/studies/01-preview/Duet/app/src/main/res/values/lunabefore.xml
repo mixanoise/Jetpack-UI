@@ -1,0 +1,40 @@
+<resources>
+    <string name="lunabefore_phase">ФАЗА</string>
+    <string name="lunabefore_village">Териберка</string>
+    <string name="lunabefore_night">Сегодня ночью</string>
+    <string name="lunabefore_august">14 августа</string>
+    <string name="lunabefore_clear_sky">Ясное небо</string>
+    <string name="lunabefore_chance" formatted="false">86%</string>
+    <string name="lunabefore_highlight">ОБЪЕКТ НОЧИ</string>
+    <string name="lunabefore_saturn">Сатурн</string>
+    <string name="lunabefore_saturn_time">00:40</string>
+    <string name="lunabefore_southeast">Юго-восток</string>
+    <string name="lunabefore_saturn_up">24°</string>
+    <string name="lunabefore_others">Ещё на небе</string>
+    <string name="lunabefore_vega">Вега</string>
+    <string name="lunabefore_star">Звезда</string>
+    <string name="lunabefore_vega_time">23:10</string>
+    <string name="lunabefore_vega_up">51°</string>
+    <string name="lunabefore_moon">Луна</string>
+    <string name="lunabefore_satellite">Спутник Земли</string>
+    <string name="lunabefore_moon_time">02:15</string>
+    <string name="lunabefore_moon_up">12°</string>
+    <string name="lunabefore_journal">Наблюдения</string>
+    <string name="lunabefore_none_done">0 из 3</string>
+    <string name="lunabefore_one_done">1 из 3</string>
+    <string name="lunabefore_return_night">Назад к подборке</string>
+    <string name="lunabefore_bearing">Направление</string>
+    <string name="lunabefore_altitude">Высота</string>
+    <string name="lunabefore_azimuth">Азимут</string>
+    <string name="lunabefore_saturn_az">132°</string>
+    <string name="lunabefore_window_title">Окно наблюдения</string>
+    <string name="lunabefore_window_range">00:20–01:10</string>
+    <string name="lunabefore_midnight">00:00</string>
+    <string name="lunabefore_half_past">00:30</string>
+    <string name="lunabefore_one">01:00</string>
+    <string name="lunabefore_one_half">01:30</string>
+    <string name="lunabefore_tip">Начните с малого увеличения. Для колец понадобится телескоп.</string>
+    <string name="lunabefore_record">Отметить наблюдение</string>
+    <string name="lunabefore_recorded">Наблюдение записано</string>
+    <string name="lunabefore_undo_record">Отменить отметку</string>
+</resources>

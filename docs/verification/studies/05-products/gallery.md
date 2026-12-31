@@ -1,0 +1,21 @@
+# Рабочие экраны
+
+[Описание серии](README.md)
+
+- [Shots/inbox/Home0.png](previews/Shots/inbox/Home0.webp)
+- [Shots/inbox/Detail0.png](previews/Shots/inbox/Detail0.webp)
+- [Shots/inbox/Detail1.png](previews/Shots/inbox/Detail1.webp)
+- [Shots/inbox/Home1.png](previews/Shots/inbox/Home1.webp)
+- [Shots/wallet/Home0.png](previews/Shots/wallet/Home0.webp)
+- [Shots/wallet/Detail0.png](previews/Shots/wallet/Detail0.webp)
+- [Shots/wallet/Detail1.png](previews/Shots/wallet/Detail1.webp)
+- [Shots/wallet/Home1.png](previews/Shots/wallet/Home1.webp)
+- [Shots/reserve/Home0.png](previews/Shots/reserve/Home0.webp)
+- [Shots/reserve/Detail0.png](previews/Shots/reserve/Detail0.webp)
+- [Shots/reserve/Detail1.png](previews/Shots/reserve/Detail1.webp)
+- [Shots/reserve/Home1.png](previews/Shots/reserve/Home1.webp)
+- [Compare/inbox.png](previews/Compare/inbox.webp)
+- [Compare/wallet.png](previews/Compare/wallet.webp)
+- [Compare/reserve.png](previews/Compare/reserve.webp)
+- [Compare/screens.png](previews/Compare/screens.webp)
+- [Compare/result.png](previews/Compare/result.webp)

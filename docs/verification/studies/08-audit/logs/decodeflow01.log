@@ -1,0 +1,114 @@
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :app:generateDebugUnitTestConfig UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+
+> Task :app:compileDebugUnitTestKotlin
+w: file:///<workspace>/work/audit/android/app/src/test/java/ControlsTest.kt:46:25 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///<workspace>/work/audit/android/app/src/test/java/Trial.kt:38:29 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :app:testDebugUnitTest
+
+ControlsTest > dark STANDARD_OUT
+    EXTRA dark/secondary changedPx=135644
+    EXTRA dark/choice changedPx=135640
+    EXTRA dark/chosen changedPx=135644
+    EXTRA dark/primary changedPx=135644
+    EXTRA dark/toggle changedPx=127298
+    EXTRA dark/motion changedPx=29120
+    EXTRA cancelled, selected, reduced motion, disabled during touch OK dark
+
+ControlsTest > dark PASSED
+
+ControlsTest > light STANDARD_OUT
+    EXTRA light/secondary changedPx=135644
+    EXTRA light/choice changedPx=135640
+    EXTRA light/chosen changedPx=135644
+    EXTRA light/primary changedPx=135644
+    EXTRA light/toggle changedPx=127289
+    EXTRA light/motion changedPx=29120
+    EXTRA cancelled, selected, reduced motion, disabled during touch OK light
+
+ControlsTest > light PASSED
+
+DecodeTest > photos STANDARD_OUT
+    EXTRA SAME_PIXELS true decode4ms=[203, 193, 200, 193, 188, 199, 197] median=197 decode1ms=[58, 55, 58, 55, 53, 54, 52] median=55
+
+DecodeTest > photos PASSED
+
+FlowTest > keyboardFocus FAILED
+    java.lang.AssertionError: Failed to assert the following: (Focused = 'true')
+    Semantics of the node:
+    Node #104 at (l=417.0, t=1024.0, r=750.0, b=1323.0)px, Tag: 'size300'
+    Focused = 'false'
+    Role = 'RadioButton'
+    Selected = 'true'
+    Actions = [OnClick, RequestFocus]
+    MergeDescendants = 'true'
+    Has 2 children, 2 siblings
+    Selector used: (TestTag = 'size300')
+        at androidx.compose.ui.test.AssertionsKt.assert(Assertions.kt:260)
+        at androidx.compose.ui.test.AssertionsKt.assert$default(Assertions.kt:250)
+        at androidx.compose.ui.test.AssertionsKt.assertIsFocused(Assertions.kt:113)
+        at lab.round.FlowTest.keyboardFocus(FlowTest.kt:134)
+
+FlowTest > hotOatAndReturn FAILED
+    java.lang.IllegalStateException: Text overflow in two-oat Меню
+        at lab.round.FlowTest.textLayout(FlowTest.kt:56)
+        at lab.round.FlowTest.hotOatAndReturn(FlowTest.kt:80)
+
+FlowTest > largeTypeAndRtl FAILED
+    java.lang.IllegalStateException: Text overflow in RTL-home Зерно
+        at lab.round.FlowTest.textLayout(FlowTest.kt:56)
+        at lab.round.FlowTest.largeTypeAndRtl(FlowTest.kt:116)
+
+FlowTest > directEntry STANDARD_OUT
+    EXTRA direct-entry active detail and return OK
+
+FlowTest > directEntry PASSED
+
+7 tests completed, 3 failed
+
+> Task :app:testDebugUnitTest FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///<workspace>/work/audit/android/app/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 43s
+26 actionable tasks: 2 executed, 24 up-to-date
+Elapsed: 44222

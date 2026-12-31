@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Jetpack-UI · Проверка на двух приложениях</title>
+<style>
+*{box-sizing:border-box}
+:root{--base:#f4f5f1;--ink:#162820;--dim:#51645d;--line:#d5dcd7;--green:#125e4a;--paper:#fff;--tint:#def0e8}
+body{background:var(--base);font:16px/1.5 "Segoe UI",system-ui,sans-serif;margin:0;color:var(--ink)}
+main{max-width:1280px;margin:auto;padding:25px 35px 58px}header,.row,.bar,.sub{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+header{font-weight:650;padding-bottom:19px;border-bottom:1px solid var(--line)}
+.eyebrow{font:600 12px/1.4 "Segoe UI",sans-serif;letter-spacing:.11em;color:var(--green);text-transform:uppercase}
+.small{font-size:14px;color:var(--dim)}h1{font:normal clamp(32px,4.3vw,55px)/1.05 Georgia,serif;letter-spacing:-.028em;margin:24px 0 12px}
+.lead{max-width:870px;font-size:17px;margin:0 0 24px}
+button{appearance:none;background:transparent;border:1px solid transparent;font:inherit;font-size:15px;font-weight:600;color:var(--ink);min-height:44px;padding:8px 16px;cursor:pointer;border-radius:9px;transition:background .1s}
+button:hover{background:#e1e9e3}button:focus-visible,a:focus-visible{outline:3px solid #cc6700;outline-offset:4px}
+.seg{display:flex;padding:4px;background:#e5eae5;border-radius:12px;gap:2px;flex-wrap:wrap}
+.seg button[aria-pressed=true]{background:var(--paper);box-shadow:0 1px 4px #0d362023;color:var(--green)}
+#apps button[aria-pressed=true]{background:var(--green);color:white}
+#states{background:none;padding:0;gap:4px}#states button{border-radius:0;box-shadow:none;padding:8px 12px;border-bottom:3px solid transparent}
+#states button[aria-pressed=true]{color:var(--green);border-color:var(--green);background:none}
+.bar{border-bottom:1px solid var(--line);padding:0 0 9px;margin:0 0 14px}
+.sub{gap:10px;margin:0 0 14px}.sub button{min-height:38px;padding:6px 12px;font-size:14px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.shots[data-count="2"]{grid-template-columns:repeat(2,minmax(0,390px));justify-content:center}
+figure{margin:0;min-width:0}
+figcaption{display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:44px;font-size:17px;font-weight:630}
+figcaption small{font-weight:450;color:var(--dim);font-size:13px}
+.zoom{display:block;background:none;padding:0;margin:0;position:relative;width:100%;overflow:hidden;border:1px solid #18322721;border-radius:13px;cursor:zoom-in;box-shadow:0 8px 20px #1c352408}
+.zoom img{width:100%;height:auto;display:block}
+.take{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px;border:1px solid var(--line);background:#fff;padding:20px 23px;border-radius:12px}
+.take p{margin:5px 0 0}.take h2{font-size:15px;line-height:1.3;margin:0;color:var(--green)}
+summary{cursor:pointer;font-size:18px;font-weight:650;padding:16px 0}details{margin-top:12px;border-bottom:1px solid var(--line);padding-bottom:7px}details p{max-width:950px;margin:6px 0 13px}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}th,td{padding:10px 9px;border-bottom:1px solid var(--line)}th{font-weight:650;color:var(--dim)}
+footer{color:var(--dim);font-size:14px;margin-top:20px}.table{overflow:auto}
+dialog{padding:0;background:#14201e;border:0;max-width:min(97vw,1270px);max-height:96vh;border-radius:12px}
+dialog::backdrop{background:#091e19dc}dialog img{max-width:100%;display:block;height:auto}
+dialog .tools{position:sticky;top:0;color:white;background:#14201e;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:5px 12px;z-index:3}
+.tools button{color:white} .tools button:hover{background:#39514d}
+@media(max-width:800px){main{padding:16px} .shots{gap:10px} figcaption{font-size:15px}figcaption small{display:none}.bar,.row{gap:8px}header{gap:6px}.seg button{padding:7px 10px}#states button{font-size:14px;padding:8px 9px}.take{grid-template-columns:1fr;gap:16px;margin-top:14px}.sub{align-items:start}}
+@media(max-width:640px){.shots,.shots[data-count="2"]{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;justify-content:flex-start;gap:12px;padding-bottom:12px}.shots figure{flex:0 0 min(83vw,370px);scroll-snap-align:start} .lead{font-size:16px}.sub{gap:7px}.eyebrow{font-size:11px}h1{margin-top:18px}header{padding-bottom:12px}#states{display:grid;grid-template-columns:1fr 1fr;width:100%}.bar>.seg:first-child{width:100%}#apps button{flex:1}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header><span>Jetpack-UI &nbsp; / &nbsp; Codex</span><span class="eyebrow">Визуальная проверка · 31.12.2026</span></header>
+<h1>Что изменилось после аудита</h1>
+<p class="lead">В «Зерне» критик предпочёл новый сценарий заказа, в «Цикле» — прежний. Из восьми финальных состояний новая версия заняла первое место в трёх. Оценки субъективны.</p>
+<div class="bar"><div class="seg" id="apps" role="group" aria-label="Приложение"></div><div class="seg" id="states" role="group" aria-label="Состояние"></div></div>
+<div class="sub"><div class="seg" id="modes" role="group" aria-label="Сравнение"></div><span id="size" class="small"></span></div>
+<div class="shots" id="shots"></div>
+<div class="take" aria-live="polite"><section><h2 id="pick"></h2><p id="note"></p></section><section><h2>Что проверено</h2><p id="check"></p></section></div>
+<details open><summary>Первые места в слепом сравнении</summary>
+<div class="table"><table><thead><tr><th>Приложение</th><th>Выбор</th><th>Настройка</th><th>Результат</th><th>Возврат</th><th>Весь сценарий</th></tr></thead>
+<tbody><tr><th>Зерно</th><td>Без скилла</td><td>Без скилла</td><td>После аудита</td><td>После аудита</td><td>После аудита</td></tr>
+<tr><th>Цикл</th><td>До аудита</td><td>До аудита</td><td>До аудита</td><td>После аудита</td><td>До аудита</td></tr></tbody></table></div>
+<p class="small">Место за весь сценарий критик выбирал отдельно. Набор задач слишком мал для вывода о типичном качестве.</p>
+</details>
+<details><summary>Как получены кадры и оценки</summary>
+<p>Два брифа, по два экрана в двух состояниях. Варианты A и B сохранены из предыдущих независимых запусков без скилла и со скиллом до аудита. Новая команда получала исходный бриф, одинаковые ресурсы и ограничения. Оператор передавал замечания и согласовывал изменения. Авторы не видели чужие решения.</p>
+<p>В первоначальный прогон «Зерна» вошла одна версия, после которой было две доработки. В «Цикле» была одна доработка. Каждую проверял отдельный агент с анонимными кадрами. У новой команды было больше времени на ревью. Преимущество версии в таком сравнении нельзя приписать одному скиллу.</p>
+<p>Кадры сняты через Robolectric, Android API 35, Compose 1.8.2. В обычном окне 424 × 870 dp использован масштаб шрифта 1,0. На узком экране 320 × 672 dp — 1,3. Обоим соответствуют 440 dpi. Каждый сценарий снимался за один проход с нажатиями. Вкладка крупного шрифта сравнивает новые итерации, поскольку прежних кадров этого размера нет.</p>
+<p>Всего в отчёте 56 оригинальных WebP, в том числе 40 новых и 16 контрольных. Выберите изображение для просмотра крупным планом. На телефоне прокручивайте ряд по горизонтали.</p></details>
+<details><summary>Установка и ограничения</summary>
+<p>Обновлённый скилл проверен в установленной папке. Все девять ролей задействованы в серии отдельных поручений Codex. Именованные профили в общей папке не создавались. Прошли 264 теста скилла, 14 тестов инструментов репозитория и 12 тестов Robolectric.</p>
+<p>«Зерно» 1.0 установлено на RMX5056 как отдельная отладочная сборка. Исходник совпадает с финальным вариантом. Форма букв на устройстве отличается от локального рендера. Оплата и отправка заказа отсутствуют, настраивается только капучино. Для «Цикла» установка на телефон не выполнялась. Проверка TalkBack отсутствует.</p></details>
+<footer>Jetpack-UI 3.0.0 · локальная ревизия 2026-12-31.1 · Данные и изображения встроены. Для просмотра сеть не нужна.</footer>
+</main>
+<dialog id="light"><div class="tools"><strong id="bigTitle"></strong><button id="close">Закрыть ×</button></div><img id="big" alt=""></dialog>
+<script>
+const assets={"cafea":["../07-retest/previews/android/app/shots/cafeaHome0.webp","../07-retest/previews/android/app/shots/cafeaDetail0.webp","../07-retest/previews/android/app/shots/cafeaDetail1.webp","../07-retest/previews/android/app/shots/cafeaHome1.webp"],"cafeb":["../07-retest/previews/android/app/shots/cafebHome0.webp","../07-retest/previews/android/app/shots/cafebDetail0.webp","../07-retest/previews/android/app/shots/cafebDetail1.webp","../07-retest/previews/android/app/shots/cafebHome1.webp"],"washa":["../07-retest/previews/android/app/shots/washaHome0.webp","../07-retest/previews/android/app/shots/washaDetail0.webp","../07-retest/previews/android/app/shots/washaDetail1.webp","../07-retest/previews/android/app/shots/washaHome1.webp"],"washb":["../07-retest/previews/android/app/shots/washbHome0.webp","../07-retest/previews/android/app/shots/washbDetail0.webp","../07-retest/previews/android/app/shots/washbDetail1.webp","../07-retest/previews/android/app/shots/washbHome1.webp"],"r1regular":["../08-audit/previews/review/r1/regularHome0.webp","../08-audit/previews/review/r1/regularDetail0.webp","../08-audit/previews/review/r1/regularDetail1.webp","../08-audit/previews/review/r1/regularHome1.webp"],"r1compact":["../08-audit/previews/review/r1/compactHome0.webp","../08-audit/previews/review/r1/compactDetail0.webp","../08-audit/previews/review/r1/compactDetail1.webp","../08-audit/previews/review/r1/compactHome1.webp"],"r2regular":["../08-audit/previews/review/r2/regularHome0.webp","../08-audit/previews/review/r2/regularDetail0.webp","../08-audit/previews/review/r2/regularDetail1.webp","../08-audit/previews/review/r2/regularHome1.webp"],"r2compact":["../08-audit/previews/review/r2/compactHome0.webp","../08-audit/previews/review/r2/compactDetail0.webp","../08-audit/previews/review/r2/compactDetail1.webp","../08-audit/previews/review/r2/compactHome1.webp"],"r3regular":["../08-audit/previews/review/r3/regularHome0.webp","../08-audit/previews/review/r3/regularDetail0.webp","../08-audit/previews/review/r3/regularDetail1.webp","../08-audit/previews/review/r3/regularHome1.webp"],"r3compact":["../08-audit/previews/review/r3/compactHome0.webp","../08-audit/previews/review/r3/compactDetail0.webp","../08-audit/previews/review/r3/compactDetail1.webp","../08-audit/previews/review/r3/compactHome1.webp"],"cycleregular":["../08-audit/previews/review/cycle/regularHome0.webp","../08-audit/previews/review/cycle/regularDetail0.webp","../08-audit/previews/review/cycle/regularDetail1.webp","../08-audit/previews/review/cycle/regularHome1.webp"],"cyclecompact":["../08-audit/previews/review/cycle/compactHome0.webp","../08-audit/previews/review/cycle/compactDetail0.webp","../08-audit/previews/review/cycle/compactDetail1.webp","../08-audit/previews/review/cycle/compactHome1.webp"],"cycle2regular":["../08-audit/previews/review/cycle2/regularHome0.webp","../08-audit/previews/review/cycle/regularDetail0.webp","../08-audit/previews/review/cycle2/regularDetail1.webp","../08-audit/previews/review/cycle2/regularHome1.webp"],"cycle2compact":["../08-audit/previews/review/cycle2/compactHome0.webp","../08-audit/previews/review/cycle/compactDetail0.webp","../08-audit/previews/review/cycle2/compactDetail1.webp","../08-audit/previews/review/cycle2/compactHome1.webp"]};
+const $=id=>document.getElementById(id);
+const states=['Выбор','Настройка','Результат','Возврат'];
+const apps=['Зерно','Цикл'];
+const modes=['Сравнение','Итерации','Крупный шрифт'];
+const comments=[
+['Ровная сетка и фильтры у варианта без скилла читались быстрее. У нового решения яснее действие для капучино, остальные напитки доступны только для просмотра.','В версии без скилла сильнее крупная фотография и обозначение размеров. Обновлённый интерфейс группирует объём и цену после выбора молока.','Новая нижняя панель объединяет выбранный напиток, состав, количество и сумму.','Сумма, состав и изменение количества остаются доступными. У прежней версии выбранный объём соседствовал с начальной ценой.'],
+['Прежний вариант быстрее показывает ближайшую альтернативу. Новый добавил время ожидания к срокам освобождения, но раздел обслуживания слишком заметен.','Прежние колонки лучше поддержали сравнение и итог возле кнопки. В новом варианте удобнее читать длинные названия программ.','Прежний вариант лучше связал номер, срок и прогноз. В новом разнесены бронирование и отмена.','Личную бронь можно узнать по заливке, галочке, номеру и крупному сроку до 18:30. Позиция машины сохранилась.']];
+const checks=[
+['Нажатия на фильтры, открытие капучино, возврат к выбранной категории.','400 мл с овсяным молоком стоят 360 ₽. При смене молока и объёма итог пересчитывается.','Две чашки стоят 720 ₽. Переключение на 200 мл меняет итог на 520 ₽.','Системный возврат, уменьшение количества до нуля и восстановление цены от 210 ₽.'],
+['На экране шесть машин, две свободны. У № 05 статус доступен в семантике отдельной строки.','Для «Повседневной» окончание в 19:10. При выборе «Хлопка» цена 320 ₽ и окончание в 19:40.','Срок брони до 18:30 отделён от окончания стирки. Центр прежней кнопки не попадает на отмену.','Повторное открытие брони, отмена, выбор другой программы и возвращение к списку.']];
+let app=0,state=0,mode=0;
+function group(id,names,current,change){
+ const box=$(id);
+ if(!box.children.length)names.forEach((t,k)=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>{change(k);show()};box.append(b)});
+ [...box.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===current)));
+}
+function show(){
+ group('apps',apps,app,v=>app=v);group('states',states,state,v=>state=v);group('modes',modes,mode,v=>mode=v);
+ let versions=app?['cycle','cycle2']:['r1','r2','r3'];
+ let tag=app?'wash':'cafe', suffix=mode===2?'compact':'regular';
+ let keys=mode===0?[tag+'a',tag+'b',versions.at(-1)+'regular']:versions.map(v=>v+suffix);
+ let labels=mode===0?['Без скилла','До аудита','После аудита']:versions.map((v,j)=>j===0?'Первый прогон':j===versions.length-1?'Финальная версия':'После первого ревью');
+ $('size').textContent=mode===2?'320 × 672 dp   ·   шрифт 1,3×':'424 × 870 dp   ·   шрифт 1,0×';
+ const box=$('shots');box.replaceChildren();box.dataset.count=keys.length;box.scrollLeft=0;
+ keys.forEach((key,k)=>{
+    let f=document.createElement('figure'),cap=document.createElement('figcaption'),b=document.createElement('button'),img=new Image();
+    img.alt=apps[app]+' · '+states[state]+' · '+labels[k];img.src=assets[key][state];img.width=mode===2?880:1166;img.height=mode===2?1848:2393;
+    cap.textContent=labels[k];b.className='zoom';b.append(img);b.setAttribute('aria-label','Увеличить. '+img.alt);
+    b.onclick=()=>{$('big').src=img.src;$('big').alt=img.alt;$('bigTitle').textContent=img.alt;$('light').showModal();$('light').scrollTop=0};
+    f.append(cap,b);box.append(f);
+ });
+ $('pick').textContent='В финальном сравнении лидирует '+(app?(state===3?'обновлённый скилл':'прежний скилл'):(state<2?'версия без скилла':'обновлённый скилл'));
+ $('note').textContent=comments[app][state];
+ $('check').textContent=checks[app][state];
+}
+$('close').onclick=()=>$('light').close();
+document.addEventListener('keydown',e=>{if($('light').open)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){state=(state+(e.key==='ArrowLeft'?3:1))%4;show()}});
+show();
+</script></body></html>

@@ -1,0 +1,214 @@
+[
+  {
+    "decisions": {
+      "choose": [
+        {
+          "question": "Can people scan the deciding attribute without opening each item?",
+          "candidates": [
+            "LAY-015",
+            "CMP-059"
+          ],
+          "compact": "Keep identifying data together when the row wraps."
+        },
+        {
+          "question": "Can a selected object keep its context among the other choices?",
+          "candidates": [
+            "LAY-028",
+            "CMP-100"
+          ],
+          "compact": "Check that expanding the selection preserves the next option."
+        },
+        {
+          "question": "Do two or more items share values that need a common scale?",
+          "candidates": [
+            "LAY-027",
+            "DAT-027"
+          ],
+          "compact": "Stack matched pairs at compact width. Keep units and headers visible."
+        }
+      ]
+    },
+    "patterns": {
+      "LAY-015": {
+        "title": "Sectioned vertical list",
+        "recipe": "LazyColumn grouped headers and stable IDs",
+        "avoid": "Nested unbounded lazy columns",
+        "verify": "Group identity survives scroll"
+      },
+      "CMP-059": {
+        "title": "Metadata row",
+        "recipe": "Label/value wrapping",
+        "avoid": "Tiny gray text",
+        "verify": "Contrast and units"
+      },
+      "LAY-028": {
+        "title": "Expandable section",
+        "recipe": "Column header + AnimatedVisibility body",
+        "avoid": "Hidden focus remains",
+        "verify": "Expanded semantics correct"
+      },
+      "CMP-100": {
+        "title": "Selectable list row",
+        "recipe": "Row + selectable with role and visible selected marker; state owned by caller",
+        "avoid": "Clickable and selectable stacked on the same target",
+        "verify": "Selection and focus are announced once and remain consistent after reordering"
+      },
+      "LAY-027": {
+        "title": "Side-by-side comparison",
+        "recipe": "Row cards; stack with repeated labels compact",
+        "avoid": "Offscreen differences",
+        "verify": "Same attributes visible"
+      },
+      "DAT-027": {
+        "title": "Comparison table",
+        "recipe": "Aligned columns and row headers; scroll fallback",
+        "avoid": "Different units",
+        "verify": "Comparable units normalized"
+      }
+    },
+    "facts": [
+      "compare"
+    ],
+    "read_only": false,
+    "unused_facts": []
+  },
+  {
+    "decisions": {
+      "schedule": [
+        {
+          "question": "Would a sequence make availability or conflict easier to see?",
+          "candidates": [
+            "LAY-015",
+            "CMP-061",
+            "DAT-028"
+          ],
+          "compact": "Keep each interval intact."
+        },
+        {
+          "question": "Which feasible alternative is closest to the selected constraint?",
+          "candidates": [
+            "LAY-018",
+            "CMP-059"
+          ],
+          "compact": "Move secondary context below the option on compact screens."
+        },
+        {
+          "question": "Do two or more items share values that need a common scale?",
+          "candidates": [
+            "LAY-027",
+            "DAT-027"
+          ],
+          "compact": "Stack matched pairs at compact width. Keep units and headers visible."
+        }
+      ],
+      "configure": [
+        {
+          "question": "Can mutually exclusive settings show their consequence locally?",
+          "candidates": [
+            "LAY-017",
+            "CMP-013"
+          ],
+          "compact": "Reflow secondary text below the label."
+        },
+        {
+          "question": "Could the result own its controls while alternatives remain visible?",
+          "candidates": [
+            "LAY-023",
+            "CMP-009",
+            "CMP-057"
+          ],
+          "compact": "Use rows when segments truncate. Keep the live result close."
+        },
+        {
+          "question": "Do two or more items share values that need a common scale?",
+          "candidates": [
+            "LAY-027",
+            "DAT-027"
+          ],
+          "compact": "Stack matched pairs at compact width. Keep units and headers visible."
+        }
+      ]
+    },
+    "patterns": {
+      "LAY-015": {
+        "title": "Sectioned vertical list",
+        "recipe": "LazyColumn grouped headers and stable IDs",
+        "avoid": "Nested unbounded lazy columns",
+        "verify": "Group identity survives scroll"
+      },
+      "CMP-061": {
+        "title": "Timeline item",
+        "recipe": "Marker/date/status/connector",
+        "avoid": "Color-only milestone",
+        "verify": "Order explicit"
+      },
+      "DAT-028": {
+        "title": "Timeline chart",
+        "recipe": "Ordered events and time axis/list",
+        "avoid": "Overlapping unreadable labels",
+        "verify": "All events reachable"
+      },
+      "LAY-018": {
+        "title": "Key-value alignment",
+        "recipe": "Row label/value with weight; stack if needed",
+        "avoid": "Values truncated",
+        "verify": "Long labels and numbers readable"
+      },
+      "CMP-059": {
+        "title": "Metadata row",
+        "recipe": "Label/value wrapping",
+        "avoid": "Tiny gray text",
+        "verify": "Contrast and units"
+      },
+      "LAY-027": {
+        "title": "Side-by-side comparison",
+        "recipe": "Row cards; stack with repeated labels compact",
+        "avoid": "Offscreen differences",
+        "verify": "Same attributes visible"
+      },
+      "DAT-027": {
+        "title": "Comparison table",
+        "recipe": "Aligned columns and row headers; scroll fallback",
+        "avoid": "Different units",
+        "verify": "Comparable units normalized"
+      },
+      "LAY-017": {
+        "title": "Grouped settings",
+        "recipe": "Column rows separated by space or dividers",
+        "avoid": "Cards around every row",
+        "verify": "Grouping apparent without color"
+      },
+      "CMP-013": {
+        "title": "Radio row",
+        "recipe": "selectable Role.RadioButton + group",
+        "avoid": "Multiple selected",
+        "verify": "Single option retained"
+      },
+      "LAY-023": {
+        "title": "Inline contextual action",
+        "recipe": "Row with related action next to content",
+        "avoid": "Tiny nested target",
+        "verify": "Independent click targets"
+      },
+      "CMP-009": {
+        "title": "Segmented selector",
+        "recipe": "Row selectableGroup, wrap if needed",
+        "avoid": "Names clipped",
+        "verify": "One selected"
+      },
+      "CMP-057": {
+        "title": "Price block",
+        "recipe": "Price/currency/prior price context",
+        "avoid": "Misleading discount",
+        "verify": "Current price distinct"
+      }
+    },
+    "facts": [
+      "compare",
+      "intervals",
+      "price"
+    ],
+    "read_only": false,
+    "unused_facts": []
+  }
+]

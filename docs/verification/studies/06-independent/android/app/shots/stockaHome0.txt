@@ -1,0 +1,175 @@
+Printing with useUnmergedTree = 'true'
+Node #3786 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #3793 at (l=172.0, t=54.0, r=340.0, b=122.0)px
+ | Text = '[Склад]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #3797 at (l=911.0, t=66.0, r=999.0, b=111.0)px
+ | Text = '[Зона]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #3799 at (l=1016.0, t=64.0, r=1116.0, b=112.0)px
+ | Text = '[B-04]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #3801 at (l=0.0, t=179.0, r=1166.0, b=2370.0)px
+   IsTraversalGroup = 'true'
+   VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+   Actions = [ScrollBy, ScrollByOffset]
+    |-Node #3804 at (l=50.0, t=231.0, r=884.0, b=314.0)px
+    | Text = '[Поставка ПР-1048]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3808 at (l=945.0, t=252.0, r=1091.0, b=294.0)px
+    | Text = '[В работе]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3810 at (l=50.0, t=325.0, r=434.0, b=377.0)px
+    | Text = '[Север Инструмент]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3813 at (l=50.0, t=429.0, r=132.0, b=512.0)px
+    | Text = '[58]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3814 at (l=132.0, t=449.0, r=321.0, b=507.0)px
+    | Text = '[ / 64 шт.]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3816 at (l=830.0, t=447.0, r=1116.0, b=495.0)px
+    | Text = '[5 из 6 позиций]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3818 at (l=50.0, t=537.0, r=1116.0, b=562.0)px
+    | ContentDescription = '[Принято 58 из 64 шт.]'
+    |-Node #3823 at (l=50.0, t=667.0, r=1116.0, b=805.0)px
+    | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+    | ContentDescription = '[Поиск по названию или артикулу]'
+    | EditableText = ''
+    | Focused = 'false'
+    | ImeAction = 'Search'
+    | InputText = ''
+    | IsEditable = 'true'
+    | TextSelectionRange = 'TextRange(0, 0)'
+    | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnAutofillText, OnClick, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+    | MergeDescendants = 'true'
+    |  |-Node #3829 at (l=178.0, t=710.0, r=865.0, b=762.0)px
+    |    Text = '[Поиск по названию или артикулу]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3835 at (l=58.0, t=852.0, r=235.0, b=910.0)px
+    | Text = '[Товары]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3837 at (l=851.0, t=860.0, r=1108.0, b=902.0)px
+    | Text = '[Принято / План]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3840 at (l=50.0, t=938.0, r=1116.0, b=1164.0)px, Tag: 'open'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #3847 at (l=216.0, t=999.0, r=756.0, b=1051.0)px
+    |  | Text = '[Лента упаковочная 48 мм]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3849 at (l=216.0, t=1062.0, r=342.0, b=1104.0)px
+    |  | Text = '[UP-048]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3852 at (l=838.0, t=1024.0, r=894.0, b=1078.0)px
+    |  | Text = '[18]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3853 at (l=894.0, t=1029.0, r=928.0, b=1074.0)px
+    |  | Text = '[ / ]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3855 at (l=928.0, t=1025.0, r=980.0, b=1077.0)px
+    |    Text = '[24]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3860 at (l=50.0, t=1167.0, r=1116.0, b=1393.0)px
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #3865 at (l=216.0, t=1228.0, r=550.0, b=1280.0)px
+    |  | Text = '[Короб 400 × 300]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3867 at (l=216.0, t=1291.0, r=342.0, b=1333.0)px
+    |  | Text = '[KR-400]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3870 at (l=838.0, t=1253.0, r=894.0, b=1307.0)px
+    |  | Text = '[12]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3871 at (l=894.0, t=1258.0, r=928.0, b=1303.0)px
+    |  | Text = '[ / ]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3873 at (l=928.0, t=1254.0, r=980.0, b=1306.0)px
+    |    Text = '[12]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3879 at (l=50.0, t=1396.0, r=1116.0, b=1622.0)px
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #3884 at (l=216.0, t=1457.0, r=689.0, b=1509.0)px
+    |  | Text = '[Стрейч-плёнка 500 мм]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3886 at (l=216.0, t=1520.0, r=342.0, b=1562.0)px
+    |  | Text = '[ST-500]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3889 at (l=866.0, t=1482.0, r=894.0, b=1536.0)px
+    |  | Text = '[8]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3890 at (l=894.0, t=1487.0, r=928.0, b=1532.0)px
+    |  | Text = '[ / ]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3892 at (l=928.0, t=1483.0, r=954.0, b=1535.0)px
+    |    Text = '[8]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3898 at (l=50.0, t=1625.0, r=1116.0, b=1851.0)px
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #3903 at (l=216.0, t=1686.0, r=546.0, b=1738.0)px
+    |  | Text = '[Маркер чёрный]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3905 at (l=216.0, t=1749.0, r=342.0, b=1791.0)px
+    |  | Text = '[MK-101]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3908 at (l=838.0, t=1711.0, r=894.0, b=1765.0)px
+    |  | Text = '[10]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3909 at (l=894.0, t=1716.0, r=928.0, b=1761.0)px
+    |  | Text = '[ / ]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3911 at (l=928.0, t=1712.0, r=980.0, b=1764.0)px
+    |    Text = '[10]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3917 at (l=50.0, t=1854.0, r=1116.0, b=2080.0)px
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #3922 at (l=216.0, t=1915.0, r=538.0, b=1967.0)px
+    |  | Text = '[Нож складской]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3924 at (l=216.0, t=1978.0, r=342.0, b=2020.0)px
+    |  | Text = '[NJ-018]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3927 at (l=866.0, t=1940.0, r=894.0, b=1994.0)px
+    |  | Text = '[4]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3928 at (l=894.0, t=1945.0, r=928.0, b=1990.0)px
+    |  | Text = '[ / ]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #3930 at (l=928.0, t=1941.0, r=954.0, b=1993.0)px
+    |    Text = '[4]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #3936 at (l=50.0, t=2083.0, r=1116.0, b=2309.0)px
+      Focused = 'false'
+      Role = 'Button'
+      Actions = [OnClick, RequestFocus]
+      MergeDescendants = 'true'
+       |-Node #3941 at (l=216.0, t=2144.0, r=532.0, b=2196.0)px
+       | Text = '[Пакеты 30 × 40]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #3943 at (l=216.0, t=2207.0, r=342.0, b=2249.0)px
+       | Text = '[PK-304]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #3946 at (l=866.0, t=2169.0, r=894.0, b=2223.0)px
+       | Text = '[6]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #3947 at (l=894.0, t=2174.0, r=928.0, b=2219.0)px
+       | Text = '[ / ]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #3949 at (l=928.0, t=2170.0, r=954.0, b=2222.0)px
+         Text = '[6]'
+         Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

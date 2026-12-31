@@ -1,0 +1,32 @@
+<resources>
+    <string name="moti">Моти</string>
+    <string name="collection">Завтрак выходного дня</string>
+    <string name="pancakes">Ягодные панкейки</string>
+    <string name="duration">25 мин</string>
+    <string name="servings">2 порции</string>
+    <string name="difficulty">Легко</string>
+    <string name="other_ideas">Ещё идеи</string>
+    <string name="toast">Тост с авокадо</string>
+    <string name="toast_duration">10 мин</string>
+    <string name="oatmeal">Грушевая каша</string>
+    <string name="oatmeal_duration">15 мин</string>
+    <string name="ingredients">Ингредиенты</string>
+    <string name="quantity">на 2 порции</string>
+    <string name="flour">Мука</string>
+    <string name="flour_amount">150 г</string>
+    <string name="milk">Молоко</string>
+    <string name="milk_amount">200 мл</string>
+    <string name="egg">Яйцо</string>
+    <string name="egg_amount">1 шт.</string>
+    <string name="berries">Ягоды</string>
+    <string name="berries_amount">80 г</string>
+    <string name="baking_powder">Разрыхлитель</string>
+    <string name="powder_amount">1 ч. л.</string>
+    <string name="method">Как готовить</string>
+    <string name="instructions">Смешайте тесто. Обжарьте панкейки по 2 минуты с каждой стороны и подайте с ягодами.</string>
+    <string name="save_recipe">В избранное</string>
+    <string name="saved_recipe">В избранном</string>
+    <string name="remove_recipe">Убрать из избранного</string>
+    <string name="open_recipe">Открыть рецепт</string>
+    <string name="back_to_collection">Назад к подборке</string>
+</resources>

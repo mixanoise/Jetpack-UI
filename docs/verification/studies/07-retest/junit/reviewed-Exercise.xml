@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.Exercise" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-31T17:54:42" hostname="local" time="18.032">
+  <properties/>
+  <testcase name="cafea" classname="lab.round.Exercise" time="14.529"/>
+  <testcase name="cafeb" classname="lab.round.Exercise" time="1.296"/>
+  <testcase name="washa" classname="lab.round.Exercise" time="1.117"/>
+  <testcase name="washb" classname="lab.round.Exercise" time="1.089"/>
+  <system-out><![CDATA[CHOICE cafea taps=2
+PRICES cafea 6
+EXTRA cafea 3221
+CHOICE cafeb taps=1
+PRICES cafeb 6
+EXTRA cafeb 1165
+CYCLE washa 190 18:45
+CYCLE washa 260 19:10
+CYCLE washa 320 19:40
+EXTRA washa 1012
+CYCLE washb 190 18:45
+CYCLE washb 260 19:10
+CYCLE washb 320 19:40
+EXTRA washb 984
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

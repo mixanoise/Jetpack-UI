@@ -1,0 +1,2292 @@
+{
+  "previewId": "lab.duet.bloombefore.FramesKt.bloomBeforeHome0_bloomBeforeHome0_46bc0911",
+  "methodFQN": "lab.duet.bloombefore.FramesKt.bloomBeforeHome0",
+  "width": 1166,
+  "height": 2393,
+  "densityDpi": 440,
+  "fontScale": 0.9,
+  "uiMode": 0,
+  "deviceId": "Custom",
+  "showSystemUi": false,
+  "isWearDevice": false,
+  "isScreenRound": false,
+  "components": [
+    {
+      "name": "Product",
+      "bounds": {
+        "left": 0,
+        "top": 0,
+        "right": 1166,
+        "bottom": 2393,
+        "width": 1166,
+        "height": 2393
+      },
+      "sourceLocation": {
+        "fileName": "Frames.kt",
+        "lineNumber": 9,
+        "packageHash": 1172728427
+      },
+      "children": [
+        {
+          "name": "Box",
+          "bounds": {
+            "left": 0,
+            "top": 0,
+            "right": 1166,
+            "bottom": 2393,
+            "width": 1166,
+            "height": 2393
+          },
+          "sourceLocation": {
+            "fileName": "Product.kt",
+            "lineNumber": 59,
+            "packageHash": 1172728427
+          },
+          "children": [
+            {
+              "name": "Column",
+              "bounds": {
+                "left": 55,
+                "top": 47,
+                "right": 1111,
+                "bottom": 2196,
+                "width": 1056,
+                "height": 2149
+              },
+              "sourceLocation": {
+                "fileName": "Product.kt",
+                "lineNumber": 63,
+                "packageHash": 1172728427
+              },
+              "children": [
+                {
+                  "name": "Column",
+                  "bounds": {
+                    "left": 55,
+                    "top": 47,
+                    "right": 1111,
+                    "bottom": 2196,
+                    "width": 1056,
+                    "height": 2149
+                  },
+                  "children": [
+                    {
+                      "name": "Row",
+                      "bounds": {
+                        "left": 55,
+                        "top": 47,
+                        "right": 1111,
+                        "bottom": 171,
+                        "width": 1056,
+                        "height": 124
+                      },
+                      "sourceLocation": {
+                        "fileName": "Product.kt",
+                        "lineNumber": 65,
+                        "packageHash": 1172728427
+                      },
+                      "children": [
+                        {
+                          "name": "Row",
+                          "bounds": {
+                            "left": 55,
+                            "top": 47,
+                            "right": 1111,
+                            "bottom": 171,
+                            "width": 1056,
+                            "height": 124
+                          },
+                          "children": [
+                            {
+                              "name": "Logo",
+                              "bounds": {
+                                "left": 55,
+                                "top": 47,
+                                "right": 457,
+                                "bottom": 171,
+                                "width": 402,
+                                "height": 124
+                              },
+                              "sourceLocation": {
+                                "fileName": "Product.kt",
+                                "lineNumber": 66,
+                                "packageHash": 1172728427
+                              },
+                              "children": [
+                                {
+                                  "name": "Row",
+                                  "bounds": {
+                                    "left": 55,
+                                    "top": 47,
+                                    "right": 457,
+                                    "bottom": 171,
+                                    "width": 402,
+                                    "height": 124
+                                  },
+                                  "sourceLocation": {
+                                    "fileName": "Product.kt",
+                                    "lineNumber": 121,
+                                    "packageHash": 1172728427
+                                  },
+                                  "children": [
+                                    {
+                                      "name": "Row",
+                                      "bounds": {
+                                        "left": 55,
+                                        "top": 47,
+                                        "right": 457,
+                                        "bottom": 171,
+                                        "width": 402,
+                                        "height": 124
+                                      },
+                                      "children": [
+                                        {
+                                          "name": "Canvas",
+                                          "bounds": {
+                                            "left": 55,
+                                            "top": 47,
+                                            "right": 190,
+                                            "bottom": 171,
+                                            "width": 135,
+                                            "height": 124
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 122,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "Spacer",
+                                              "bounds": {
+                                                "left": 55,
+                                                "top": 47,
+                                                "right": 190,
+                                                "bottom": 171,
+                                                "width": 135,
+                                                "height": 124
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Canvas.kt",
+                                                "lineNumber": 41,
+                                                "packageHash": 426370892
+                                              },
+                                              "modifiers": {
+                                                "width": "49.0.dp",
+                                                "height": "45.0.dp"
+                                              }
+                                            }
+                                          ],
+                                          "modifiers": {
+                                            "width": "49.0.dp",
+                                            "height": "45.0.dp"
+                                          }
+                                        },
+                                        {
+                                          "name": "Label",
+                                          "bounds": {
+                                            "left": 204,
+                                            "top": 61,
+                                            "right": 457,
+                                            "bottom": 157,
+                                            "width": 253,
+                                            "height": 96
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 124,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "BasicText",
+                                              "bounds": {
+                                                "left": 204,
+                                                "top": 61,
+                                                "right": 457,
+                                                "bottom": 157,
+                                                "width": 253,
+                                                "height": 96
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Product.kt",
+                                                "lineNumber": 112,
+                                                "packageHash": 1172728427
+                                              },
+                                              "semantics": {
+                                                "text": "Моти"
+                                              },
+                                              "parameters": {
+                                                "text": "Моти"
+                                              }
+                                            }
+                                          ],
+                                          "semantics": {
+                                            "text": "Моти"
+                                          }
+                                        }
+                                      ],
+                                      "modifiers": {
+                                        "width": "49.0.dp",
+                                        "height": "45.0.dp"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "name": "Label",
+                              "bounds": {
+                                "left": 756,
+                                "top": 93,
+                                "right": 1111,
+                                "bottom": 126,
+                                "width": 355,
+                                "height": 33
+                              },
+                              "sourceLocation": {
+                                "fileName": "Product.kt",
+                                "lineNumber": 68,
+                                "packageHash": 1172728427
+                              },
+                              "children": [
+                                {
+                                  "name": "BasicText",
+                                  "bounds": {
+                                    "left": 756,
+                                    "top": 93,
+                                    "right": 1111,
+                                    "bottom": 126,
+                                    "width": 355,
+                                    "height": 33
+                                  },
+                                  "sourceLocation": {
+                                    "fileName": "Product.kt",
+                                    "lineNumber": 112,
+                                    "packageHash": 1172728427
+                                  },
+                                  "semantics": {
+                                    "text": "ДОМАШНИЕ РЕЦЕПТЫ"
+                                  },
+                                  "parameters": {
+                                    "text": "ДОМАШНИЕ РЕЦЕПТЫ"
+                                  }
+                                }
+                              ],
+                              "semantics": {
+                                "text": "ДОМАШНИЕ РЕЦЕПТЫ"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "BoxWithConstraints",
+                      "bounds": {
+                        "left": 55,
+                        "top": 218,
+                        "right": 1111,
+                        "bottom": 503,
+                        "width": 1056,
+                        "height": 285
+                      },
+                      "sourceLocation": {
+                        "fileName": "Product.kt",
+                        "lineNumber": 71,
+                        "packageHash": 1172728427
+                      },
+                      "children": [
+                        {
+                          "name": "ReusableContentHost",
+                          "bounds": {
+                            "left": 55,
+                            "top": 218,
+                            "right": 923,
+                            "bottom": 503,
+                            "width": 868,
+                            "height": 285
+                          },
+                          "sourceLocation": {
+                            "fileName": "SubcomposeLayout.kt",
+                            "lineNumber": 523,
+                            "packageHash": 484791389
+                          },
+                          "children": [
+                            {
+                              "name": "Column",
+                              "bounds": {
+                                "left": 55,
+                                "top": 218,
+                                "right": 923,
+                                "bottom": 503,
+                                "width": 868,
+                                "height": 285
+                              },
+                              "sourceLocation": {
+                                "fileName": "Product.kt",
+                                "lineNumber": 73,
+                                "packageHash": 1172728427
+                              },
+                              "children": [
+                                {
+                                  "name": "Column",
+                                  "bounds": {
+                                    "left": 55,
+                                    "top": 218,
+                                    "right": 923,
+                                    "bottom": 503,
+                                    "width": 868,
+                                    "height": 285
+                                  },
+                                  "children": [
+                                    {
+                                      "name": "Row",
+                                      "bounds": {
+                                        "left": 55,
+                                        "top": 218,
+                                        "right": 786,
+                                        "bottom": 367,
+                                        "width": 731,
+                                        "height": 149
+                                      },
+                                      "sourceLocation": {
+                                        "fileName": "Product.kt",
+                                        "lineNumber": 74,
+                                        "packageHash": 1172728427
+                                      },
+                                      "children": [
+                                        {
+                                          "name": "Row",
+                                          "bounds": {
+                                            "left": 55,
+                                            "top": 218,
+                                            "right": 786,
+                                            "bottom": 367,
+                                            "width": 731,
+                                            "height": 149
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "Label",
+                                              "bounds": {
+                                                "left": 55,
+                                                "top": 218,
+                                                "right": 567,
+                                                "bottom": 367,
+                                                "width": 512,
+                                                "height": 149
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Product.kt",
+                                                "lineNumber": 75,
+                                                "packageHash": 1172728427
+                                              },
+                                              "children": [
+                                                {
+                                                  "name": "BasicText",
+                                                  "bounds": {
+                                                    "left": 55,
+                                                    "top": 218,
+                                                    "right": 567,
+                                                    "bottom": 367,
+                                                    "width": 512,
+                                                    "height": 149
+                                                  },
+                                                  "sourceLocation": {
+                                                    "fileName": "Product.kt",
+                                                    "lineNumber": 112,
+                                                    "packageHash": 1172728427
+                                                  },
+                                                  "semantics": {
+                                                    "text": "Завтрак"
+                                                  },
+                                                  "parameters": {
+                                                    "text": "Завтрак"
+                                                  }
+                                                }
+                                              ],
+                                              "semantics": {
+                                                "text": "Завтрак"
+                                              }
+                                            },
+                                            {
+                                              "name": "Canvas",
+                                              "bounds": {
+                                                "left": 595,
+                                                "top": 228,
+                                                "right": 786,
+                                                "bottom": 357,
+                                                "width": 191,
+                                                "height": 129
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Product.kt",
+                                                "lineNumber": 76,
+                                                "packageHash": 1172728427
+                                              },
+                                              "children": [
+                                                {
+                                                  "name": "Spacer",
+                                                  "bounds": {
+                                                    "left": 595,
+                                                    "top": 228,
+                                                    "right": 786,
+                                                    "bottom": 357,
+                                                    "width": 191,
+                                                    "height": 129
+                                                  },
+                                                  "sourceLocation": {
+                                                    "fileName": "Canvas.kt",
+                                                    "lineNumber": 41,
+                                                    "packageHash": 426370892
+                                                  },
+                                                  "modifiers": {
+                                                    "padding": "start=10.0.dp, top=0.0.dp, end=0.0.dp, bottom=0.0.dp",
+                                                    "width": "69.56.dp",
+                                                    "height": "47.0.dp"
+                                                  }
+                                                }
+                                              ],
+                                              "modifiers": {
+                                                "padding": "start=10.0.dp, top=0.0.dp, end=0.0.dp, bottom=0.0.dp",
+                                                "width": "69.56.dp",
+                                                "height": "47.0.dp"
+                                              }
+                                            }
+                                          ],
+                                          "semantics": {
+                                            "text": "Завтрак"
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "name": "Label",
+                                      "bounds": {
+                                        "left": 55,
+                                        "top": 367,
+                                        "right": 923,
+                                        "bottom": 503,
+                                        "width": 868,
+                                        "height": 136
+                                      },
+                                      "sourceLocation": {
+                                        "fileName": "Product.kt",
+                                        "lineNumber": 80,
+                                        "packageHash": 1172728427
+                                      },
+                                      "children": [
+                                        {
+                                          "name": "BasicText",
+                                          "bounds": {
+                                            "left": 55,
+                                            "top": 367,
+                                            "right": 923,
+                                            "bottom": 503,
+                                            "width": 868,
+                                            "height": 136
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 112,
+                                            "packageHash": 1172728427
+                                          },
+                                          "semantics": {
+                                            "text": "выходного дня"
+                                          },
+                                          "parameters": {
+                                            "text": "выходного дня"
+                                          }
+                                        }
+                                      ],
+                                      "semantics": {
+                                        "text": "выходного дня"
+                                      }
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ],
+                      "semantics": {
+                        "heading": "true",
+                        "mergingSemantics": "true"
+                      },
+                      "parameters": {
+                        "contentAlignment": "BiasAlignment(horizontalBias=-1.0, verticalBias=-1.0)",
+                        "propagateMinConstraints": "false"
+                      },
+                      "modifiers": {
+                        "fill": "Horizontal (1.0)"
+                      }
+                    },
+                    {
+                      "name": "Cover",
+                      "bounds": {
+                        "left": 55,
+                        "top": 561,
+                        "right": 1111,
+                        "bottom": 1524,
+                        "width": 1056,
+                        "height": 963
+                      },
+                      "sourceLocation": {
+                        "fileName": "Product.kt",
+                        "lineNumber": 84,
+                        "packageHash": 1172728427
+                      },
+                      "children": [
+                        {
+                          "name": "Column",
+                          "bounds": {
+                            "left": 55,
+                            "top": 561,
+                            "right": 1111,
+                            "bottom": 1524,
+                            "width": 1056,
+                            "height": 963
+                          },
+                          "sourceLocation": {
+                            "fileName": "Product.kt",
+                            "lineNumber": 131,
+                            "packageHash": 1172728427
+                          },
+                          "children": [
+                            {
+                              "name": "Column",
+                              "bounds": {
+                                "left": 55,
+                                "top": 561,
+                                "right": 1111,
+                                "bottom": 1524,
+                                "width": 1056,
+                                "height": 963
+                              },
+                              "children": [
+                                {
+                                  "name": "Box",
+                                  "bounds": {
+                                    "left": 55,
+                                    "top": 561,
+                                    "right": 1111,
+                                    "bottom": 1279,
+                                    "width": 1056,
+                                    "height": 718
+                                  },
+                                  "sourceLocation": {
+                                    "fileName": "Product.kt",
+                                    "lineNumber": 133,
+                                    "packageHash": 1172728427
+                                  },
+                                  "children": [
+                                    {
+                                      "name": "Plate",
+                                      "bounds": {
+                                        "left": 55,
+                                        "top": 561,
+                                        "right": 1111,
+                                        "bottom": 1279,
+                                        "width": 1056,
+                                        "height": 718
+                                      },
+                                      "sourceLocation": {
+                                        "fileName": "Product.kt",
+                                        "lineNumber": 134,
+                                        "packageHash": 1172728427
+                                      },
+                                      "children": [
+                                        {
+                                          "name": "Canvas",
+                                          "bounds": {
+                                            "left": 55,
+                                            "top": 561,
+                                            "right": 1111,
+                                            "bottom": 1279,
+                                            "width": 1056,
+                                            "height": 718
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 430,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "Spacer",
+                                              "bounds": {
+                                                "left": 55,
+                                                "top": 561,
+                                                "right": 1111,
+                                                "bottom": 1279,
+                                                "width": 1056,
+                                                "height": 718
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Canvas.kt",
+                                                "lineNumber": 41,
+                                                "packageHash": 426370892
+                                              },
+                                              "modifiers": {
+                                                "fill": "Horizontal (1.0)",
+                                                "background": "#FFFFD598"
+                                              }
+                                            }
+                                          ],
+                                          "modifiers": {
+                                            "fill": "Horizontal (1.0)",
+                                            "background": "#FFFFD598"
+                                          }
+                                        }
+                                      ],
+                                      "modifiers": {
+                                        "fill": "Horizontal (1.0)",
+                                        "background": "#FFFFD598"
+                                      }
+                                    }
+                                  ],
+                                  "modifiers": {
+                                    "fill": "Horizontal (1.0)",
+                                    "background": "#FFFFD598"
+                                  }
+                                },
+                                {
+                                  "name": "BoxWithConstraints",
+                                  "bounds": {
+                                    "left": 55,
+                                    "top": 1279,
+                                    "right": 1111,
+                                    "bottom": 1524,
+                                    "width": 1056,
+                                    "height": 245
+                                  },
+                                  "sourceLocation": {
+                                    "fileName": "Product.kt",
+                                    "lineNumber": 144,
+                                    "packageHash": 1172728427
+                                  },
+                                  "children": [
+                                    {
+                                      "name": "ReusableContentHost",
+                                      "bounds": {
+                                        "left": 110,
+                                        "top": 1296,
+                                        "right": 1056,
+                                        "bottom": 1461,
+                                        "width": 946,
+                                        "height": 165
+                                      },
+                                      "sourceLocation": {
+                                        "fileName": "SubcomposeLayout.kt",
+                                        "lineNumber": 523,
+                                        "packageHash": 484791389
+                                      },
+                                      "children": [
+                                        {
+                                          "name": "Row",
+                                          "bounds": {
+                                            "left": 110,
+                                            "top": 1296,
+                                            "right": 1056,
+                                            "bottom": 1461,
+                                            "width": 946,
+                                            "height": 165
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 148,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "Row",
+                                              "bounds": {
+                                                "left": 110,
+                                                "top": 1296,
+                                                "right": 1056,
+                                                "bottom": 1461,
+                                                "width": 946,
+                                                "height": 165
+                                              },
+                                              "children": [
+                                                {
+                                                  "name": "Column",
+                                                  "bounds": {
+                                                    "left": 110,
+                                                    "top": 1296,
+                                                    "right": 891,
+                                                    "bottom": 1461,
+                                                    "width": 781,
+                                                    "height": 165
+                                                  },
+                                                  "sourceLocation": {
+                                                    "fileName": "Product.kt",
+                                                    "lineNumber": 150,
+                                                    "packageHash": 1172728427
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "name": "Column",
+                                                      "bounds": {
+                                                        "left": 110,
+                                                        "top": 1296,
+                                                        "right": 891,
+                                                        "bottom": 1461,
+                                                        "width": 781,
+                                                        "height": 165
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "name": "Label",
+                                                          "bounds": {
+                                                            "left": 110,
+                                                            "top": 1296,
+                                                            "right": 813,
+                                                            "bottom": 1383,
+                                                            "width": 703,
+                                                            "height": 87
+                                                          },
+                                                          "sourceLocation": {
+                                                            "fileName": "Product.kt",
+                                                            "lineNumber": 151,
+                                                            "packageHash": 1172728427
+                                                          },
+                                                          "children": [
+                                                            {
+                                                              "name": "BasicText",
+                                                              "bounds": {
+                                                                "left": 110,
+                                                                "top": 1296,
+                                                                "right": 813,
+                                                                "bottom": 1383,
+                                                                "width": 703,
+                                                                "height": 87
+                                                              },
+                                                              "sourceLocation": {
+                                                                "fileName": "Product.kt",
+                                                                "lineNumber": 112,
+                                                                "packageHash": 1172728427
+                                                              },
+                                                              "semantics": {
+                                                                "text": "Ягодные панкейки"
+                                                              },
+                                                              "parameters": {
+                                                                "text": "Ягодные панкейки"
+                                                              }
+                                                            }
+                                                          ],
+                                                          "semantics": {
+                                                            "text": "Ягодные панкейки"
+                                                          }
+                                                        },
+                                                        {
+                                                          "name": "Stats",
+                                                          "bounds": {
+                                                            "left": 110,
+                                                            "top": 1411,
+                                                            "right": 753,
+                                                            "bottom": 1461,
+                                                            "width": 643,
+                                                            "height": 50
+                                                          },
+                                                          "sourceLocation": {
+                                                            "fileName": "Product.kt",
+                                                            "lineNumber": 153,
+                                                            "packageHash": 1172728427
+                                                          },
+                                                          "children": [
+                                                            {
+                                                              "name": "FlowRow",
+                                                              "bounds": {
+                                                                "left": 110,
+                                                                "top": 1411,
+                                                                "right": 753,
+                                                                "bottom": 1461,
+                                                                "width": 643,
+                                                                "height": 50
+                                                              },
+                                                              "sourceLocation": {
+                                                                "fileName": "Product.kt",
+                                                                "lineNumber": 166,
+                                                                "packageHash": 1172728427
+                                                              },
+                                                              "children": [
+                                                                {
+                                                                  "name": "FlowRow",
+                                                                  "bounds": {
+                                                                    "left": 110,
+                                                                    "top": 1411,
+                                                                    "right": 753,
+                                                                    "bottom": 1461,
+                                                                    "width": 643,
+                                                                    "height": 50
+                                                                  },
+                                                                  "children": [
+                                                                    {
+                                                                      "name": "Fact",
+                                                                      "bounds": {
+                                                                        "left": 110,
+                                                                        "top": 1411,
+                                                                        "right": 292,
+                                                                        "bottom": 1461,
+                                                                        "width": 182,
+                                                                        "height": 50
+                                                                      },
+                                                                      "sourceLocation": {
+                                                                        "fileName": "Product.kt",
+                                                                        "lineNumber": 168,
+                                                                        "packageHash": 1172728427
+                                                                      },
+                                                                      "children": [
+                                                                        {
+                                                                          "name": "Row",
+                                                                          "bounds": {
+                                                                            "left": 110,
+                                                                            "top": 1411,
+                                                                            "right": 292,
+                                                                            "bottom": 1461,
+                                                                            "width": 182,
+                                                                            "height": 50
+                                                                          },
+                                                                          "sourceLocation": {
+                                                                            "fileName": "Product.kt",
+                                                                            "lineNumber": 176,
+                                                                            "packageHash": 1172728427
+                                                                          },
+                                                                          "children": [
+                                                                            {
+                                                                              "name": "Row",
+                                                                              "bounds": {
+                                                                                "left": 110,
+                                                                                "top": 1411,
+                                                                                "right": 292,
+                                                                                "bottom": 1461,
+                                                                                "width": 182,
+                                                                                "height": 50
+                                                                              },
+                                                                              "children": [
+                                                                                {
+                                                                                  "name": "Glyph",
+                                                                                  "bounds": {
+                                                                                    "left": 110,
+                                                                                    "top": 1411,
+                                                                                    "right": 160,
+                                                                                    "bottom": 1461,
+                                                                                    "width": 50,
+                                                                                    "height": 50
+                                                                                  },
+                                                                                  "sourceLocation": {
+                                                                                    "fileName": "Product.kt",
+                                                                                    "lineNumber": 177,
+                                                                                    "packageHash": 1172728427
+                                                                                  },
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "name": "Canvas",
+                                                                                      "bounds": {
+                                                                                        "left": 110,
+                                                                                        "top": 1411,
+                                                                                        "right": 160,
+                                                                                        "bottom": 1461,
+                                                                                        "width": 50,
+                                                                                        "height": 50
+                                                                                      },
+                                                                                      "sourceLocation": {
+                                                                                        "fileName": "Product.kt",
+                                                                                        "lineNumber": 266,
+                                                                                        "packageHash": 1172728427
+                                                                                      },
+                                                                                      "children": [
+                                                                                        {
+                                                                                          "name": "Spacer",
+                                                                                          "bounds": {
+                                                                                            "left": 110,
+                                                                                            "top": 1411,
+                                                                                            "right": 160,
+                                                                                            "bottom": 1461,
+                                                                                            "width": 50,
+                                                                                            "height": 50
+                                                                                          },
+                                                                                          "sourceLocation": {
+                                                                                            "fileName": "Canvas.kt",
+                                                                                            "lineNumber": 41,
+                                                                                            "packageHash": 426370892
+                                                                                          },
+                                                                                          "modifiers": {
+                                                                                            "size": "18.0.dp"
+                                                                                          }
+                                                                                        }
+                                                                                      ],
+                                                                                      "modifiers": {
+                                                                                        "size": "18.0.dp"
+                                                                                      }
+                                                                                    }
+                                                                                  ],
+                                                                                  "modifiers": {
+                                                                                    "size": "18.0.dp"
+                                                                                  }
+                                                                                },
+                                                                                {
+                                                                                  "name": "Label",
+                                                                                  "bounds": {
+                                                                                    "left": 171,
+                                                                                    "top": 1415,
+                                                                                    "right": 292,
+                                                                                    "bottom": 1458,
+                                                                                    "width": 121,
+                                                                                    "height": 43
+                                                                                  },
+                                                                                  "sourceLocation": {
+                                                                                    "fileName": "Product.kt",
+                                                                                    "lineNumber": 178,
+                                                                                    "packageHash": 1172728427
+                                                                                  },
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "name": "BasicText",
+                                                                                      "bounds": {
+                                                                                        "left": 171,
+                                                                                        "top": 1415,
+                                                                                        "right": 292,
+                                                                                        "bottom": 1458,
+                                                                                        "width": 121,
+                                                                                        "height": 43
+                                                                                      },
+                                                                                      "sourceLocation": {
+                                                                                        "fileName": "Product.kt",
+                                                                                        "lineNumber": 112,
+                                                                                        "packageHash": 1172728427
+                                                                                      },
+                                                                                      "semantics": {
+                                                                                        "text": "25 мин"
+                                                                                      },
+                                                                                      "parameters": {
+                                                                                        "text": "25 мин"
+                                                                                      }
+                                                                                    }
+                                                                                  ],
+                                                                                  "semantics": {
+                                                                                    "text": "25 мин"
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "modifiers": {
+                                                                                "size": "18.0.dp"
+                                                                              }
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "name": "Fact",
+                                                                      "bounds": {
+                                                                        "left": 333,
+                                                                        "top": 1411,
+                                                                        "right": 551,
+                                                                        "bottom": 1461,
+                                                                        "width": 218,
+                                                                        "height": 50
+                                                                      },
+                                                                      "sourceLocation": {
+                                                                        "fileName": "Product.kt",
+                                                                        "lineNumber": 169,
+                                                                        "packageHash": 1172728427
+                                                                      },
+                                                                      "children": [
+                                                                        {
+                                                                          "name": "Row",
+                                                                          "bounds": {
+                                                                            "left": 333,
+                                                                            "top": 1411,
+                                                                            "right": 551,
+                                                                            "bottom": 1461,
+                                                                            "width": 218,
+                                                                            "height": 50
+                                                                          },
+                                                                          "sourceLocation": {
+                                                                            "fileName": "Product.kt",
+                                                                            "lineNumber": 176,
+                                                                            "packageHash": 1172728427
+                                                                          },
+                                                                          "children": [
+                                                                            {
+                                                                              "name": "Row",
+                                                                              "bounds": {
+                                                                                "left": 333,
+                                                                                "top": 1411,
+                                                                                "right": 551,
+                                                                                "bottom": 1461,
+                                                                                "width": 218,
+                                                                                "height": 50
+                                                                              },
+                                                                              "children": [
+                                                                                {
+                                                                                  "name": "Glyph",
+                                                                                  "bounds": {
+                                                                                    "left": 333,
+                                                                                    "top": 1411,
+                                                                                    "right": 383,
+                                                                                    "bottom": 1461,
+                                                                                    "width": 50,
+                                                                                    "height": 50
+                                                                                  },
+                                                                                  "sourceLocation": {
+                                                                                    "fileName": "Product.kt",
+                                                                                    "lineNumber": 177,
+                                                                                    "packageHash": 1172728427
+                                                                                  },
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "name": "Canvas",
+                                                                                      "bounds": {
+                                                                                        "left": 333,
+                                                                                        "top": 1411,
+                                                                                        "right": 383,
+                                                                                        "bottom": 1461,
+                                                                                        "width": 50,
+                                                                                        "height": 50
+                                                                                      },
+                                                                                      "sourceLocation": {
+                                                                                        "fileName": "Product.kt",
+                                                                                        "lineNumber": 266,
+                                                                                        "packageHash": 1172728427
+                                                                                      },
+                                                                                      "children": [
+                                                                                        {
+                                                                                          "name": "Spacer",
+                                                                                          "bounds": {
+                                                                                            "left": 333,
+                                                                                            "top": 1411,
+                                                                                            "right": 383,
+                                                                                            "bottom": 1461,
+                                                                                            "width": 50,
+                                                                                            "height": 50
+                                                                                          },
+                                                                                          "sourceLocation": {
+                                                                                            "fileName": "Canvas.kt",
+                                                                                            "lineNumber": 41,
+                                                                                            "packageHash": 426370892
+                                                                                          },
+                                                                                          "modifiers": {
+                                                                                            "size": "18.0.dp"
+                                                                                          }
+                                                                                        }
+                                                                                      ],
+                                                                                      "modifiers": {
+                                                                                        "size": "18.0.dp"
+                                                                                      }
+                                                                                    }
+                                                                                  ],
+                                                                                  "modifiers": {
+                                                                                    "size": "18.0.dp"
+                                                                                  }
+                                                                                },
+                                                                                {
+                                                                                  "name": "Label",
+                                                                                  "bounds": {
+                                                                                    "left": 394,
+                                                                                    "top": 1415,
+                                                                                    "right": 551,
+                                                                                    "bottom": 1458,
+                                                                                    "width": 157,
+                                                                                    "height": 43
+                                                                                  },
+                                                                                  "sourceLocation": {
+                                                                                    "fileName": "Product.kt",
+                                                                                    "lineNumber": 178,
+                                                                                    "packageHash": 1172728427
+                                                                                  },
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "name": "BasicText",
+                                                                                      "bounds": {
+                                                                                        "left": 394,
+                                                                                        "top": 1415,
+                                                                                        "right": 551,
+                                                                                        "bottom": 1458,
+                                                                                        "width": 157,
+                                                                                        "height": 43
+                                                                                      },
+                                                                                      "sourceLocation": {
+                                                                                        "fileName": "Product.kt",
+                                                                                        "lineNumber": 112,
+                                                                                        "packageHash": 1172728427
+                                                                                      },
+                                                                                      "semantics": {
+                                                                                        "text": "2 порции"
+                                                                                      },
+                                                                                      "parameters": {
+                                                                                        "text": "2 порции"
+                                                                                      }
+                                                                                    }
+                                                                                  ],
+                                                                                  "semantics": {
+                                                                                    "text": "2 порции"
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "modifiers": {
+                                                                                "size": "18.0.dp"
+                                                                              }
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "name": "Fact",
+                                                                      "bounds": {
+                                                                        "left": 592,
+                                                                        "top": 1411,
+                                                                        "right": 751,
+                                                                        "bottom": 1461,
+                                                                        "width": 159,
+                                                                        "height": 50
+                                                                      },
+                                                                      "sourceLocation": {
+                                                                        "fileName": "Product.kt",
+                                                                        "lineNumber": 170,
+                                                                        "packageHash": 1172728427
+                                                                      },
+                                                                      "children": [
+                                                                        {
+                                                                          "name": "Row",
+                                                                          "bounds": {
+                                                                            "left": 592,
+                                                                            "top": 1411,
+                                                                            "right": 751,
+                                                                            "bottom": 1461,
+                                                                            "width": 159,
+                                                                            "height": 50
+                                                                          },
+                                                                          "sourceLocation": {
+                                                                            "fileName": "Product.kt",
+                                                                            "lineNumber": 176,
+                                                                            "packageHash": 1172728427
+                                                                          },
+                                                                          "children": [
+                                                                            {
+                                                                              "name": "Row",
+                                                                              "bounds": {
+                                                                                "left": 592,
+                                                                                "top": 1411,
+                                                                                "right": 751,
+                                                                                "bottom": 1461,
+                                                                                "width": 159,
+                                                                                "height": 50
+                                                                              },
+                                                                              "children": [
+                                                                                {
+                                                                                  "name": "Glyph",
+                                                                                  "bounds": {
+                                                                                    "left": 592,
+                                                                                    "top": 1411,
+                                                                                    "right": 642,
+                                                                                    "bottom": 1461,
+                                                                                    "width": 50,
+                                                                                    "height": 50
+                                                                                  },
+                                                                                  "sourceLocation": {
+                                                                                    "fileName": "Product.kt",
+                                                                                    "lineNumber": 177,
+                                                                                    "packageHash": 1172728427
+                                                                                  },
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "name": "Canvas",
+                                                                                      "bounds": {
+                                                                                        "left": 592,
+                                                                                        "top": 1411,
+                                                                                        "right": 642,
+                                                                                        "bottom": 1461,
+                                                                                        "width": 50,
+                                                                                        "height": 50
+                                                                                      },
+                                                                                      "sourceLocation": {
+                                                                                        "fileName": "Product.kt",
+                                                                                        "lineNumber": 266,
+                                                                                        "packageHash": 1172728427
+                                                                                      },
+                                                                                      "children": [
+                                                                                        {
+                                                                                          "name": "Spacer",
+                                                                                          "bounds": {
+                                                                                            "left": 592,
+                                                                                            "top": 1411,
+                                                                                            "right": 642,
+                                                                                            "bottom": 1461,
+                                                                                            "width": 50,
+                                                                                            "height": 50
+                                                                                          },
+                                                                                          "sourceLocation": {
+                                                                                            "fileName": "Canvas.kt",
+                                                                                            "lineNumber": 41,
+                                                                                            "packageHash": 426370892
+                                                                                          },
+                                                                                          "modifiers": {
+                                                                                            "size": "18.0.dp"
+                                                                                          }
+                                                                                        }
+                                                                                      ],
+                                                                                      "modifiers": {
+                                                                                        "size": "18.0.dp"
+                                                                                      }
+                                                                                    }
+                                                                                  ],
+                                                                                  "modifiers": {
+                                                                                    "size": "18.0.dp"
+                                                                                  }
+                                                                                },
+                                                                                {
+                                                                                  "name": "Label",
+                                                                                  "bounds": {
+                                                                                    "left": 653,
+                                                                                    "top": 1415,
+                                                                                    "right": 751,
+                                                                                    "bottom": 1458,
+                                                                                    "width": 98,
+                                                                                    "height": 43
+                                                                                  },
+                                                                                  "sourceLocation": {
+                                                                                    "fileName": "Product.kt",
+                                                                                    "lineNumber": 178,
+                                                                                    "packageHash": 1172728427
+                                                                                  },
+                                                                                  "children": [
+                                                                                    {
+                                                                                      "name": "BasicText",
+                                                                                      "bounds": {
+                                                                                        "left": 653,
+                                                                                        "top": 1415,
+                                                                                        "right": 751,
+                                                                                        "bottom": 1458,
+                                                                                        "width": 98,
+                                                                                        "height": 43
+                                                                                      },
+                                                                                      "sourceLocation": {
+                                                                                        "fileName": "Product.kt",
+                                                                                        "lineNumber": 112,
+                                                                                        "packageHash": 1172728427
+                                                                                      },
+                                                                                      "semantics": {
+                                                                                        "text": "легко"
+                                                                                      },
+                                                                                      "parameters": {
+                                                                                        "text": "легко"
+                                                                                      }
+                                                                                    }
+                                                                                  ],
+                                                                                  "semantics": {
+                                                                                    "text": "легко"
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "modifiers": {
+                                                                                "size": "18.0.dp"
+                                                                              }
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ],
+                                                                  "parameters": {
+                                                                    "itemVerticalAlignment": "Vertical(bias=-1.0)",
+                                                                    "maxItemsInEachRow": "2147483647"
+                                                                  }
+                                                                }
+                                                              ],
+                                                              "parameters": {
+                                                                "itemVerticalAlignment": "Vertical(bias=-1.0)",
+                                                                "maxItemsInEachRow": "2147483647"
+                                                              }
+                                                            }
+                                                          ]
+                                                        }
+                                                      ],
+                                                      "modifiers": {
+                                                        "weight": "1.0"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "modifiers": {
+                                                    "weight": "1.0"
+                                                  }
+                                                },
+                                                {
+                                                  "name": "Box",
+                                                  "bounds": {
+                                                    "left": 905,
+                                                    "top": 1303,
+                                                    "right": 1056,
+                                                    "bottom": 1454,
+                                                    "width": 151,
+                                                    "height": 151
+                                                  },
+                                                  "sourceLocation": {
+                                                    "fileName": "Product.kt",
+                                                    "lineNumber": 156,
+                                                    "packageHash": 1172728427
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "name": "Glyph",
+                                                      "bounds": {
+                                                        "left": 939,
+                                                        "top": 1337,
+                                                        "right": 1022,
+                                                        "bottom": 1420,
+                                                        "width": 83,
+                                                        "height": 83
+                                                      },
+                                                      "sourceLocation": {
+                                                        "fileName": "Product.kt",
+                                                        "lineNumber": 157,
+                                                        "packageHash": 1172728427
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "name": "Canvas",
+                                                          "bounds": {
+                                                            "left": 939,
+                                                            "top": 1337,
+                                                            "right": 1022,
+                                                            "bottom": 1420,
+                                                            "width": 83,
+                                                            "height": 83
+                                                          },
+                                                          "sourceLocation": {
+                                                            "fileName": "Product.kt",
+                                                            "lineNumber": 266,
+                                                            "packageHash": 1172728427
+                                                          },
+                                                          "children": [
+                                                            {
+                                                              "name": "Spacer",
+                                                              "bounds": {
+                                                                "left": 939,
+                                                                "top": 1337,
+                                                                "right": 1022,
+                                                                "bottom": 1420,
+                                                                "width": 83,
+                                                                "height": 83
+                                                              },
+                                                              "sourceLocation": {
+                                                                "fileName": "Canvas.kt",
+                                                                "lineNumber": 41,
+                                                                "packageHash": 426370892
+                                                              },
+                                                              "modifiers": {
+                                                                "size": "30.0.dp"
+                                                              }
+                                                            }
+                                                          ],
+                                                          "modifiers": {
+                                                            "size": "30.0.dp"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "modifiers": {
+                                                        "size": "30.0.dp"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "modifiers": {
+                                                    "size": "55.0.dp",
+                                                    "background": "#FFC72F45, shape=RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))"
+                                                  }
+                                                }
+                                              ],
+                                              "modifiers": {
+                                                "padding": "start=20.0.dp, top=6.0.dp, end=20.0.dp, bottom=23.0.dp",
+                                                "weight": "1.0"
+                                              }
+                                            }
+                                          ],
+                                          "modifiers": {
+                                            "padding": "start=20.0.dp, top=6.0.dp, end=20.0.dp, bottom=23.0.dp"
+                                          }
+                                        }
+                                      ],
+                                      "modifiers": {
+                                        "padding": "start=20.0.dp, top=6.0.dp, end=20.0.dp, bottom=23.0.dp"
+                                      }
+                                    }
+                                  ],
+                                  "parameters": {
+                                    "contentAlignment": "BiasAlignment(horizontalBias=-1.0, verticalBias=-1.0)",
+                                    "propagateMinConstraints": "false"
+                                  },
+                                  "modifiers": {
+                                    "fill": "Horizontal (1.0)"
+                                  }
+                                }
+                              ],
+                              "semantics": {
+                                "role": "Button",
+                                "testTag": "open",
+                                "actions": "OnClick",
+                                "mergingSemantics": "true"
+                              },
+                              "modifiers": {
+                                "fill": "Horizontal (1.0)",
+                                "clip": "true",
+                                "background": "#FFFFD598",
+                                "clickable": "enabled=true, role=Button"
+                              }
+                            }
+                          ],
+                          "semantics": {
+                            "role": "Button",
+                            "testTag": "open",
+                            "actions": "OnClick",
+                            "mergingSemantics": "true"
+                          },
+                          "modifiers": {
+                            "fill": "Horizontal (1.0)",
+                            "clip": "true",
+                            "background": "#FFFFD598",
+                            "clickable": "enabled=true, role=Button"
+                          }
+                        }
+                      ],
+                      "semantics": {
+                        "role": "Button",
+                        "testTag": "open",
+                        "actions": "OnClick",
+                        "mergingSemantics": "true"
+                      },
+                      "modifiers": {
+                        "fill": "Horizontal (1.0)",
+                        "clip": "true",
+                        "background": "#FFFFD598",
+                        "clickable": "enabled=true, role=Button"
+                      }
+                    },
+                    {
+                      "name": "Row",
+                      "bounds": {
+                        "left": 55,
+                        "top": 1590,
+                        "right": 498,
+                        "bottom": 1671,
+                        "width": 443,
+                        "height": 81
+                      },
+                      "sourceLocation": {
+                        "fileName": "Product.kt",
+                        "lineNumber": 86,
+                        "packageHash": 1172728427
+                      },
+                      "children": [
+                        {
+                          "name": "Row",
+                          "bounds": {
+                            "left": 55,
+                            "top": 1590,
+                            "right": 498,
+                            "bottom": 1671,
+                            "width": 443,
+                            "height": 81
+                          },
+                          "children": [
+                            {
+                              "name": "Label",
+                              "bounds": {
+                                "left": 55,
+                                "top": 1590,
+                                "right": 388,
+                                "bottom": 1671,
+                                "width": 333,
+                                "height": 81
+                              },
+                              "sourceLocation": {
+                                "fileName": "Product.kt",
+                                "lineNumber": 87,
+                                "packageHash": 1172728427
+                              },
+                              "children": [
+                                {
+                                  "name": "BasicText",
+                                  "bounds": {
+                                    "left": 55,
+                                    "top": 1590,
+                                    "right": 388,
+                                    "bottom": 1671,
+                                    "width": 333,
+                                    "height": 81
+                                  },
+                                  "sourceLocation": {
+                                    "fileName": "Product.kt",
+                                    "lineNumber": 112,
+                                    "packageHash": 1172728427
+                                  },
+                                  "semantics": {
+                                    "text": "Ещё идеи",
+                                    "heading": "true"
+                                  },
+                                  "parameters": {
+                                    "text": "Ещё идеи"
+                                  }
+                                }
+                              ],
+                              "semantics": {
+                                "text": "Ещё идеи",
+                                "heading": "true"
+                              }
+                            },
+                            {
+                              "name": "Canvas",
+                              "bounds": {
+                                "left": 413,
+                                "top": 1595,
+                                "right": 498,
+                                "bottom": 1667,
+                                "width": 85,
+                                "height": 72
+                              },
+                              "sourceLocation": {
+                                "fileName": "Product.kt",
+                                "lineNumber": 89,
+                                "packageHash": 1172728427
+                              },
+                              "children": [
+                                {
+                                  "name": "Spacer",
+                                  "bounds": {
+                                    "left": 413,
+                                    "top": 1595,
+                                    "right": 498,
+                                    "bottom": 1667,
+                                    "width": 85,
+                                    "height": 72
+                                  },
+                                  "sourceLocation": {
+                                    "fileName": "Canvas.kt",
+                                    "lineNumber": 41,
+                                    "packageHash": 426370892
+                                  },
+                                  "modifiers": {
+                                    "padding": "start=9.0.dp, top=0.0.dp, end=0.0.dp, bottom=0.0.dp",
+                                    "width": "31.0.dp",
+                                    "height": "26.0.dp"
+                                  }
+                                }
+                              ],
+                              "modifiers": {
+                                "padding": "start=9.0.dp, top=0.0.dp, end=0.0.dp, bottom=0.0.dp",
+                                "width": "31.0.dp",
+                                "height": "26.0.dp"
+                              }
+                            }
+                          ],
+                          "semantics": {
+                            "text": "Ещё идеи",
+                            "heading": "true"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "name": "Row",
+                      "bounds": {
+                        "left": 55,
+                        "top": 1710,
+                        "right": 1111,
+                        "bottom": 2196,
+                        "width": 1056,
+                        "height": 486
+                      },
+                      "sourceLocation": {
+                        "fileName": "Product.kt",
+                        "lineNumber": 97,
+                        "packageHash": 1172728427
+                      },
+                      "children": [
+                        {
+                          "name": "Row",
+                          "bounds": {
+                            "left": 55,
+                            "top": 1710,
+                            "right": 1111,
+                            "bottom": 2196,
+                            "width": 1056,
+                            "height": 486
+                          },
+                          "children": [
+                            {
+                              "name": "Idea",
+                              "bounds": {
+                                "left": 55,
+                                "top": 1710,
+                                "right": 563,
+                                "bottom": 2195,
+                                "width": 508,
+                                "height": 485
+                              },
+                              "sourceLocation": {
+                                "fileName": "Product.kt",
+                                "lineNumber": 98,
+                                "packageHash": 1172728427
+                              },
+                              "children": [
+                                {
+                                  "name": "Column",
+                                  "bounds": {
+                                    "left": 55,
+                                    "top": 1710,
+                                    "right": 563,
+                                    "bottom": 2195,
+                                    "width": 508,
+                                    "height": 485
+                                  },
+                                  "sourceLocation": {
+                                    "fileName": "Product.kt",
+                                    "lineNumber": 184,
+                                    "packageHash": 1172728427
+                                  },
+                                  "children": [
+                                    {
+                                      "name": "Column",
+                                      "bounds": {
+                                        "left": 55,
+                                        "top": 1710,
+                                        "right": 563,
+                                        "bottom": 2195,
+                                        "width": 508,
+                                        "height": 485
+                                      },
+                                      "children": [
+                                        {
+                                          "name": "Canvas",
+                                          "bounds": {
+                                            "left": 55,
+                                            "top": 1710,
+                                            "right": 563,
+                                            "bottom": 2051,
+                                            "width": 508,
+                                            "height": 341
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 185,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "Spacer",
+                                              "bounds": {
+                                                "left": 55,
+                                                "top": 1710,
+                                                "right": 563,
+                                                "bottom": 2051,
+                                                "width": 508,
+                                                "height": 341
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Canvas.kt",
+                                                "lineNumber": 41,
+                                                "packageHash": 426370892
+                                              },
+                                              "modifiers": {
+                                                "fill": "Horizontal (1.0)",
+                                                "clip": "true",
+                                                "background": "#FFDAEAB9"
+                                              }
+                                            }
+                                          ],
+                                          "modifiers": {
+                                            "fill": "Horizontal (1.0)",
+                                            "clip": "true",
+                                            "background": "#FFDAEAB9"
+                                          }
+                                        },
+                                        {
+                                          "name": "Label",
+                                          "bounds": {
+                                            "left": 55,
+                                            "top": 2079,
+                                            "right": 383,
+                                            "bottom": 2134,
+                                            "width": 328,
+                                            "height": 55
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 192,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "BasicText",
+                                              "bounds": {
+                                                "left": 55,
+                                                "top": 2079,
+                                                "right": 383,
+                                                "bottom": 2134,
+                                                "width": 328,
+                                                "height": 55
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Product.kt",
+                                                "lineNumber": 112,
+                                                "packageHash": 1172728427
+                                              },
+                                              "semantics": {
+                                                "text": "Тост с авокадо"
+                                              },
+                                              "parameters": {
+                                                "text": "Тост с авокадо"
+                                              }
+                                            }
+                                          ],
+                                          "semantics": {
+                                            "text": "Тост с авокадо"
+                                          }
+                                        },
+                                        {
+                                          "name": "Fact",
+                                          "bounds": {
+                                            "left": 55,
+                                            "top": 2145,
+                                            "right": 237,
+                                            "bottom": 2195,
+                                            "width": 182,
+                                            "height": 50
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 194,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "Row",
+                                              "bounds": {
+                                                "left": 55,
+                                                "top": 2145,
+                                                "right": 237,
+                                                "bottom": 2195,
+                                                "width": 182,
+                                                "height": 50
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Product.kt",
+                                                "lineNumber": 176,
+                                                "packageHash": 1172728427
+                                              },
+                                              "children": [
+                                                {
+                                                  "name": "Row",
+                                                  "bounds": {
+                                                    "left": 55,
+                                                    "top": 2145,
+                                                    "right": 237,
+                                                    "bottom": 2195,
+                                                    "width": 182,
+                                                    "height": 50
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "name": "Glyph",
+                                                      "bounds": {
+                                                        "left": 55,
+                                                        "top": 2145,
+                                                        "right": 105,
+                                                        "bottom": 2195,
+                                                        "width": 50,
+                                                        "height": 50
+                                                      },
+                                                      "sourceLocation": {
+                                                        "fileName": "Product.kt",
+                                                        "lineNumber": 177,
+                                                        "packageHash": 1172728427
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "name": "Canvas",
+                                                          "bounds": {
+                                                            "left": 55,
+                                                            "top": 2145,
+                                                            "right": 105,
+                                                            "bottom": 2195,
+                                                            "width": 50,
+                                                            "height": 50
+                                                          },
+                                                          "sourceLocation": {
+                                                            "fileName": "Product.kt",
+                                                            "lineNumber": 266,
+                                                            "packageHash": 1172728427
+                                                          },
+                                                          "children": [
+                                                            {
+                                                              "name": "Spacer",
+                                                              "bounds": {
+                                                                "left": 55,
+                                                                "top": 2145,
+                                                                "right": 105,
+                                                                "bottom": 2195,
+                                                                "width": 50,
+                                                                "height": 50
+                                                              },
+                                                              "sourceLocation": {
+                                                                "fileName": "Canvas.kt",
+                                                                "lineNumber": 41,
+                                                                "packageHash": 426370892
+                                                              },
+                                                              "modifiers": {
+                                                                "size": "18.0.dp"
+                                                              }
+                                                            }
+                                                          ],
+                                                          "modifiers": {
+                                                            "size": "18.0.dp"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "modifiers": {
+                                                        "size": "18.0.dp"
+                                                      }
+                                                    },
+                                                    {
+                                                      "name": "Label",
+                                                      "bounds": {
+                                                        "left": 116,
+                                                        "top": 2149,
+                                                        "right": 237,
+                                                        "bottom": 2192,
+                                                        "width": 121,
+                                                        "height": 43
+                                                      },
+                                                      "sourceLocation": {
+                                                        "fileName": "Product.kt",
+                                                        "lineNumber": 178,
+                                                        "packageHash": 1172728427
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "name": "BasicText",
+                                                          "bounds": {
+                                                            "left": 116,
+                                                            "top": 2149,
+                                                            "right": 237,
+                                                            "bottom": 2192,
+                                                            "width": 121,
+                                                            "height": 43
+                                                          },
+                                                          "sourceLocation": {
+                                                            "fileName": "Product.kt",
+                                                            "lineNumber": 112,
+                                                            "packageHash": 1172728427
+                                                          },
+                                                          "semantics": {
+                                                            "text": "10 мин"
+                                                          },
+                                                          "parameters": {
+                                                            "text": "10 мин"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "semantics": {
+                                                        "text": "10 мин"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "modifiers": {
+                                                    "size": "18.0.dp"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "semantics": {
+                                        "mergingSemantics": "true"
+                                      },
+                                      "modifiers": {
+                                        "weight": "1.0",
+                                        "fill": "Horizontal (1.0)",
+                                        "clip": "true",
+                                        "background": "#FFDAEAB9"
+                                      }
+                                    }
+                                  ],
+                                  "semantics": {
+                                    "mergingSemantics": "true"
+                                  },
+                                  "modifiers": {
+                                    "weight": "1.0"
+                                  }
+                                }
+                              ],
+                              "semantics": {
+                                "mergingSemantics": "true"
+                              },
+                              "modifiers": {
+                                "weight": "1.0"
+                              }
+                            },
+                            {
+                              "name": "Idea",
+                              "bounds": {
+                                "left": 602,
+                                "top": 1710,
+                                "right": 1111,
+                                "bottom": 2196,
+                                "width": 509,
+                                "height": 486
+                              },
+                              "sourceLocation": {
+                                "fileName": "Product.kt",
+                                "lineNumber": 99,
+                                "packageHash": 1172728427
+                              },
+                              "children": [
+                                {
+                                  "name": "Column",
+                                  "bounds": {
+                                    "left": 602,
+                                    "top": 1710,
+                                    "right": 1111,
+                                    "bottom": 2196,
+                                    "width": 509,
+                                    "height": 486
+                                  },
+                                  "sourceLocation": {
+                                    "fileName": "Product.kt",
+                                    "lineNumber": 184,
+                                    "packageHash": 1172728427
+                                  },
+                                  "children": [
+                                    {
+                                      "name": "Column",
+                                      "bounds": {
+                                        "left": 602,
+                                        "top": 1710,
+                                        "right": 1111,
+                                        "bottom": 2196,
+                                        "width": 509,
+                                        "height": 486
+                                      },
+                                      "children": [
+                                        {
+                                          "name": "Canvas",
+                                          "bounds": {
+                                            "left": 602,
+                                            "top": 1710,
+                                            "right": 1111,
+                                            "bottom": 2052,
+                                            "width": 509,
+                                            "height": 342
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 185,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "Spacer",
+                                              "bounds": {
+                                                "left": 602,
+                                                "top": 1710,
+                                                "right": 1111,
+                                                "bottom": 2052,
+                                                "width": 509,
+                                                "height": 342
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Canvas.kt",
+                                                "lineNumber": 41,
+                                                "packageHash": 426370892
+                                              },
+                                              "modifiers": {
+                                                "fill": "Horizontal (1.0)",
+                                                "clip": "true",
+                                                "background": "#FFEADAF3"
+                                              }
+                                            }
+                                          ],
+                                          "modifiers": {
+                                            "fill": "Horizontal (1.0)",
+                                            "clip": "true",
+                                            "background": "#FFEADAF3"
+                                          }
+                                        },
+                                        {
+                                          "name": "Label",
+                                          "bounds": {
+                                            "left": 602,
+                                            "top": 2080,
+                                            "right": 936,
+                                            "bottom": 2135,
+                                            "width": 334,
+                                            "height": 55
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 192,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "BasicText",
+                                              "bounds": {
+                                                "left": 602,
+                                                "top": 2080,
+                                                "right": 936,
+                                                "bottom": 2135,
+                                                "width": 334,
+                                                "height": 55
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Product.kt",
+                                                "lineNumber": 112,
+                                                "packageHash": 1172728427
+                                              },
+                                              "semantics": {
+                                                "text": "Грушевая каша"
+                                              },
+                                              "parameters": {
+                                                "text": "Грушевая каша"
+                                              }
+                                            }
+                                          ],
+                                          "semantics": {
+                                            "text": "Грушевая каша"
+                                          }
+                                        },
+                                        {
+                                          "name": "Fact",
+                                          "bounds": {
+                                            "left": 602,
+                                            "top": 2146,
+                                            "right": 784,
+                                            "bottom": 2196,
+                                            "width": 182,
+                                            "height": 50
+                                          },
+                                          "sourceLocation": {
+                                            "fileName": "Product.kt",
+                                            "lineNumber": 194,
+                                            "packageHash": 1172728427
+                                          },
+                                          "children": [
+                                            {
+                                              "name": "Row",
+                                              "bounds": {
+                                                "left": 602,
+                                                "top": 2146,
+                                                "right": 784,
+                                                "bottom": 2196,
+                                                "width": 182,
+                                                "height": 50
+                                              },
+                                              "sourceLocation": {
+                                                "fileName": "Product.kt",
+                                                "lineNumber": 176,
+                                                "packageHash": 1172728427
+                                              },
+                                              "children": [
+                                                {
+                                                  "name": "Row",
+                                                  "bounds": {
+                                                    "left": 602,
+                                                    "top": 2146,
+                                                    "right": 784,
+                                                    "bottom": 2196,
+                                                    "width": 182,
+                                                    "height": 50
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "name": "Glyph",
+                                                      "bounds": {
+                                                        "left": 602,
+                                                        "top": 2146,
+                                                        "right": 652,
+                                                        "bottom": 2196,
+                                                        "width": 50,
+                                                        "height": 50
+                                                      },
+                                                      "sourceLocation": {
+                                                        "fileName": "Product.kt",
+                                                        "lineNumber": 177,
+                                                        "packageHash": 1172728427
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "name": "Canvas",
+                                                          "bounds": {
+                                                            "left": 602,
+                                                            "top": 2146,
+                                                            "right": 652,
+                                                            "bottom": 2196,
+                                                            "width": 50,
+                                                            "height": 50
+                                                          },
+                                                          "sourceLocation": {
+                                                            "fileName": "Product.kt",
+                                                            "lineNumber": 266,
+                                                            "packageHash": 1172728427
+                                                          },
+                                                          "children": [
+                                                            {
+                                                              "name": "Spacer",
+                                                              "bounds": {
+                                                                "left": 602,
+                                                                "top": 2146,
+                                                                "right": 652,
+                                                                "bottom": 2196,
+                                                                "width": 50,
+                                                                "height": 50
+                                                              },
+                                                              "sourceLocation": {
+                                                                "fileName": "Canvas.kt",
+                                                                "lineNumber": 41,
+                                                                "packageHash": 426370892
+                                                              },
+                                                              "modifiers": {
+                                                                "size": "18.0.dp"
+                                                              }
+                                                            }
+                                                          ],
+                                                          "modifiers": {
+                                                            "size": "18.0.dp"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "modifiers": {
+                                                        "size": "18.0.dp"
+                                                      }
+                                                    },
+                                                    {
+                                                      "name": "Label",
+                                                      "bounds": {
+                                                        "left": 663,
+                                                        "top": 2150,
+                                                        "right": 784,
+                                                        "bottom": 2193,
+                                                        "width": 121,
+                                                        "height": 43
+                                                      },
+                                                      "sourceLocation": {
+                                                        "fileName": "Product.kt",
+                                                        "lineNumber": 178,
+                                                        "packageHash": 1172728427
+                                                      },
+                                                      "children": [
+                                                        {
+                                                          "name": "BasicText",
+                                                          "bounds": {
+                                                            "left": 663,
+                                                            "top": 2150,
+                                                            "right": 784,
+                                                            "bottom": 2193,
+                                                            "width": 121,
+                                                            "height": 43
+                                                          },
+                                                          "sourceLocation": {
+                                                            "fileName": "Product.kt",
+                                                            "lineNumber": 112,
+                                                            "packageHash": 1172728427
+                                                          },
+                                                          "semantics": {
+                                                            "text": "15 мин"
+                                                          },
+                                                          "parameters": {
+                                                            "text": "15 мин"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "semantics": {
+                                                        "text": "15 мин"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "modifiers": {
+                                                    "size": "18.0.dp"
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ],
+                                      "semantics": {
+                                        "mergingSemantics": "true"
+                                      },
+                                      "modifiers": {
+                                        "weight": "1.0",
+                                        "fill": "Horizontal (1.0)",
+                                        "clip": "true",
+                                        "background": "#FFEADAF3"
+                                      }
+                                    }
+                                  ],
+                                  "semantics": {
+                                    "mergingSemantics": "true"
+                                  },
+                                  "modifiers": {
+                                    "weight": "1.0"
+                                  }
+                                }
+                              ],
+                              "semantics": {
+                                "mergingSemantics": "true"
+                              },
+                              "modifiers": {
+                                "weight": "1.0"
+                              }
+                            }
+                          ],
+                          "semantics": {
+                            "mergingSemantics": "true"
+                          },
+                          "modifiers": {
+                            "weight": "1.0"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "semantics": {
+                    "actions": "ScrollBy"
+                  },
+                  "modifiers": {
+                    "fill": "Horizontal (1.0)",
+                    "clip": "true",
+                    "scroll": "true",
+                    "padding": "start=0.0.dp, top=17.0.dp, end=0.0.dp, bottom=26.0.dp"
+                  }
+                }
+              ],
+              "semantics": {
+                "actions": "ScrollBy"
+              },
+              "modifiers": {
+                "fill": "Horizontal (1.0)",
+                "clip": "true",
+                "scroll": "true",
+                "padding": "start=0.0.dp, top=17.0.dp, end=0.0.dp, bottom=26.0.dp"
+              }
+            }
+          ],
+          "modifiers": {
+            "fill": "Both (1.0)",
+            "background": "#FFFFF9ED"
+          }
+        }
+      ],
+      "modifiers": {
+        "fill": "Both (1.0)",
+        "background": "#FFFFF9ED"
+      }
+    }
+  ]
+}

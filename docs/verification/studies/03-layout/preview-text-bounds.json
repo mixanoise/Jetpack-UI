@@ -1,0 +1,318 @@
+{
+  "frames/lab/round/railb/FramesKt/railBHome0_railBHome0_925a8214_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 15,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/railb/FramesKt/railBHome1_railBHome1_a31f71a1_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 15,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/railb/FramesKt/railBDetail0_railBDetail0_8c64e4f3_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 25,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/railb/FramesKt/railBDetail1_railBDetail1_c212e357_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 25,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/sproutb/FramesKt/sproutBHome0_sproutBHome0_7f58b1c1_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 10,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/sproutb/FramesKt/sproutBHome1_sproutBHome1_a24e80e8_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 10,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/sproutb/FramesKt/sproutBDetail0_sproutBDetail0_6adb662d_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 16,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/sproutb/FramesKt/sproutBDetail1_sproutBDetail1_fa3f9d45_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 16,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/cruxb/FramesKt/cruxBHome0_cruxBHome0_06d5ae35_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 19,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/cruxb/FramesKt/cruxBHome1_cruxBHome1_d19ea6d4_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 19,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/cruxb/FramesKt/cruxBDetail0_cruxBDetail0_1d74af1c_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 19,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/cruxb/FramesKt/cruxBDetail1_cruxBDetail1_70b26ab7_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 19,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/stageb/FramesKt/stageBHome0_stageBHome0_3ebb83c6_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 12,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/stageb/FramesKt/stageBHome1_stageBHome1_8cf840c8_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 12,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/stageb/FramesKt/stageBDetail0_stageBDetail0_6e253393_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 17,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/stageb/FramesKt/stageBDetail1_stageBDetail1_ce1175a3_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 18,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/ledgerb/FramesKt/ledgerBHome0_ledgerBHome0_88f0cf86_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 18,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/ledgerb/FramesKt/ledgerBHome1_ledgerBHome1_0150fe41_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 18,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/ledgerb/FramesKt/ledgerBDetail0_ledgerBDetail0_5118de71_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 16,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/ledgerb/FramesKt/ledgerBDetail1_ledgerBDetail1_56634968_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 16,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/tidea/FramesKt/tideAHome0_tideAHome0_14302b3d_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 21,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/tidea/FramesKt/tideAHome1_tideAHome1_a21cf308_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 21,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/tidea/FramesKt/tideADetail0_tideADetail0_220bc835_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 16,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/tidea/FramesKt/tideADetail1_tideADetail1_2f9fea32_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 16,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/tideb/FramesKt/tideBHome0_tideBHome0_d510714e_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 19,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/tideb/FramesKt/tideBHome1_tideBHome1_e19f9f1f_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 19,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/tideb/FramesKt/tideBDetail0_tideBDetail0_41a37970_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 11,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "frames/lab/round/tideb/FramesKt/tideBDetail1_tideBDetail1_9e53ec5b_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 11,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "first/stageb/FramesKt/stageBDetail0_stageBDetail0_6e253393_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 17,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "first/stageb/FramesKt/stageBDetail1_stageBDetail1_ce1175a3_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 18,
+    "outsideOrEmpty": [],
+    "review": "IN_BOUNDS"
+  },
+  "first/stageb/FramesKt/stageBHome0_stageBHome0_3ebb83c6_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 11,
+    "outsideOrEmpty": [
+      {
+        "bounds": [
+          141,
+          2329,
+          317,
+          2410
+        ],
+        "source": {
+          "fileName": "Product.kt",
+          "lineNumber": 57,
+          "packageHash": 1082225595
+        }
+      }
+    ],
+    "review": "CHECK"
+  },
+  "first/stageb/FramesKt/stageBHome1_stageBHome1_8cf840c8_0.json": {
+    "viewport": [
+      1166,
+      2393
+    ],
+    "textRegions": 11,
+    "outsideOrEmpty": [
+      {
+        "bounds": [
+          141,
+          2329,
+          317,
+          2410
+        ],
+        "source": {
+          "fileName": "Product.kt",
+          "lineNumber": 57,
+          "packageHash": 1082225595
+        }
+      }
+    ],
+    "review": "CHECK"
+  }
+}

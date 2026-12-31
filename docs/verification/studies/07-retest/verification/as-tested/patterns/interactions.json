@@ -1,0 +1,442 @@
+[
+  {
+    "id": "INT-001",
+    "title": "Optimistic completion",
+    "tags": [
+      "productivity",
+      "state"
+    ],
+    "recipe": "Apply pending change, reconcile server result; state owner",
+    "avoid": "Silent rollback",
+    "verify": "Failure restores prior state and explains"
+  },
+  {
+    "id": "INT-002",
+    "title": "Undo deletion",
+    "tags": [
+      "list",
+      "recovery"
+    ],
+    "recipe": "Tombstone by ID, bounded undo, commit after deadline",
+    "avoid": "Fake undo after commit",
+    "verify": "Undo restores item position"
+  },
+  {
+    "id": "INT-003",
+    "title": "Confirm irreversible action",
+    "tags": [
+      "modal",
+      "recovery"
+    ],
+    "recipe": "State-owned review + Dialog",
+    "avoid": "Dismiss executes action",
+    "verify": "Cancel has no side effect"
+  },
+  {
+    "id": "INT-004",
+    "title": "Autosave draft",
+    "tags": [
+      "form",
+      "state"
+    ],
+    "recipe": "Debounce edits outside composition; show status",
+    "avoid": "Save on every recomposition",
+    "verify": "Draft and cursor survive recreation"
+  },
+  {
+    "id": "INT-005",
+    "title": "Explicit save",
+    "tags": [
+      "form",
+      "state"
+    ],
+    "recipe": "Track dirty fields and submit snapshot",
+    "avoid": "Save label with no change",
+    "verify": "Failed save preserves input"
+  },
+  {
+    "id": "INT-006",
+    "title": "Discard edits",
+    "tags": [
+      "form",
+      "recovery"
+    ],
+    "recipe": "Intercept leaving dirty state and ask",
+    "avoid": "Prompt for unchanged form",
+    "verify": "Keep editing retains draft"
+  },
+  {
+    "id": "INT-007",
+    "title": "Inline edit",
+    "tags": [
+      "list",
+      "form"
+    ],
+    "recipe": "Switch row to BasicTextField, commit/cancel",
+    "avoid": "Focus loss commits unexpectedly",
+    "verify": "Escape/cancel restores value"
+  },
+  {
+    "id": "INT-008",
+    "title": "Multi-select",
+    "tags": [
+      "list",
+      "selection"
+    ],
+    "recipe": "Stable ID set, selection count, bulk actions",
+    "avoid": "Index-based selection",
+    "verify": "Selection survives sorting"
+  },
+  {
+    "id": "INT-009",
+    "title": "Select all filtered",
+    "tags": [
+      "list",
+      "selection"
+    ],
+    "recipe": "Scope selection to visible result IDs",
+    "avoid": "All hidden records selected silently",
+    "verify": "Scope shown before bulk action"
+  },
+  {
+    "id": "INT-010",
+    "title": "Reorder list",
+    "tags": [
+      "list",
+      "gesture"
+    ],
+    "recipe": "Stable keys, move intents, accessible move controls",
+    "avoid": "Drag only",
+    "verify": "Move preserves selected ID"
+  },
+  {
+    "id": "INT-011",
+    "title": "Swipe reveal",
+    "tags": [
+      "list",
+      "gesture"
+    ],
+    "recipe": "Reveal secondary actions, settle or cancel",
+    "avoid": "Immediate destructive swipe",
+    "verify": "Cancel restores row"
+  },
+  {
+    "id": "INT-012",
+    "title": "Pull to refresh",
+    "tags": [
+      "list",
+      "loading"
+    ],
+    "recipe": "Gesture or refresh control calls single gated request",
+    "avoid": "Parallel requests",
+    "verify": "Content stays while refresh"
+  },
+  {
+    "id": "INT-013",
+    "title": "Infinite scroll",
+    "tags": [
+      "list",
+      "loading"
+    ],
+    "recipe": "Threshold by stable index, state-owned load gate",
+    "avoid": "Repeated load at last item",
+    "verify": "Error has retry"
+  },
+  {
+    "id": "INT-014",
+    "title": "Manual pagination",
+    "tags": [
+      "list",
+      "data-first"
+    ],
+    "recipe": "Explicit page controls, preserve query",
+    "avoid": "Losing filters",
+    "verify": "Back restores page"
+  },
+  {
+    "id": "INT-015",
+    "title": "Search debounce",
+    "tags": [
+      "search",
+      "state"
+    ],
+    "recipe": "Delay query effect, cancel obsolete results",
+    "avoid": "Old response overwrites newer query",
+    "verify": "Latest query wins"
+  },
+  {
+    "id": "INT-016",
+    "title": "Search submit",
+    "tags": [
+      "search",
+      "utility-first"
+    ],
+    "recipe": "Commit query on IME action or button",
+    "avoid": "Submit navigates with stale input",
+    "verify": "Keyboard and button equivalent"
+  },
+  {
+    "id": "INT-017",
+    "title": "Filter apply",
+    "tags": [
+      "search",
+      "selection"
+    ],
+    "recipe": "Separate staged and committed facets",
+    "avoid": "Cancel changes live results",
+    "verify": "Reset/apply semantics clear"
+  },
+  {
+    "id": "INT-018",
+    "title": "Live filter",
+    "tags": [
+      "search",
+      "selection"
+    ],
+    "recipe": "Update results on facet change; retain focus",
+    "avoid": "Scroll jumps each click",
+    "verify": "Result count announced sensibly"
+  },
+  {
+    "id": "INT-019",
+    "title": "Sort selection",
+    "tags": [
+      "search",
+      "selection"
+    ],
+    "recipe": "Choose order, retain item identity",
+    "avoid": "Resetting unrelated filters",
+    "verify": "Stable ordering on ties"
+  },
+  {
+    "id": "INT-020",
+    "title": "Dependent form",
+    "tags": [
+      "form",
+      "validation"
+    ],
+    "recipe": "Show dependent fields and explain conditions",
+    "avoid": "Hidden invalid value blocks submit",
+    "verify": "Hidden field excluded when appropriate"
+  },
+  {
+    "id": "INT-021",
+    "title": "Field validation",
+    "tags": [
+      "form",
+      "recovery"
+    ],
+    "recipe": "Validate at meaningful time, associate error",
+    "avoid": "Errors on untouched fields",
+    "verify": "Correction clears error"
+  },
+  {
+    "id": "INT-022",
+    "title": "Async validation",
+    "tags": [
+      "form",
+      "loading"
+    ],
+    "recipe": "Cancel stale validation; status and retry",
+    "avoid": "Response applies to new value",
+    "verify": "Only current field result accepted"
+  },
+  {
+    "id": "INT-023",
+    "title": "Submission gate",
+    "tags": [
+      "form",
+      "loading"
+    ],
+    "recipe": "State-owner in-flight guard and action state",
+    "avoid": "Visual disabled alone",
+    "verify": "Rapid taps do not duplicate"
+  },
+  {
+    "id": "INT-024",
+    "title": "Retry operation",
+    "tags": [
+      "recovery",
+      "loading"
+    ],
+    "recipe": "Repeat same safe request, keep context",
+    "avoid": "Retry duplicates side effect",
+    "verify": "Idempotency or confirmation used"
+  },
+  {
+    "id": "INT-025",
+    "title": "Offline queue",
+    "tags": [
+      "recovery",
+      "state"
+    ],
+    "recipe": "Mark pending writes, reconcile when connected",
+    "avoid": "Pretending sync succeeded",
+    "verify": "Queue survives configured persistence"
+  },
+  {
+    "id": "INT-026",
+    "title": "Conflict resolution",
+    "tags": [
+      "recovery",
+      "state"
+    ],
+    "recipe": "Present versions, explicit choice, keep copy",
+    "avoid": "Last writer silently discards",
+    "verify": "Choice applies intended version"
+  },
+  {
+    "id": "INT-027",
+    "title": "Permission request",
+    "tags": [
+      "permission",
+      "recovery"
+    ],
+    "recipe": "Explain why, request only when needed, denial path",
+    "avoid": "Repeated prompts",
+    "verify": "Denial usable"
+  },
+  {
+    "id": "INT-028",
+    "title": "Photo attachment",
+    "tags": [
+      "media",
+      "form"
+    ],
+    "recipe": "Picker result, preview and remove before upload",
+    "avoid": "Assuming permission",
+    "verify": "Cancel leaves draft"
+  },
+  {
+    "id": "INT-029",
+    "title": "Clipboard copy",
+    "tags": [
+      "utility",
+      "interaction"
+    ],
+    "recipe": "Copy selected value, transient feedback",
+    "avoid": "Copy secret automatically",
+    "verify": "User intent respected"
+  },
+  {
+    "id": "INT-030",
+    "title": "Share content",
+    "tags": [
+      "utility",
+      "interaction"
+    ],
+    "recipe": "System share intent for allowed data",
+    "avoid": "Silent upload",
+    "verify": "Cancel no mutation"
+  },
+  {
+    "id": "INT-031",
+    "title": "Keyboard next",
+    "tags": [
+      "form",
+      "accessibility"
+    ],
+    "recipe": "IME action moves to logical next input",
+    "avoid": "Unexpected submit",
+    "verify": "Focus order correct"
+  },
+  {
+    "id": "INT-032",
+    "title": "Keyboard submit",
+    "tags": [
+      "form",
+      "accessibility"
+    ],
+    "recipe": "IME Done calls same validated action",
+    "avoid": "Bypassing validation",
+    "verify": "Invalid data not submitted"
+  },
+  {
+    "id": "INT-033",
+    "title": "Focus restore",
+    "tags": [
+      "modal",
+      "accessibility"
+    ],
+    "recipe": "Return focus to invoking control on dismissal",
+    "avoid": "Focus lost to background",
+    "verify": "Keyboard resumes at trigger"
+  },
+  {
+    "id": "INT-034",
+    "title": "Back from modal",
+    "tags": [
+      "modal",
+      "navigation"
+    ],
+    "recipe": "Handle topmost layer first",
+    "avoid": "Back exits whole screen",
+    "verify": "Dialog closes before route"
+  },
+  {
+    "id": "INT-035",
+    "title": "Scroll restoration",
+    "tags": [
+      "list",
+      "navigation"
+    ],
+    "recipe": "Save keyed position with selected context",
+    "avoid": "Always scroll to top",
+    "verify": "Back returns reading position"
+  },
+  {
+    "id": "INT-036",
+    "title": "Zoom and pan",
+    "tags": [
+      "media",
+      "gesture"
+    ],
+    "recipe": "Transformable viewport with explicit zoom controls",
+    "avoid": "Pinch required",
+    "verify": "Reset works with keyboard"
+  },
+  {
+    "id": "INT-037",
+    "title": "Drag cancellation",
+    "tags": [
+      "gesture",
+      "state"
+    ],
+    "recipe": "Revert transient offset on cancellation",
+    "avoid": "Commit canceled gesture",
+    "verify": "Original state retained"
+  },
+  {
+    "id": "INT-038",
+    "title": "Long press alternative",
+    "tags": [
+      "interaction",
+      "accessibility"
+    ],
+    "recipe": "Expose explicit context action alongside gesture",
+    "avoid": "Gesture only",
+    "verify": "All actions keyboard reachable"
+  },
+  {
+    "id": "INT-039",
+    "title": "Timed feedback",
+    "tags": [
+      "feedback",
+      "state"
+    ],
+    "recipe": "Separate transient message from persistent state",
+    "avoid": "Critical error disappears",
+    "verify": "Persistent recovery remains"
+  },
+  {
+    "id": "INT-040",
+    "title": "Session recovery",
+    "tags": [
+      "auth",
+      "recovery"
+    ],
+    "recipe": "Preserve permitted local draft, reauthenticate",
+    "avoid": "Silent loss or storing secret",
+    "verify": "Only safe context restored"
+  }
+]

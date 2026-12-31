@@ -1,0 +1,91 @@
+Printing with useUnmergedTree = 'true'
+Node #5713 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #5815 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+   IsTraversalGroup = 'true'
+   VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+   Actions = [ScrollBy, ScrollByOffset]
+    |-Node #5818 at (l=61.0, t=72.0, r=388.0, b=210.0)px, Tag: 'back'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #5821 at (l=158.0, t=114.0, r=355.0, b=168.0)px
+    |    Text = '[Гостиная]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5823 at (l=825.0, t=117.0, r=1066.0, b=165.0)px
+    | LiveRegion = 'Polite'
+    |  |-Node #5826 at (l=869.0, t=117.0, r=1066.0, b=165.0)px
+    |    Text = '[Включено]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5828 at (l=61.0, t=298.0, r=583.0, b=410.0)px
+    | Text = '[Над столом]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5830 at (l=61.0, t=421.0, r=559.0, b=475.0)px
+    | Text = '[Подвесной светильник]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5837 at (l=210.0, t=679.0, r=398.0, b=737.0)px
+    | Text = '[Яркость]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5840 at (l=119.0, t=802.0, r=257.0, b=940.0)px
+    | ContentDescription = '[Уменьшить яркость]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #5843 at (l=468.0, t=807.0, r=698.0, b=936.0)px
+    | Text = '[70 %]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5845 at (l=909.0, t=802.0, r=1047.0, b=940.0)px
+    | ContentDescription = '[Увеличить яркость]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #5848 at (l=119.0, t=1001.0, r=1047.0, b=1163.0)px
+    | ContentDescription = '[Яркость]'
+    | ProgressBarRangeInfo = 'ProgressBarRangeInfo(current=70.0, range=1.0..100.0, steps=98)'
+    | StateDescription = '70 %'
+    | Actions = [SetProgress]
+    |-Node #5851 at (l=119.0, t=1177.0, r=178.0, b=1222.0)px
+    | Text = '[1 %]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5853 at (l=947.0, t=1177.0, r=1047.0, b=1222.0)px
+    | Text = '[100 %]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5859 at (l=210.0, t=1401.0, r=650.0, b=1459.0)px
+    | Text = '[Температура света]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5862 at (l=119.0, t=1524.0, r=257.0, b=1662.0)px
+    | ContentDescription = '[Уменьшить температуру света]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #5865 at (l=411.0, t=1529.0, r=754.0, b=1658.0)px
+    | Text = '[3000 К]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5867 at (l=909.0, t=1524.0, r=1047.0, b=1662.0)px
+    | ContentDescription = '[Увеличить температуру света]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #5870 at (l=119.0, t=1723.0, r=1047.0, b=1885.0)px
+    | ContentDescription = '[Температура света]'
+    | ProgressBarRangeInfo = 'ProgressBarRangeInfo(current=3000.0, range=2000.0..6500.0, steps=44)'
+    | StateDescription = '3000 К'
+    | Actions = [SetProgress]
+    |-Node #5873 at (l=119.0, t=1899.0, r=397.0, b=1944.0)px
+    | Text = '[Тёплый · 2000 К]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5875 at (l=722.0, t=1899.0, r=1047.0, b=1944.0)px
+    | Text = '[6500 К · Холодный]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5878 at (l=61.0, t=2134.0, r=1105.0, b=2321.0)px, Tag: 'action'
+      Focused = 'false'
+      Role = 'Button'
+      Actions = [OnClick, RequestFocus]
+      MergeDescendants = 'true'
+       |-Node #5881 at (l=488.0, t=2197.0, r=776.0, b=2258.0)px
+         Text = '[Выключить]'
+         Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

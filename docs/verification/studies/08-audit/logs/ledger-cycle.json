@@ -1,0 +1,113 @@
+{
+  "version": "1.1",
+  "task_id": "preview-audit-cycle",
+  "scope": "audit",
+  "execution_mode": "native",
+  "review_snapshot": "e2a8a0adf2d9425bacfd9ef35b113058a6e6fb669f78b15f48996cd9a0055f53",
+  "dna_fingerprint": null,
+  "required_gates": [
+    "scope",
+    "visual",
+    "accessibility"
+  ],
+  "reports": [
+    {
+      "role": "orchestrator",
+      "actor": "parent",
+      "task_id": "preview-audit-cycle",
+      "snapshot": "e2a8a0adf2d9425bacfd9ef35b113058a6e6fb669f78b15f48996cd9a0055f53",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Physical device accessibility, user research and release are outside this ledger."
+      ],
+      "gates": [
+        {
+          "id": "scope",
+          "status": "PASS",
+          "evidence": [
+            "Two preview sizes, four states, Kotlin and semantic trees. Review covers the captured product flow."
+          ]
+        }
+      ]
+    },
+    {
+      "role": "visual-critic",
+      "actor": "/root/cycle_critic",
+      "task_id": "preview-audit-cycle",
+      "snapshot": "e2a8a0adf2d9425bacfd9ef35b113058a6e6fb669f78b15f48996cd9a0055f53",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Strongest program selection. Earlier version preferred overall. Make reservation more prominent, separate cancellation from booking."
+      ],
+      "gates": [
+        {
+          "id": "visual",
+          "status": "PASS",
+          "evidence": [
+            "blind review inputs 45db5604d7d3d565",
+            "review/cycle/regularHome0.png",
+            "review/cycle/regularDetail0.png",
+            "review/cycle/regularDetail1.png",
+            "review/cycle/regularHome1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "accessibility-expert",
+      "actor": "/root/cycle_access",
+      "task_id": "preview-audit-cycle",
+      "snapshot": "e2a8a0adf2d9425bacfd9ef35b113058a6e6fb669f78b15f48996cd9a0055f53",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Expose service status on direct row focus. Physical device accessibility not inspected."
+      ],
+      "gates": [
+        {
+          "id": "accessibility",
+          "status": "PASS",
+          "evidence": [
+            "review inputs 67b45303169cef61",
+            "review/cycle/Product.kt",
+            "review/cycle/compactDetail0.txt",
+            "review/cycle/compactHome1.txt"
+          ]
+        }
+      ]
+    }
+  ],
+  "final_gates": [
+    {
+      "id": "scope",
+      "status": "PASS",
+      "evidence": [
+        "Two preview sizes, four states, Kotlin and semantic trees. Review covers the captured product flow."
+      ]
+    },
+    {
+      "id": "visual",
+      "status": "PASS",
+      "evidence": [
+        "blind review inputs 45db5604d7d3d565",
+        "review/cycle/regularHome0.png",
+        "review/cycle/regularDetail0.png",
+        "review/cycle/regularDetail1.png",
+        "review/cycle/regularHome1.png"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "PASS",
+      "evidence": [
+        "review inputs 67b45303169cef61",
+        "review/cycle/Product.kt",
+        "review/cycle/compactDetail0.txt",
+        "review/cycle/compactHome1.txt"
+      ]
+    }
+  ],
+  "blockers": []
+}

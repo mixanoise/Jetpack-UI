@@ -1,0 +1,119 @@
+Printing with useUnmergedTree = 'true'
+Node #718 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #850 at (l=0.0, t=0.0, r=1166.0, b=2035.0)px
+ | IsTraversalGroup = 'true'
+ | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ | Actions = [ScrollBy, ScrollByOffset]
+ |  |-Node #853 at (l=55.0, t=72.0, r=384.0, b=207.0)px
+ |  | Text = '[Зерно]'
+ |  | [Heading]
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #857 at (l=854.0, t=87.0, r=1111.0, b=139.0)px
+ |  | Text = '[Большая, 12]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #859 at (l=584.0, t=145.0, r=1111.0, b=193.0)px
+ |  | Text = '[Самовывоз через 10 минут]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #863 at (l=55.0, t=268.0, r=759.0, b=417.0)px
+ |  | HorizontalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ |  | IsTraversalGroup = 'true'
+ |  | [SelectableGroup]
+ |  | Actions = [ScrollBy, ScrollByOffset]
+ |  |  |-Node #864 at (l=55.0, t=268.0, r=187.0, b=417.0)px, Tag: 'all'
+ |  |  | Focused = 'false'
+ |  |  | Role = 'Tab'
+ |  |  | Selected = 'true'
+ |  |  | Actions = [OnClick, RequestFocus]
+ |  |  | MergeDescendants = 'true'
+ |  |  |  |-Node #865 at (l=82.0, t=312.0, r=160.0, b=366.0)px
+ |  |  |    Text = '[Все]'
+ |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #866 at (l=275.0, t=268.0, r=450.0, b=417.0)px, Tag: 'hot'
+ |  |  | Focused = 'false'
+ |  |  | Role = 'Tab'
+ |  |  | Selected = 'false'
+ |  |  | Actions = [OnClick, RequestFocus]
+ |  |  | MergeDescendants = 'true'
+ |  |  |  |-Node #867 at (l=275.0, t=312.0, r=450.0, b=366.0)px
+ |  |  |    Text = '[Горячие]'
+ |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #868 at (l=538.0, t=268.0, r=759.0, b=417.0)px, Tag: 'cold'
+ |  |    Focused = 'false'
+ |  |    Role = 'Tab'
+ |  |    Selected = 'false'
+ |  |    Actions = [OnClick, RequestFocus]
+ |  |    MergeDescendants = 'true'
+ |  |     |-Node #869 at (l=538.0, t=312.0, r=759.0, b=366.0)px
+ |  |       Text = '[Холодные]'
+ |  |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #873 at (l=55.0, t=483.0, r=561.0, b=1152.0)px, Tag: 'open'
+ |  | Focused = 'false'
+ |  | Role = 'Button'
+ |  | Actions = [OnClick, RequestFocus]
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #878 at (l=157.0, t=522.0, r=324.0, b=564.0)px
+ |  |  | Text = '[В корзине]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #882 at (l=55.0, t=1019.0, r=486.0, b=1087.0)px
+ |  |  | Text = '[Капучино]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #885 at (l=55.0, t=1098.0, r=379.0, b=1152.0)px
+ |  |    Text = '[260 ₽ за чашку]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #886 at (l=605.0, t=483.0, r=1111.0, b=1152.0)px
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #892 at (l=605.0, t=1019.0, r=1111.0, b=1087.0)px
+ |  |  | Text = '[Латте]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #894 at (l=605.0, t=1098.0, r=725.0, b=1152.0)px
+ |  |    Text = '[280 ₽]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #896 at (l=55.0, t=1229.0, r=561.0, b=1898.0)px
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #902 at (l=55.0, t=1765.0, r=561.0, b=1833.0)px
+ |  |  | Text = '[Американо]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #904 at (l=55.0, t=1844.0, r=175.0, b=1898.0)px
+ |  |    Text = '[170 ₽]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #905 at (l=605.0, t=1229.0, r=1111.0, b=1898.0)px
+ |    MergeDescendants = 'true'
+ |     |-Node #911 at (l=605.0, t=1765.0, r=1111.0, b=1833.0)px
+ |     | Text = '[Айс-латте]'
+ |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #913 at (l=605.0, t=1844.0, r=725.0, b=1898.0)px
+ |       Text = '[320 ₽]'
+ |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #834 at (l=55.0, t=2085.0, r=1111.0, b=2159.0)px
+ | LiveRegion = 'Polite'
+ | MergeDescendants = 'true'
+ |  |-Node #835 at (l=55.0, t=2096.0, r=924.0, b=2148.0)px
+ |  | Text = '[В корзине · 1 чашка]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #836 at (l=946.0, t=2085.0, r=1111.0, b=2159.0)px
+ |    Text = '[260 ₽]'
+ |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #840 at (l=55.0, t=2206.0, r=446.0, b=2260.0)px
+ | Text = '[Капучино · 300 мл]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #842 at (l=55.0, t=2268.0, r=384.0, b=2316.0)px
+ | Text = '[Обычное молоко]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #844 at (l=715.0, t=2189.0, r=858.0, b=2332.0)px, Tag: 'minus'
+ | ContentDescription = '[Удалить из корзины]'
+ | Focused = 'false'
+ | Role = 'Button'
+ | Actions = [OnClick, RequestFocus]
+ | MergeDescendants = 'true'
+ |-Node #846 at (l=858.0, t=2229.0, r=968.0, b=2293.0)px
+ | ContentDescription = '[Количество чашек: 1]'
+ | ClearAndSetSemantics = 'true'
+ |  |-Node #847 at (l=897.0, t=2229.0, r=929.0, b=2293.0)px
+ |    Text = '[1]'
+ |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #848 at (l=968.0, t=2189.0, r=1111.0, b=2332.0)px, Tag: 'plus'
+   ContentDescription = '[Добавить чашку]'
+   Focused = 'false'
+   Role = 'Button'
+   Actions = [OnClick, RequestFocus]
+   MergeDescendants = 'true'

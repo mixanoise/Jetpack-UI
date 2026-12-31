@@ -1,0 +1,61 @@
+Printing with useUnmergedTree = 'true'
+Node #696 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #885 at (l=17.0, t=33.0, r=149.0, b=165.0)px, Tag: 'back'
+ | ContentDescription = '[Назад к расписанию]'
+ | Focused = 'false'
+ | Role = 'Button'
+ | Actions = [OnClick, RequestFocus]
+ | MergeDescendants = 'true'
+ |-Node #887 at (l=166.0, t=61.0, r=488.0, b=138.0)px
+ | Text = '[Моя бронь]'
+ | [Heading]
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #889 at (l=0.0, t=201.0, r=1166.0, b=2148.0)px
+ | IsTraversalGroup = 'true'
+ | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ | Actions = [ScrollBy, ScrollByOffset]
+ |  |-Node #957 at (l=99.0, t=300.0, r=1067.0, b=361.0)px
+ |  | LiveRegion = 'Polite'
+ |  |  |-Node #959 at (l=188.0, t=305.0, r=814.0, b=357.0)px
+ |  |    Text = '[Переговорная забронирована]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #892 at (l=55.0, t=466.0, r=428.0, b=514.0)px
+ |  | Text = '[Среда, 16 сентября]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #894 at (l=55.0, t=525.0, r=495.0, b=612.0)px
+ |  | Text = '[11:30 – 12:30]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #897 at (l=966.0, t=515.0, r=1111.0, b=563.0)px
+ |  | Text = '[ 60 мин]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #907 at (l=55.0, t=678.0, r=408.0, b=726.0)px
+ |  | Text = '[Название встречи]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #961 at (l=55.0, t=748.0, r=569.0, b=812.0)px
+ |  | Text = '[Обсуждение релиза]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #919 at (l=144.0, t=898.0, r=979.0, b=952.0)px
+ |  | Text = '[Участники]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #923 at (l=1031.0, t=896.0, r=1060.0, b=954.0)px
+ |  | Text = '[4]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #929 at (l=55.0, t=1113.0, r=418.0, b=1177.0)px
+ |  | Text = '[Переговорная]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #931 at (l=55.0, t=1216.0, r=1111.0, b=1425.0)px
+ |    [SelectableGroup]
+ |     |-Node #942 at (l=273.0, t=1267.0, r=622.0, b=1321.0)px
+ |     | Text = '[Ладога  ·  4 этаж]'
+ |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #944 at (l=273.0, t=1329.0, r=700.0, b=1374.0)px
+ |       Text = '[6 мест · Экран и камера]'
+ |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #955 at (l=55.0, t=2195.0, r=1111.0, b=2349.0)px, Tag: 'action'
+   Focused = 'false'
+   Role = 'Button'
+   Actions = [OnClick, RequestFocus]
+   MergeDescendants = 'true'
+    |-Node #956 at (l=410.0, t=2245.0, r=757.0, b=2299.0)px
+      Text = '[Отменить бронь]'
+      Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

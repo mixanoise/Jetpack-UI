@@ -1,0 +1,37 @@
+{
+  "status": "clean_in_scanned_scope",
+  "findings": [],
+  "problems": [],
+  "scanned_files": [
+    "app\\src\\main\\java\\lab\\duet\\MainActivity.kt",
+    "app\\src\\main\\java\\lab\\duet\\atlasafter\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\atlasafter\\Product.kt",
+    "app\\src\\main\\java\\lab\\duet\\atlasbefore\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\atlasbefore\\Product.kt",
+    "app\\src\\main\\java\\lab\\duet\\bloomafter\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\bloomafter\\Product.kt",
+    "app\\src\\main\\java\\lab\\duet\\bloombefore\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\bloombefore\\Product.kt",
+    "app\\src\\main\\java\\lab\\duet\\formaafter\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\formaafter\\Product.kt",
+    "app\\src\\main\\java\\lab\\duet\\formabefore\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\formabefore\\Product.kt",
+    "app\\src\\main\\java\\lab\\duet\\lunaafter\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\lunaafter\\Product.kt",
+    "app\\src\\main\\java\\lab\\duet\\lunabefore\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\lunabefore\\Product.kt",
+    "app\\src\\main\\java\\lab\\duet\\pulseafter\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\pulseafter\\Product.kt",
+    "app\\src\\main\\java\\lab\\duet\\pulsebefore\\Frames.kt",
+    "app\\src\\main\\java\\lab\\duet\\pulsebefore\\Product.kt",
+    "app\\src\\test\\java\\lab\\duet\\Behaviors.kt"
+  ],
+  "checked_reports": [
+    "app\\build\\graphs\\debugCompileClasspath.txt",
+    "app\\build\\graphs\\debugRuntimeClasspath.txt",
+    "app\\build\\graphs\\debugUnitTestCompileClasspath.txt",
+    "app\\build\\graphs\\debugUnitTestRuntimeClasspath.txt"
+  ],
+  "incomplete": false,
+  "limitations": "Lexical scan only; aliases, dynamically constructed coordinates, skipped paths, report provenance and configuration coverage require manual review."
+}

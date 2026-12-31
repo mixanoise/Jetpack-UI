@@ -1,0 +1,92 @@
+Printing with useUnmergedTree = 'true'
+Node #743 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #816 at (l=44.0, t=22.0, r=304.0, b=154.0)px, Tag: 'back'
+ | Focused = 'false'
+ | Role = 'Button'
+ | Actions = [OnClick, RequestFocus]
+ | MergeDescendants = 'true'
+ |  |-Node #818 at (l=141.0, t=62.0, r=265.0, b=114.0)px
+ |    Text = '[Меню]'
+ |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #819 at (l=0.0, t=154.0, r=1166.0, b=2117.0)px
+ | IsTraversalGroup = 'true'
+ | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ | Actions = [ScrollBy, ScrollByOffset]
+ |  |-Node #823 at (l=55.0, t=1017.0, r=522.0, b=1129.0)px
+ |  | Text = '[Капучино]'
+ |  | [Heading]
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #825 at (l=55.0, t=1173.0, r=253.0, b=1237.0)px
+ |  | Text = '[Молоко]'
+ |  | [Heading]
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #827 at (l=55.0, t=1265.0, r=1111.0, b=1408.0)px
+ |  | [SelectableGroup]
+ |  |  |-Node #828 at (l=55.0, t=1265.0, r=581.0, b=1408.0)px, Tag: 'regular'
+ |  |  | Focused = 'false'
+ |  |  | Role = 'RadioButton'
+ |  |  | Selected = 'true'
+ |  |  | Actions = [OnClick, RequestFocus]
+ |  |  | MergeDescendants = 'true'
+ |  |  |  |-Node #830 at (l=259.0, t=1311.0, r=447.0, b=1363.0)px
+ |  |  |    Text = '[Обычное]'
+ |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #832 at (l=584.0, t=1265.0, r=1111.0, b=1408.0)px, Tag: 'oat'
+ |  |    Focused = 'false'
+ |  |    Role = 'RadioButton'
+ |  |    Selected = 'false'
+ |  |    Actions = [OnClick, RequestFocus]
+ |  |    MergeDescendants = 'true'
+ |  |     |-Node #833 at (l=697.0, t=1311.0, r=998.0, b=1363.0)px
+ |  |       Text = '[Овсяное +50 ₽]'
+ |  |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #835 at (l=55.0, t=1463.0, r=228.0, b=1527.0)px
+ |  | Text = '[Объём]'
+ |  | [Heading]
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #837 at (l=55.0, t=1538.0, r=1111.0, b=1991.0)px
+ |    [SelectableGroup]
+ |     |-Node #838 at (l=55.0, t=1538.0, r=1111.0, b=1687.0)px, Tag: 'size200'
+ |     | Focused = 'false'
+ |     | Role = 'RadioButton'
+ |     | Selected = 'false'
+ |     | Actions = [OnClick, RequestFocus]
+ |     | MergeDescendants = 'true'
+ |     |  |-Node #840 at (l=55.0, t=1584.0, r=215.0, b=1642.0)px
+ |     |  | Text = '[200 мл]'
+ |     |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |  |-Node #842 at (l=323.0, t=1584.0, r=452.0, b=1642.0)px
+ |     |    Text = '[210 ₽]'
+ |     |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #845 at (l=55.0, t=1690.0, r=1111.0, b=1839.0)px, Tag: 'size300'
+ |     | Focused = 'false'
+ |     | Role = 'RadioButton'
+ |     | Selected = 'true'
+ |     | Actions = [OnClick, RequestFocus]
+ |     | MergeDescendants = 'true'
+ |     |  |-Node #847 at (l=55.0, t=1736.0, r=216.0, b=1794.0)px
+ |     |  | Text = '[300 мл]'
+ |     |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |  |-Node #849 at (l=324.0, t=1736.0, r=454.0, b=1794.0)px
+ |     |    Text = '[260 ₽]'
+ |     |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #853 at (l=55.0, t=1842.0, r=1111.0, b=1991.0)px, Tag: 'size400'
+ |       Focused = 'false'
+ |       Role = 'RadioButton'
+ |       Selected = 'false'
+ |       Actions = [OnClick, RequestFocus]
+ |       MergeDescendants = 'true'
+ |        |-Node #855 at (l=55.0, t=1888.0, r=215.0, b=1946.0)px
+ |        | Text = '[400 мл]'
+ |        | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |        |-Node #857 at (l=323.0, t=1888.0, r=452.0, b=1946.0)px
+ |          Text = '[310 ₽]'
+ |          Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #860 at (l=55.0, t=2167.0, r=1111.0, b=2332.0)px, Tag: 'action'
+   Focused = 'false'
+   Role = 'Button'
+   Actions = [OnClick, RequestFocus]
+   MergeDescendants = 'true'
+    |-Node #861 at (l=367.0, t=2221.0, r=800.0, b=2279.0)px
+      Text = '[Добавить за 260 ₽]'
+      Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

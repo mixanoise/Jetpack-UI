@@ -1,0 +1,16 @@
+{
+  "applicationId": "local.zerno.coffee.preview",
+  "activity": "lab.round.MainActivity",
+  "version": "1.0",
+  "build": "debug",
+  "api_min": 26,
+  "api_target": 35,
+  "apk_bytes": 9694271,
+  "sha256": "bbf51345a35652014696ffa87e87285fa44c49535ec14be6c3cb33203de9ff51",
+  "product_kt_sha256": "69d054baeb208a6e8db5a663cdd674b0d33fa1a2733161122df26f87962d0ba1",
+  "source_equals_final_r3": true,
+  "installed_apk_matches": true,
+  "status": "Installed, launched, checked process and activity",
+  "phone": "RMX5056",
+  "device_evidence": "Installer agent confirmed new package, adb install -R success, matching installed APK bytes, foreground launch and no fatal errors observed during the first minute. No TalkBack test."
+}

@@ -1,0 +1,92 @@
+Printing with useUnmergedTree = 'true'
+Node #1268 at (l=0.0, t=0.0, r=880.0, b=1848.0)px
+ |-Node #1341 at (l=0.0, t=0.0, r=880.0, b=1848.0)px
+   IsTraversalGroup = 'true'
+   VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+   Actions = [ScrollBy, ScrollByOffset]
+    |-Node #1343 at (l=33.0, t=22.0, r=165.0, b=154.0)px, Tag: 'back'
+    | ContentDescription = '[Назад]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #1347 at (l=198.0, t=24.0, r=573.0, b=91.0)px
+    | Text = '[Машина № 02]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #1348 at (l=198.0, t=91.0, r=612.0, b=152.0)px
+    | Text = '[Садовая, 7  ·  9 кг]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #1350 at (l=33.0, t=198.0, r=678.0, b=283.0)px
+    | Text = '[Программа стирки]'
+    | [Heading]
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #1352 at (l=33.0, t=294.0, r=744.0, b=355.0)px
+    | Text = '[Окончание при старте сейчас]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #1354 at (l=33.0, t=377.0, r=847.0, b=1092.0)px
+    | [SelectableGroup]
+    |  |-Node #1355 at (l=33.0, t=377.0, r=847.0, b=608.0)px
+    |  | Focused = 'false'
+    |  | Role = 'RadioButton'
+    |  | Selected = 'false'
+    |  | Actions = [OnClick, RequestFocus]
+    |  | MergeDescendants = 'true'
+    |  |  |-Node #1360 at (l=143.0, t=395.0, r=378.0, b=462.0)px
+    |  |  | Text = '[Быстрая]'
+    |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |  |-Node #1362 at (l=143.0, t=462.0, r=498.0, b=523.0)px
+    |  |  | Text = '[30 °C  ·  25 мин]'
+    |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |  |-Node #1364 at (l=143.0, t=523.0, r=613.0, b=590.0)px
+    |  |  | Text = '[190 ₽]'
+    |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |  |-Node #1365 at (l=613.0, t=526.0, r=814.0, b=587.0)px
+    |  |    Text = '[до 18:45]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #1366 at (l=33.0, t=619.0, r=847.0, b=850.0)px
+    |  | Focused = 'false'
+    |  | Role = 'RadioButton'
+    |  | Selected = 'true'
+    |  | Actions = [OnClick, RequestFocus]
+    |  | MergeDescendants = 'true'
+    |  |  |-Node #1372 at (l=143.0, t=637.0, r=538.0, b=704.0)px
+    |  |  | Text = '[Повседневная]'
+    |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |  |-Node #1374 at (l=143.0, t=704.0, r=498.0, b=765.0)px
+    |  |  | Text = '[40 °C  ·  50 мин]'
+    |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |  |-Node #1376 at (l=143.0, t=765.0, r=613.0, b=832.0)px
+    |  |  | Text = '[260 ₽]'
+    |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |  |-Node #1377 at (l=613.0, t=768.0, r=814.0, b=829.0)px
+    |  |    Text = '[до 19:10]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #1378 at (l=33.0, t=861.0, r=847.0, b=1092.0)px, Tag: 'cotton'
+    |    Focused = 'false'
+    |    Role = 'RadioButton'
+    |    Selected = 'false'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |     |-Node #1383 at (l=143.0, t=879.0, r=342.0, b=946.0)px
+    |     | Text = '[Хлопок]'
+    |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |     |-Node #1385 at (l=143.0, t=946.0, r=498.0, b=1007.0)px
+    |     | Text = '[60 °C  ·  80 мин]'
+    |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |     |-Node #1387 at (l=143.0, t=1007.0, r=613.0, b=1074.0)px
+    |     | Text = '[320 ₽]'
+    |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |     |-Node #1388 at (l=613.0, t=1010.0, r=814.0, b=1071.0)px
+    |       Text = '[до 19:40]'
+    |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #1391 at (l=33.0, t=1504.0, r=847.0, b=1639.0)px
+    | Text = '[При бронировании деньги не списываются]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #1393 at (l=33.0, t=1661.0, r=847.0, b=1815.0)px, Tag: 'action'
+      Focused = 'false'
+      Role = 'Button'
+      Actions = [OnClick, RequestFocus]
+      MergeDescendants = 'true'
+       |-Node #1394 at (l=66.0, t=1705.0, r=815.0, b=1772.0)px
+         Text = '[Забронировать на 10 минут]'
+         Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

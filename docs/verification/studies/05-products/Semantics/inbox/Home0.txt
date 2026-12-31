@@ -1,0 +1,296 @@
+Printing with useUnmergedTree = 'true'
+Node #298 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #301 at (l=55.0, t=49.0, r=430.0, b=139.0)px
+ | Text = '[Входящие]'
+ | [Heading]
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #303 at (l=477.0, t=72.0, r=499.0, b=117.0)px
+ | ContentDescription = '[Непрочитанных писем: 4]'
+ | ClearAndSetSemantics = 'true'
+ |-Node #305 at (l=818.0, t=28.0, r=1138.0, b=160.0)px
+ | Focused = 'false'
+ | Role = 'Button'
+ | Actions = [OnClick, RequestFocus]
+ | MergeDescendants = 'true'
+ |  |-Node #306 at (l=846.0, t=72.0, r=1110.0, b=117.0)px
+ |    Text = '[Прочитать все]'
+ |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #307 at (l=50.0, t=182.0, r=1116.0, b=314.0)px
+ | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+ | ContentDescription = '[Поиск по почте]'
+ | EditableText = ''
+ | Focused = 'false'
+ | ImeAction = 'Search'
+ | InputText = ''
+ | IsEditable = 'true'
+ | TextSelectionRange = 'TextRange(0, 0)'
+ | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnAutofillText, OnClick, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+ | MergeDescendants = 'true'
+ |  |-Node #313 at (l=178.0, t=222.0, r=495.0, b=274.0)px
+ |    ClearAndSetSemantics = 'true'
+ |-Node #317 at (l=0.0, t=314.0, r=1166.0, b=463.0)px
+ | [SelectableGroup]
+ |  |-Node #318 at (l=28.0, t=325.0, r=153.0, b=463.0)px
+ |  | Focused = 'false'
+ |  | Role = 'Tab'
+ |  | Selected = 'true'
+ |  | Actions = [OnClick, RequestFocus]
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #319 at (l=56.0, t=370.0, r=125.0, b=418.0)px
+ |  |    Text = '[Все]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #321 at (l=323.0, t=325.0, r=692.0, b=463.0)px
+ |  | Focused = 'false'
+ |  | Role = 'Tab'
+ |  | Selected = 'false'
+ |  | Actions = [OnClick, RequestFocus]
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #322 at (l=351.0, t=370.0, r=664.0, b=418.0)px
+ |  |    Text = '[Непрочитанные]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #323 at (l=861.0, t=325.0, r=1138.0, b=463.0)px
+ |    Focused = 'false'
+ |    Role = 'Tab'
+ |    Selected = 'false'
+ |    Actions = [OnClick, RequestFocus]
+ |    MergeDescendants = 'true'
+ |     |-Node #324 at (l=889.0, t=370.0, r=1110.0, b=418.0)px
+ |       Text = '[Избранные]'
+ |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #326 at (l=0.0, t=466.0, r=1166.0, b=2393.0)px
+   CollectionInfo = 'androidx.compose.ui.semantics.CollectionInfo@2941488c'
+   IsTraversalGroup = 'true'
+   VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=100.0, reverseScrolling=false)'
+   Actions = [GetScrollViewportLength, IndexForKey, ScrollBy, ScrollByOffset, ScrollToIndex]
+    |-Node #328 at (l=0.0, t=466.0, r=1166.0, b=706.0)px, Tag: 'open'
+    | Focused = 'false'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #330 at (l=18.0, t=523.0, r=37.0, b=542.0)px
+    |  | ContentDescription = '[Непрочитанное]'
+    |  |-Node #331 at (l=55.0, t=502.0, r=171.0, b=618.0)px
+    |  | ClearAndSetSemantics = 'true'
+    |  |  |-Node #332 at (l=85.0, t=536.0, r=142.0, b=584.0)px
+    |  |    Text = '[АЛ]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #335 at (l=204.0, t=502.0, r=472.0, b=554.0)px
+    |  | Text = '[Анна Левина]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #337 at (l=204.0, t=562.0, r=604.0, b=610.0)px
+    |  | Text = '[Айдентика «Севера»]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #339 at (l=204.0, t=616.0, r=995.0, b=661.0)px
+    |  | Text = '[Теперь всё читается, даже на узкой бирке. Оставляем этот вариант.  Сможешь до 16:00 прислать логотип в кривых и отдельно версию для тиснения? Завтра утром отдаём тираж в печать.]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #341 at (l=1025.0, t=502.0, r=1114.0, b=544.0)px
+    |  | Text = '[10:42]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #342 at (l=1012.0, t=544.0, r=1144.0, b=676.0)px
+    |    ContentDescription = '[Добавить в избранное]'
+    |    Focused = 'false'
+    |    Role = 'Checkbox'
+    |    ToggleableState = 'Off'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |-Node #346 at (l=0.0, t=709.0, r=1166.0, b=949.0)px
+    | Focused = 'false'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #348 at (l=18.0, t=766.0, r=37.0, b=785.0)px
+    |  | ContentDescription = '[Непрочитанное]'
+    |  |-Node #349 at (l=55.0, t=745.0, r=171.0, b=861.0)px
+    |  | ClearAndSetSemantics = 'true'
+    |  |  |-Node #350 at (l=86.0, t=779.0, r=141.0, b=827.0)px
+    |  |    Text = '[ИК]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #353 at (l=204.0, t=745.0, r=445.0, b=797.0)px
+    |  | Text = '[Илья Котов]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #355 at (l=204.0, t=805.0, r=741.0, b=853.0)px
+    |  | Text = '[Съёмка каталога в пятницу]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #357 at (l=204.0, t=859.0, r=995.0, b=904.0)px
+    |  | Text = '[Забронировал белый зал с 9 до 13. Можем приехать за полчаса до начала, чтобы разложить образцы. Кто заберёт реквизит из студии?]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #359 at (l=1025.0, t=745.0, r=1114.0, b=787.0)px
+    |  | Text = '[10:18]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #360 at (l=1012.0, t=787.0, r=1144.0, b=919.0)px
+    |    ContentDescription = '[Убрать из избранного]'
+    |    Focused = 'false'
+    |    Role = 'Checkbox'
+    |    ToggleableState = 'On'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |-Node #364 at (l=0.0, t=952.0, r=1166.0, b=1192.0)px
+    | Focused = 'false'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #366 at (l=55.0, t=988.0, r=171.0, b=1104.0)px
+    |  | ClearAndSetSemantics = 'true'
+    |  |  |-Node #367 at (l=81.0, t=1022.0, r=145.0, b=1070.0)px
+    |  |    Text = '[МО]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #370 at (l=204.0, t=988.0, r=506.0, b=1040.0)px
+    |  | Text = '[Мария Орлова]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #372 at (l=204.0, t=1048.0, r=533.0, b=1096.0)px
+    |  | Text = '[Страница студии]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #374 at (l=204.0, t=1102.0, r=995.0, b=1147.0)px
+    |  | Text = '[Внесла правки в раздел с командой. Поменяла портреты и сократила текст про наш подход. Посмотри, пожалуйста, как теперь выглядит первый экран на телефоне.]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #376 at (l=1026.0, t=988.0, r=1114.0, b=1030.0)px
+    |  | Text = '[09:56]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #377 at (l=1012.0, t=1030.0, r=1144.0, b=1162.0)px
+    |    ContentDescription = '[Добавить в избранное]'
+    |    Focused = 'false'
+    |    Role = 'Checkbox'
+    |    ToggleableState = 'Off'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |-Node #381 at (l=0.0, t=1195.0, r=1166.0, b=1435.0)px
+    | Focused = 'false'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #383 at (l=18.0, t=1252.0, r=37.0, b=1271.0)px
+    |  | ContentDescription = '[Непрочитанное]'
+    |  |-Node #384 at (l=55.0, t=1231.0, r=171.0, b=1347.0)px
+    |  | ClearAndSetSemantics = 'true'
+    |  |  |-Node #385 at (l=87.0, t=1265.0, r=140.0, b=1313.0)px
+    |  |    Text = '[ТЛ]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #388 at (l=204.0, t=1231.0, r=566.0, b=1283.0)px
+    |  | Text = '[Типография Лист]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #390 at (l=204.0, t=1291.0, r=599.0, b=1339.0)px
+    |  | Text = '[Цветопробы готовы]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #392 at (l=204.0, t=1345.0, r=995.0, b=1390.0)px
+    |  | Text = '[Можно забрать образцы до 19:00 в офисе на втором этаже. Сделали два варианта на разной бумаге. На обороте каждого подписали плотность и артикул.]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #394 at (l=1025.0, t=1231.0, r=1114.0, b=1273.0)px
+    |  | Text = '[09:24]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #395 at (l=1012.0, t=1273.0, r=1144.0, b=1405.0)px
+    |    ContentDescription = '[Добавить в избранное]'
+    |    Focused = 'false'
+    |    Role = 'Checkbox'
+    |    ToggleableState = 'Off'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |-Node #399 at (l=0.0, t=1438.0, r=1166.0, b=1678.0)px
+    | Focused = 'false'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #401 at (l=55.0, t=1474.0, r=171.0, b=1590.0)px
+    |  | ClearAndSetSemantics = 'true'
+    |  |  |-Node #402 at (l=85.0, t=1508.0, r=142.0, b=1556.0)px
+    |  |    Text = '[ДВ]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #405 at (l=204.0, t=1474.0, r=496.0, b=1526.0)px
+    |  | Text = '[Денис Волков]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #407 at (l=204.0, t=1534.0, r=687.0, b=1582.0)px
+    |  | Text = '[Презентация для «Поля»]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #409 at (l=204.0, t=1588.0, r=995.0, b=1633.0)px
+    |  | Text = '[Добавил слайды с навигацией и вывеской. На встрече покажем сначала фасад, затем перейдём к деталям. Есть ещё что-то, что стоит включить?]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #411 at (l=1015.0, t=1474.0, r=1114.0, b=1516.0)px
+    |  | Text = '[Вчера]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #412 at (l=1012.0, t=1516.0, r=1144.0, b=1648.0)px
+    |    ContentDescription = '[Убрать из избранного]'
+    |    Focused = 'false'
+    |    Role = 'Checkbox'
+    |    ToggleableState = 'On'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |-Node #416 at (l=0.0, t=1681.0, r=1166.0, b=1921.0)px
+    | Focused = 'false'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #418 at (l=55.0, t=1717.0, r=171.0, b=1833.0)px
+    |  | ClearAndSetSemantics = 'true'
+    |  |  |-Node #419 at (l=82.0, t=1751.0, r=145.0, b=1799.0)px
+    |  |    Text = '[СМ]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #422 at (l=204.0, t=1717.0, r=562.0, b=1769.0)px
+    |  | Text = '[Софья Миронова]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #424 at (l=204.0, t=1777.0, r=614.0, b=1825.0)px
+    |  | Text = '[Тексты для упаковки]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #426 at (l=204.0, t=1831.0, r=995.0, b=1876.0)px
+    |  | Text = '[Согласовали описание всех пяти вкусов. Обрати внимание, что у лимонного чая поменялся состав. Пришлю финальную версию утром.]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #428 at (l=1015.0, t=1717.0, r=1114.0, b=1759.0)px
+    |  | Text = '[Вчера]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #429 at (l=1012.0, t=1759.0, r=1144.0, b=1891.0)px
+    |    ContentDescription = '[Добавить в избранное]'
+    |    Focused = 'false'
+    |    Role = 'Checkbox'
+    |    ToggleableState = 'Off'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |-Node #433 at (l=0.0, t=1924.0, r=1166.0, b=2164.0)px
+    | Focused = 'false'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #435 at (l=18.0, t=1981.0, r=37.0, b=2000.0)px
+    |  | ContentDescription = '[Непрочитанное]'
+    |  |-Node #436 at (l=55.0, t=1960.0, r=171.0, b=2076.0)px
+    |  | ClearAndSetSemantics = 'true'
+    |  |  |-Node #437 at (l=86.0, t=1994.0, r=141.0, b=2042.0)px
+    |  |    Text = '[ПР]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #440 at (l=204.0, t=1960.0, r=531.0, b=2012.0)px
+    |  | Text = '[Павел Рыбаков]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #442 at (l=204.0, t=2020.0, r=645.0, b=2068.0)px
+    |  | Text = '[Планёрка по проектам]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #444 at (l=204.0, t=2074.0, r=995.0, b=2119.0)px
+    |  | Text = '[Начнём в 11:30 в большой переговорной. Предлагаю сначала обсудить сроки по сайту и потом сверить загрузку до конца недели.]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #446 at (l=1015.0, t=1960.0, r=1114.0, b=2002.0)px
+    |  | Text = '[Вчера]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #447 at (l=1012.0, t=2002.0, r=1144.0, b=2134.0)px
+    |    ContentDescription = '[Добавить в избранное]'
+    |    Focused = 'false'
+    |    Role = 'Checkbox'
+    |    ToggleableState = 'Off'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |-Node #451 at (l=0.0, t=2167.0, r=1166.0, b=2407.0)px
+      Focused = 'false'
+      Actions = [OnClick, RequestFocus]
+      MergeDescendants = 'true'
+       |-Node #453 at (l=55.0, t=2203.0, r=171.0, b=2319.0)px
+       | ClearAndSetSemantics = 'true'
+       |  |-Node #454 at (l=87.0, t=2237.0, r=139.0, b=2285.0)px
+       |    Text = '[ВБ]'
+       |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #457 at (l=204.0, t=2203.0, r=467.0, b=2255.0)px
+       | Text = '[Вера Белова]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #459 at (l=204.0, t=2263.0, r=644.0, b=2311.0)px
+       | Text = '[Фотографии для кейса]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #461 at (l=204.0, t=2317.0, r=995.0, b=2362.0)px
+       | Text = '[Отобрала двенадцать кадров интерьера. В публикации укажите, пожалуйста, автора съёмки — Олега Лукина.]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #463 at (l=1015.0, t=2203.0, r=1114.0, b=2245.0)px
+       | Text = '[Вчера]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #464 at (l=1012.0, t=2245.0, r=1144.0, b=2377.0)px
+         ContentDescription = '[Добавить в избранное]'
+         Focused = 'false'
+         Role = 'Checkbox'
+         ToggleableState = 'Off'
+         Actions = [OnClick, RequestFocus]
+         MergeDescendants = 'true'

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; img-src 'self' file: data:; style-src 'unsafe-inline'">
+<title>Сравнение пяти приложений · Jetpack Compose</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162336;background:#edf1f5;font:15px/1.42 "Segoe UI",Arial,sans-serif}
+button,a{font:inherit;cursor:pointer;color:inherit}button{border:1px solid #ccd4dc;border-radius:10px;background:#fff;min-height:42px;padding:9px 13px;font-weight:600}button:hover{border-color:#2052bb}button:focus-visible,a:focus-visible{outline:3px solid #0685bb;outline-offset:3px}button[aria-pressed=true],.solid{color:white;background:#163358;border-color:#163358}
+h1,h2,h3,p,figure{margin:0}h1{font-size:23px;letter-spacing:-.65px}h2{font-size:21px;line-height:1.2;letter-spacing:-.48px}h3{font-size:16px}small,.muted{color:#4d6278}small{font-size:13px}header{padding:15px 2vw;background:white;border-bottom:1px solid #d5dce4}header,.flex,.nav,figcaption,.switch,.results{display:flex;align-items:center;gap:10px}header,figcaption,.results{justify-content:space-between}
+.layout{margin:0 auto;display:grid;grid-template-columns:minmax(260px,325px) minmax(0,1fr);gap:22px;padding:20px 2vw 32px;max-width:1530px}
+aside{display:flex;flex-direction:column;gap:17px;min-width:0}.over{font-size:12px;letter-spacing:1.55px;text-transform:uppercase;margin-bottom:8px;color:#4f657c;font-weight:700}
+.nav{flex-direction:column;gap:5px}.nav button{text-align:left;width:100%;border-color:transparent;display:flex;align-items:center;gap:12px}.nav span{opacity:.8;font-variant-numeric:tabular-nums;font-size:13px}
+.box{background:white;border:1px solid #d9dfe5;border-radius:14px;padding:16px}.box p{margin-top:8px;font-size:14px;line-height:1.5}.steps{display:grid;gap:4px}.steps button{display:flex;text-align:left;align-items:center;border-color:transparent;gap:10px;font-size:14px;line-height:1.3}.steps b{background:#eaf0f5;border-radius:100%;min-width:25px;text-align:center;padding:3px;color:#344962}.steps button[aria-pressed=true] b{color:#153452;background:white}
+main{min-width:0;display:flex;flex-direction:column;align-items:center;gap:12px}.pair,.control,.vote{width:min(100%,max(476px,calc((100dvh - 220px)*.98)))}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.control{display:flex;justify-content:space-between;align-items:center;gap:8px}.control button{width:44px;font-size:20px;padding:3px}.control .navstep{display:flex;gap:7px}.shot{border:none;min-height:0;border-radius:0;background:transparent;padding:0;display:block;cursor:zoom-in;width:100%;box-shadow:0 1px 7px #17294118}.shot img{display:block;width:100%;height:auto;aspect-ratio:1166/2393}figcaption{font-size:15px;font-weight:650;margin-bottom:7px}figcaption a{font-size:13px;color:#385776;text-decoration:underline;text-underline-offset:2px}
+.vote{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.results{font-size:14px;flex-wrap:wrap}.score{font-weight:700}.foot{max-width:850px;color:#52657a;font-size:13px;text-align:center}
+dialog{border:none;width:min(100%,1210px);height:96dvh;max-height:96dvh;padding:0;background:#f4f7fa;overscroll-behavior:contain}dialog::backdrop{background:#08111fde}dialog .flex{position:sticky;top:0;z-index:1;background:white;justify-content:space-between;padding:7px 14px;border-bottom:1px solid #d7dce3}dialog img{width:100%;height:auto;max-width:1166px;display:block;margin:auto;cursor:zoom-out}
+[hidden]{display:none!important}.below{margin-top:8px}.wide{width:100%}details summary{cursor:pointer;font-weight:650}details{font-size:14px}dialog #zlabel{font-weight:700}#reset{font-size:13px;padding:4px 10px;min-height:32px}#blind{white-space:nowrap}
+@media(max-width:920px){.layout{display:flex;flex-direction:column;gap:12px;padding:13px 12px}aside{display:contents}aside section:first-child{order:0}aside section:nth-child(2){order:1}main{order:2}aside .box{order:3}.nav,.steps{display:flex;flex-direction:row;overflow:auto;padding-bottom:3px}.nav button,.steps button{flex-shrink:0;width:auto;min-height:40px;padding:8px 10px}.steps button{max-width:210px}.nav button{gap:7px}.nav button span{display:none}.over{display:none}header{padding:10px 12px}h1{font-size:19px}header small{display:none}.control,.pair,.vote{width:min(100%,780px)}.pair{gap:10px}h2{font-size:18px}}
+@media(max-width:540px){body{font-size:14px}h1{font-size:17px;line-height:1.18}.pair{gap:7px}.control button{width:38px;min-height:38px}figcaption{font-size:12px;justify-content:center}figcaption a{display:none}.navstep{gap:5px}.vote button{font-size:13px;padding:6px}.layout{padding-inline:9px}header button{font-size:13px}dialog{width:100%;max-width:100%}}
+.mask .pair,.mask .control,.mask .vote{width:min(100%,max(476px,calc((100dvh - 270px)*.98)))}@media(max-width:920px){.mask .pair,.mask .control,.mask .vote{width:min(100%,780px)}}
+</style>
+<header><div><h1>Сравнение интерфейсов</h1><small>5 приложений на Kotlin · 40 кадров Compose · Robolectric</small></div>
+<button id="blind" aria-pressed="false">Сравнить вслепую</button></header>
+<div class="layout"><aside>
+<section><div class="over">Приложение</div><nav id="apps" class="nav" aria-label="Приложение"></nav></section>
+<section><div class="over">Ход проверки</div><nav class="steps" id="steps" aria-label="Состояние экрана"></nav></section>
+<div class="box" id="analysis"><h3>Что изменилось</h3><p id="findings"></p><p id="caution" class="muted"></p></div>
+<div class="box" id="votebox" hidden><h3>Слепая оценка</h3><p>Порядок случайный для каждого приложения. Выберите, какой вариант удобнее для этой задачи. Оценить можно каждую пару.</p><p class="results"><span class="score" id="count"></span><button id="reset">Сбросить</button></p><p>Покажите подписи, чтобы узнать результат. Ответы остаются в этой вкладке.</p></div>
+<div class="box" id="reveal" hidden><h3>Ваши оценки</h3><p class="score" id="scores"></p><p class="muted">Итог по отмеченным парам. Оценки сохраняются до перезагрузки страницы.</p></div>
+<details class="box"><summary>Как получены кадры</summary><p>Десять независимых агентов Codex получили попарно одинаковые задания. Версия B использовала jetpack-ui. Приложения работают на локальных тестовых данных. Изображения напитков сгенерированы и одинаковы в обоих меню.</p><p>В одном сеансе Compose открыли детали, выполнили действие и вернулись. Нативный рендер Robolectric на API 35, 424 × 870 dp, 440 dpi. Для B мобильного оператора после сбоя исправлено переключение состояния. Стартовые WebP совпали побайтно.</p></details>
+</aside><main>
+<div class="control"><div aria-live="polite"><small id="appname"></small><h2 id="state"></h2></div><div class="navstep"><button id="prev" aria-label="Назад на шаг">←</button><button id="next" aria-label="Вперёд на шаг">→</button></div></div>
+<div id="pair" class="pair"></div>
+<div id="vote" class="vote" hidden><button>Слева</button><button>Равноценно</button><button>Справа</button></div>
+<div class="foot">Нажмите на экран для увеличения. Листайте пары стрелками ← и →.</div>
+</main></div>
+<dialog id="zoom"><div class="flex"><span id="zlabel"></span><button id="close">Закрыть</button></div><img alt="" id="zoomimage"></dialog>
+<script id="dataset" type="application/json">[{"key":"mobile","name":"Мобильная связь","action":"Подключить за 150 ₽","pages":["Мой номер","Дополнительный интернет"],"after":"Пакет подключён","note":"A подчёркивает результат покупки. В B рядом с ценой пакета есть стоимость одного гигабайта. Баланс и тариф находятся в общей шапке. Компоновка выбора пакета у версий очень близка.","extra":"Проверено 5 ГБ за 150 ₽ и отдельно 10 ГБ за 240 ₽. Первая попытка B завершилась сбоем. После правки оба расчёта верны.","png":{"a":["../06-independent/previews/android/app/shots/mobileaHome0.webp","../06-independent/previews/android/app/shots/mobileaDetail0.webp","../06-independent/previews/android/app/shots/mobileaDetail1.webp","../06-independent/previews/android/app/shots/mobileaHome1.webp"],"b":["../06-independent/previews/android/app/shots/mobilebHome0.webp","../06-independent/previews/android/app/shots/mobilebDetail0.webp","../06-independent/previews/android/app/shots/mobilebDetail1.webp","../06-independent/previews/android/app/shots/mobilebHome1.webp"]}},{"key":"home","name":"Умный дом","action":"Включить","pages":["Комнаты и устройства","Свет в гостиной"],"after":"Включено","note":"В A включённые лампы хорошо видны по яркой заливке всей плитки. В B у комнаты есть общее выключение, у светильника — крупная кнопка со статусом. Для частого переключения одного источника удобнее B.","extra":"В обоих вариантах сохранилось 70 % яркости. Дополнительно проверены изменение до 71 % и повторное выключение.","png":{"a":["../06-independent/previews/android/app/shots/homeaHome0.webp","../06-independent/previews/android/app/shots/homeaDetail0.webp","../06-independent/previews/android/app/shots/homeaDetail1.webp","../06-independent/previews/android/app/shots/homeaHome1.webp"],"b":["../06-independent/previews/android/app/shots/homebHome0.webp","../06-independent/previews/android/app/shots/homebDetail0.webp","../06-independent/previews/android/app/shots/homebDetail1.webp","../06-independent/previews/android/app/shots/homebHome1.webp"]}},{"key":"stock","name":"Приёмка товаров","action":"Принять 6 шт.","pages":["Поставка","Сверка товара"],"after":"Принято","note":"A помогает узнавать товары по пиктограммам. B отмечает закрытые позиции в начале строки и раздельно показывает количество единиц и позиций. Для сверки поставки B информативнее.","extra":"Обе версии завершили поставку с результатом 64 из 64. В отдельном прогоне отмена частичной приёмки вернула 58 из 64.","png":{"a":["../06-independent/previews/android/app/shots/stockaHome0.webp","../06-independent/previews/android/app/shots/stockaDetail0.webp","../06-independent/previews/android/app/shots/stockaDetail1.webp","../06-independent/previews/android/app/shots/stockaHome1.webp"],"b":["../06-independent/previews/android/app/shots/stockbHome0.webp","../06-independent/previews/android/app/shots/stockbDetail0.webp","../06-independent/previews/android/app/shots/stockbDetail1.webp","../06-independent/previews/android/app/shots/stockbHome1.webp"]}},{"key":"run","name":"Беговой дневник","action":"Отметить как темповую","pages":["Журнал пробежек","Анализ забега"],"after":"Темповая","note":"A показывает время и средний темп за неделю. В B типы тренировок видны сразу, текущая отметка соседствует с кнопкой. По полноте сводки сильнее A, по доступности фильтров — B.","extra":"У обеих версий самый быстрый отрезок — пятый километр за 4:52. Отметка и её отмена сохраняют недельный прогресс.","png":{"a":["../06-independent/previews/android/app/shots/runaHome0.webp","../06-independent/previews/android/app/shots/runaDetail0.webp","../06-independent/previews/android/app/shots/runaDetail1.webp","../06-independent/previews/android/app/shots/runaHome1.webp"],"b":["../06-independent/previews/android/app/shots/runbHome0.webp","../06-independent/previews/android/app/shots/runbDetail0.webp","../06-independent/previews/android/app/shots/runbDetail1.webp","../06-independent/previews/android/app/shots/runbHome1.webp"]}},{"key":"cafe","name":"Кофе с собой","action":"Добавить за 260 ₽","pages":["Меню","Напиток"],"after":"В корзине","note":"Оба агента выбрали тёмно-зелёный акцент, одинаковую сетку и почти одинаковый порядок настройки капучино. В B итоговая цена заметнее. Разница в общей композиции минимальна.","extra":"Один напиток стоит 260 ₽. Два капучино по 400 мл на овсяном молоке стоят 720 ₽. После удаления последнего напитка корзина опустела.","png":{"a":["../06-independent/previews/android/app/shots/cafeaHome0.webp","../06-independent/previews/android/app/shots/cafeaDetail0.webp","../06-independent/previews/android/app/shots/cafeaDetail1.webp","../06-independent/previews/android/app/shots/cafeaHome1.webp"],"b":["../06-independent/previews/android/app/shots/cafebHome0.webp","../06-independent/previews/android/app/shots/cafebDetail0.webp","../06-independent/previews/android/app/shots/cafebDetail1.webp","../06-independent/previews/android/app/shots/cafebHome1.webp"]}}]</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('dataset').textContent);
+const variants={a:'A · Без скилла',b:'B · С jetpack-ui'};
+const steps=['Home0','Detail0','Detail1','Home1'];
+let position=0,blind=false;
+let order=data.map(()=>Math.random()<.5?['b','a']:['a','b']);
+const seen=new Map();
+function btn(title,handler,pressed){
+ const b=document.createElement('button'); b.textContent=title;
+ b.onclick=handler; b.setAttribute('aria-pressed',String(pressed)); return b;
+}
+function jump(n){position=(n+20)%20;render();}
+function selected(b,on){b.setAttribute('aria-pressed',String(on))}
+function scrollToCurrent(id){
+ const nav=$(id),current=nav.querySelector('[aria-pressed=true]');
+ if(nav.scrollWidth>nav.clientWidth){
+ const rect=current.getBoundingClientRect(),r=nav.getBoundingClientRect();
+ if(rect.left<r.left||rect.right>r.right)nav.scrollLeft+=rect.left-r.left-8;}
+}
+function results(){
+ const votes=[...seen.values()];
+ const n=x=>votes.filter(k=>k===x).length;
+ $('count').textContent='Оценено '+votes.length+' из 20';
+ $('reveal').hidden=blind||!votes.length;
+ $('scores').textContent='Без скилла '+n('a')+' · С jetpack-ui '+n('b')+' · Поровну '+n('=');
+ const idx=Math.floor(position/4),side=order[idx];
+ [...$('vote').children].forEach((b,i)=>{
+  const value=[side[0],'=',side[1]][i];
+  selected(b,seen.get(position)===value);
+  b.onclick=()=>{ if(seen.get(position)===value)seen.delete(position);else seen.set(position,value);results(); };
+ });
+}
+function render(){
+ const idx=Math.floor(position/4),step=position%4,c=data[idx];
+ const sub=[c.pages[0],c.pages[1],c.after,'Возврат · '+c.pages[0]];
+ const short=['Начало','Детали','После действия','После возврата'];
+ $('appname').textContent=c.name+'   ·   '+(position+1)+' / 20';
+ $('state').textContent=sub[step];
+ document.title=c.name+' · '+short[step]+' · Compose';
+ $('apps').replaceChildren(...data.map((row,i)=>{
+   const b=btn(row.name,()=>jump(i*4),i===idx),no=document.createElement('span');
+   no.textContent='0'+(i+1);b.prepend(no);return b;
+ }));
+ const clicks=[c.pages[0],c.pages[1],c.action,'Вернуться назад'];
+ $('steps').replaceChildren(...clicks.map((s,i)=>{
+   const b=btn(s,()=>jump(idx*4+i),step===i),number=document.createElement('b');number.textContent=i+1;
+   b.prepend(number);return b;
+ }));
+ $('findings').textContent=blind?'':c.note;
+ $('caution').textContent=blind?'':c.extra;
+ $('analysis').hidden=blind;
+ $('votebox').hidden=$('vote').hidden=!blind;
+ $('blind').textContent=blind?'Показать подписи':'Сравнить вслепую';
+ selected($('blind'),blind);
+ document.body.classList.toggle('mask',blind);
+ const sides=blind?order[idx]:['a','b'];
+ $('pair').replaceChildren(...sides.map((arm,j)=>{
+   const f=document.createElement('figure'), cap=document.createElement('figcaption'), pic=document.createElement('img'),link=document.createElement('a');
+   const label=blind?'Вариант '+(j+1):variants[arm];
+   const desc=c.name+' · '+short[step]+' · '+label;
+   cap.textContent=label;
+   pic.alt=desc;pic.src=c.png[arm][step];
+   link.download=c.key+'-'+(blind?j+1:arm)+'-'+steps[step]+'.webp';link.href=pic.src;link.textContent='WebP';
+   link.setAttribute('aria-label','Скачать WebP · '+label);
+   cap.append(link);const show=document.createElement('button');show.className='shot';
+   show.setAttribute('aria-label','Увеличить · '+desc);
+   show.onclick=()=>{ $('zlabel').textContent=desc;$('zoomimage').alt=desc;$('zoomimage').src=pic.src;$('zoom').showModal();$('zoom').scrollTop=0; };
+   show.append(pic);f.append(cap,show);return f;
+ }));
+ results();scrollToCurrent('apps');scrollToCurrent('steps');
+}
+$('prev').onclick=()=>jump(position-1);
+$('next').onclick=()=>jump(position+1);
+$('blind').onclick=()=>{blind=!blind;render()};
+$('reset').onclick=()=>{seen.clear();order=data.map(()=>Math.random()<.5?['b','a']:['a','b']);render()};
+$('zoomimage').onclick=$('close').onclick=()=>$('zoom').close();
+$('zoom').addEventListener('close',()=>{$('zoomimage').removeAttribute('src');$('zoomimage').alt='';$('zlabel').textContent='';});
+document.addEventListener('keydown',e=>{
+ if($('zoom').open||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();jump(position+(e.key==='ArrowLeft'?-1:1));}
+});
+render();
+
+</script></html>

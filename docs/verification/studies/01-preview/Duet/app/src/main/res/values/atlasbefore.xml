@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="atlasbefore_tr_brand">Тропа</string>
+    <string name="atlasbefore_tr_region">Сахалин</string>
+    <string name="atlasbefore_tr_chapter">ПОДБОРКА № 01</string>
+    <string name="atlasbefore_tr_weekend">Выходные у моря</string>
+    <string name="atlasbefore_tr_further">ЕЩЁ В ПОДБОРКЕ</string>
+    <string name="atlasbefore_tr_cape">Мыс Великан</string>
+    <string name="atlasbefore_tr_bay">Бухта Тихая</string>
+    <string name="atlasbefore_tr_light">Маяк Анива</string>
+    <string name="atlasbefore_tr_level">Средний</string>
+    <string name="atlasbefore_tr_length">8,4 км</string>
+    <string name="atlasbefore_tr_time">3 ч 10 мин</string>
+    <string name="atlasbefore_tr_gain">320 м</string>
+    <string name="atlasbefore_tr_bay_length">5,2 км</string>
+    <string name="atlasbefore_tr_bay_time">2 ч</string>
+    <string name="atlasbefore_tr_light_length">4,1 км</string>
+    <string name="atlasbefore_tr_light_time">1 ч 30 мин</string>
+    <string name="atlasbefore_tr_back">Подборка</string>
+    <string name="atlasbefore_tr_open">Открыть маршрут</string>
+    <string name="atlasbefore_tr_length_label">Длина</string>
+    <string name="atlasbefore_tr_time_label">Время</string>
+    <string name="atlasbefore_tr_gain_label">Подъём</string>
+    <string name="atlasbefore_tr_level_label">Сложность</string>
+    <string name="atlasbefore_tr_profile">Профиль высоты</string>
+    <string name="atlasbefore_tr_stops">Точки пути</string>
+    <string name="atlasbefore_tr_start">Стоянка</string>
+    <string name="atlasbefore_tr_forest">Кедровый лес</string>
+    <string name="atlasbefore_tr_arch">Арка</string>
+    <string name="atlasbefore_tr_end">Мыс</string>
+    <string name="atlasbefore_tr_km0">0 км</string>
+    <string name="atlasbefore_tr_km1">3,2 км</string>
+    <string name="atlasbefore_tr_km2">6,1 км</string>
+    <string name="atlasbefore_tr_h0">0 м</string>
+    <string name="atlasbefore_tr_h1">80 м</string>
+    <string name="atlasbefore_tr_h2">160 м</string>
+    <string name="atlasbefore_tr_save">Сохранить маршрут</string>
+    <string name="atlasbefore_tr_saved">Маршрут сохранён</string>
+    <string name="atlasbefore_tr_unsave">Отменить сохранение</string>
+    <string name="atlasbefore_tr_map">Схема маршрута от стоянки до мыса</string>
+    <string name="atlasbefore_tr_scene">Скальная арка мыса Великан на берегу Охотского моря</string>
+</resources>

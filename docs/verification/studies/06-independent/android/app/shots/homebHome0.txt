@@ -1,0 +1,142 @@
+Printing with useUnmergedTree = 'true'
+Node #5981 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #5983 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+   IsTraversalGroup = 'true'
+   VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+   Actions = [ScrollBy, ScrollByOffset]
+    |-Node #5987 at (l=171.0, t=77.0, r=571.0, b=187.0)px
+    | Text = '[Квартира]'
+    | [Heading]
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5989 at (l=55.0, t=226.0, r=1111.0, b=380.0)px
+    | [SelectableGroup]
+    |  |-Node #5990 at (l=55.0, t=226.0, r=407.0, b=380.0)px
+    |  | Focused = 'false'
+    |  | Role = 'Tab'
+    |  | Selected = 'true'
+    |  | Actions = [OnClick, RequestFocus]
+    |  | MergeDescendants = 'true'
+    |  |  |-Node #5991 at (l=134.0, t=276.0, r=329.0, b=330.0)px
+    |  |    Text = '[Гостиная]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #5992 at (l=407.0, t=226.0, r=759.0, b=380.0)px
+    |  | Focused = 'false'
+    |  | Role = 'Tab'
+    |  | Selected = 'false'
+    |  | Actions = [OnClick, RequestFocus]
+    |  | MergeDescendants = 'true'
+    |  |  |-Node #5993 at (l=521.0, t=276.0, r=646.0, b=330.0)px
+    |  |    Text = '[Кухня]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #5994 at (l=759.0, t=226.0, r=1111.0, b=380.0)px
+    |    Focused = 'false'
+    |    Role = 'Tab'
+    |    Selected = 'false'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |     |-Node #5995 at (l=845.0, t=276.0, r=1026.0, b=330.0)px
+    |       Text = '[Спальня]'
+    |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #5998 at (l=55.0, t=501.0, r=581.0, b=672.0)px
+    | MergeDescendants = 'true'
+    |  |-Node #6002 at (l=174.0, t=505.0, r=409.0, b=550.0)px
+    |  | Text = '[Температура]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #6004 at (l=105.0, t=572.0, r=364.0, b=672.0)px
+    |    Text = '[22,5 °C]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6006 at (l=584.0, t=501.0, r=1111.0, b=672.0)px
+    | MergeDescendants = 'true'
+    |  |-Node #6010 at (l=703.0, t=505.0, r=905.0, b=550.0)px
+    |  | Text = '[Влажность]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #6012 at (l=634.0, t=572.0, r=808.0, b=672.0)px
+    |    Text = '[46 %]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6015 at (l=55.0, t=815.0, r=792.0, b=892.0)px
+    | Text = '[Освещение]'
+    | [Heading]
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6016 at (l=792.0, t=830.0, r=1111.0, b=878.0)px
+    | Text = '[Включено 1 из 4]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6019 at (l=55.0, t=936.0, r=563.0, b=1442.0)px, Tag: 'open'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #6023 at (l=381.0, t=966.0, r=530.0, b=1098.0)px
+    |  | ContentDescription = '[Над столом]'
+    |  | Focused = 'false'
+    |  | Role = 'Switch'
+    |  | ToggleableState = 'Off'
+    |  | Actions = [OnClick, RequestFocus]
+    |  | MergeDescendants = 'true'
+    |  |-Node #6027 at (l=99.0, t=1277.0, r=351.0, b=1331.0)px
+    |  | Text = '[Над столом]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #6030 at (l=99.0, t=1348.0, r=480.0, b=1393.0)px
+    |    Text = '[Выключено]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6032 at (l=602.0, t=936.0, r=1111.0, b=1442.0)px
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #6036 at (l=929.0, t=966.0, r=1078.0, b=1098.0)px
+    |  | ContentDescription = '[Торшер]'
+    |  | Focused = 'false'
+    |  | Role = 'Switch'
+    |  | ToggleableState = 'On'
+    |  | Actions = [OnClick, RequestFocus]
+    |  | MergeDescendants = 'true'
+    |  |-Node #6040 at (l=646.0, t=1277.0, r=808.0, b=1331.0)px
+    |  | Text = '[Торшер]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #6043 at (l=646.0, t=1348.0, r=1028.0, b=1393.0)px
+    |    Text = '[Включено · 35 %]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6047 at (l=55.0, t=1481.0, r=563.0, b=1987.0)px
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #6051 at (l=381.0, t=1511.0, r=530.0, b=1643.0)px
+    |  | ContentDescription = '[Подсветка полок]'
+    |  | Focused = 'false'
+    |  | Role = 'Switch'
+    |  | ToggleableState = 'Off'
+    |  | Actions = [OnClick, RequestFocus]
+    |  | MergeDescendants = 'true'
+    |  |-Node #6055 at (l=99.0, t=1822.0, r=467.0, b=1876.0)px
+    |  | Text = '[Подсветка полок]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #6058 at (l=99.0, t=1893.0, r=480.0, b=1938.0)px
+    |    Text = '[Выключено]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6060 at (l=602.0, t=1481.0, r=1111.0, b=1987.0)px
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #6064 at (l=929.0, t=1511.0, r=1078.0, b=1643.0)px
+    |  | ContentDescription = '[Бра у дивана]'
+    |  | Focused = 'false'
+    |  | Role = 'Switch'
+    |  | ToggleableState = 'Off'
+    |  | Actions = [OnClick, RequestFocus]
+    |  | MergeDescendants = 'true'
+    |  |-Node #6068 at (l=646.0, t=1822.0, r=920.0, b=1876.0)px
+    |  | Text = '[Бра у дивана]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #6071 at (l=646.0, t=1893.0, r=1028.0, b=1938.0)px
+    |    Text = '[Выключено]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6074 at (l=55.0, t=2048.0, r=1111.0, b=2208.0)px
+      Focused = 'false'
+      Role = 'Button'
+      Actions = [OnClick, RequestFocus]
+      MergeDescendants = 'true'
+       |-Node #6077 at (l=335.0, t=2102.0, r=918.0, b=2154.0)px
+         Text = '[Выключить свет в гостиной]'
+         Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

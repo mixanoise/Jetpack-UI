@@ -1,0 +1,222 @@
+[
+  {
+    "id": "NAV-001",
+    "title": "Single-root flow",
+    "tags": [
+      "compact",
+      "utility-first"
+    ],
+    "recipe": "State-owned current route and Back",
+    "avoid": "Manual screen flags diverge",
+    "verify": "One visible route"
+  },
+  {
+    "id": "NAV-002",
+    "title": "Hierarchical stack",
+    "tags": [
+      "navigation",
+      "detail"
+    ],
+    "recipe": "Push detail, pop to previous, stable arguments",
+    "avoid": "Back always home",
+    "verify": "Back restores source"
+  },
+  {
+    "id": "NAV-003",
+    "title": "Bottom destinations",
+    "tags": [
+      "compact",
+      "navigation"
+    ],
+    "recipe": "Independent top-level routes with labeled selectable tabs",
+    "avoid": "Reset all tabs on switch",
+    "verify": "Each stack retained as specified"
+  },
+  {
+    "id": "NAV-004",
+    "title": "Navigation rail",
+    "tags": [
+      "adaptive",
+      "navigation"
+    ],
+    "recipe": "Custom side column on expanded width",
+    "avoid": "Material adaptive dependency",
+    "verify": "Selected route preserved"
+  },
+  {
+    "id": "NAV-005",
+    "title": "Drawer navigation",
+    "tags": [
+      "navigation",
+      "adaptive"
+    ],
+    "recipe": "Custom overlay and explicit menu/dismiss",
+    "avoid": "Gesture-only access",
+    "verify": "Keyboard and Back close"
+  },
+  {
+    "id": "NAV-006",
+    "title": "List-detail route",
+    "tags": [
+      "adaptive",
+      "detail"
+    ],
+    "recipe": "Selected ID + compact stack, wide pane",
+    "avoid": "Duplicate navigation state",
+    "verify": "Resize preserves selection"
+  },
+  {
+    "id": "NAV-007",
+    "title": "Three-pane navigation",
+    "tags": [
+      "adaptive",
+      "productivity"
+    ],
+    "recipe": "Navigation/list/detail based on width",
+    "avoid": "Unconditional 3 panes",
+    "verify": "Collapse retains context"
+  },
+  {
+    "id": "NAV-008",
+    "title": "Tab subroutes",
+    "tags": [
+      "selection",
+      "navigation"
+    ],
+    "recipe": "Local selected tab under parent destination",
+    "avoid": "Tabs treated as global stack",
+    "verify": "Back behavior documented"
+  },
+  {
+    "id": "NAV-009",
+    "title": "Wizard route",
+    "tags": [
+      "form",
+      "navigation"
+    ],
+    "recipe": "Step ID, draft state, validated next",
+    "avoid": "Skipping required step",
+    "verify": "Back preserves data"
+  },
+  {
+    "id": "NAV-010",
+    "title": "Modal route",
+    "tags": [
+      "modal",
+      "navigation"
+    ],
+    "recipe": "Overlay with top-layer Back and focus",
+    "avoid": "Background input leaks",
+    "verify": "Dismiss only top layer"
+  },
+  {
+    "id": "NAV-011",
+    "title": "Deep link",
+    "tags": [
+      "navigation",
+      "state"
+    ],
+    "recipe": "Validate route args, initialize required parent context",
+    "avoid": "Untrusted args directly used",
+    "verify": "Invalid link recoverable"
+  },
+  {
+    "id": "NAV-012",
+    "title": "Authentication gate",
+    "tags": [
+      "auth",
+      "navigation"
+    ],
+    "recipe": "Pending destination restored after sign-in",
+    "avoid": "Loop on expired session",
+    "verify": "Cancel exits safely"
+  },
+  {
+    "id": "NAV-013",
+    "title": "Account switch",
+    "tags": [
+      "auth",
+      "navigation"
+    ],
+    "recipe": "Reset account-specific route state appropriately",
+    "avoid": "Old account data visible",
+    "verify": "Selected identity matches content"
+  },
+  {
+    "id": "NAV-014",
+    "title": "Search route",
+    "tags": [
+      "search",
+      "navigation"
+    ],
+    "recipe": "Query state and result destination",
+    "avoid": "Back discards search",
+    "verify": "Query restored"
+  },
+  {
+    "id": "NAV-015",
+    "title": "Nested detail",
+    "tags": [
+      "detail",
+      "navigation"
+    ],
+    "recipe": "Typed parent/item identity, scoped actions",
+    "avoid": "Lost parent context",
+    "verify": "Return correct parent"
+  },
+  {
+    "id": "NAV-016",
+    "title": "External intent return",
+    "tags": [
+      "utility",
+      "navigation"
+    ],
+    "recipe": "Record pending action, resume safely",
+    "avoid": "Assuming result exists",
+    "verify": "Cancel handled"
+  },
+  {
+    "id": "NAV-017",
+    "title": "Predictive Back",
+    "tags": [
+      "navigation",
+      "motion"
+    ],
+    "recipe": "Use supported system Back APIs, fallback ordinary Back",
+    "avoid": "Intercept every gesture blindly",
+    "verify": "Preview/commit agree"
+  },
+  {
+    "id": "NAV-018",
+    "title": "Unsaved route guard",
+    "tags": [
+      "form",
+      "recovery"
+    ],
+    "recipe": "Check dirty state before leaving",
+    "avoid": "Prompt always",
+    "verify": "No loss on cancel"
+  },
+  {
+    "id": "NAV-019",
+    "title": "Error destination",
+    "tags": [
+      "recovery",
+      "navigation"
+    ],
+    "recipe": "Explain failed route, safe return/retry",
+    "avoid": "Dead-end screen",
+    "verify": "Recovery route available"
+  },
+  {
+    "id": "NAV-020",
+    "title": "Restore route state",
+    "tags": [
+      "navigation",
+      "state"
+    ],
+    "recipe": "Save minimal route IDs and arguments",
+    "avoid": "Serialize whole screen",
+    "verify": "Recreated destination valid"
+  }
+]

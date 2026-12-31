@@ -1,0 +1,50 @@
+{
+  "CHANGELOG.md": {
+    "before": "52c7885482d3a809f3b1d9c09312de9762bf46c13e45c75fb127b444fcb825c6",
+    "after": "5383f329dc8fc73fbd6177c01396c81dbec1e361bf7eb548c852acb8f555eb16"
+  },
+  "README.md": {
+    "before": "98b857aa56dfe772425d5af62831d345516bf31daa83a478ca93e5b97d8a1365",
+    "after": "4bec3031af762fc4d8e2d7c2086632306a4300760ceb6f91da29d46e6614332d"
+  },
+  "SKILL.md": {
+    "before": "0280bd8ef16d3d533fbe6d306f30b053a85a38b6e89b705892f6d6c777d3f084",
+    "after": "586d964987dbc7755c8525edc8f055d19b305dc35ae9f14ea7aba474692cf894"
+  },
+  "agents/openai.yaml": {
+    "before": "5d44b07962c407aefe65a5c712e3e8234518278234b8da9c3be65a5446384d11",
+    "after": "864d6fc53498741c4aaeadb6bfbc6c13180f332804cf54701582f0897822549b"
+  },
+  "references/design-pattern-library.md": {
+    "before": "d3c9ad800ebeb36b38ca083b83a26bb57bbec56f05c588ee96f7338b39731c86",
+    "after": "453a8c845d9a95a4d3752b2553b79f1bf1261bf4aa4a433159ca8f695022b596"
+  },
+  "references/fast-previews.md": {
+    "before": "a6fae62e1deb9335972b27c5b2d332469298aa074e72101784300bb1f46257e8",
+    "after": "e495161e26d10d3ab3be9b2a932f637d5d39d803b9bb31ad49fd304b714abe1e"
+  },
+  "references/product-alternatives.md": {
+    "before": null,
+    "after": "b9f4d06af876225cf36f326a59105b419798b437b79aaa78e8c355003f121b45"
+  },
+  "references/product-ui.md": {
+    "before": "59eac3f0c0bc749c3dfd0b6cfb4a9ed7c798f260ebb2f4abfa101e2fc34b33e2",
+    "after": "1c43963f61d086fdf420bbdc2d5d5f6300a1764e55b6b652e4c159fa84aa5171"
+  },
+  "references/visual-critic.md": {
+    "before": "30f3324ea1494d9124cd547d167fd17b16e78d70652712ede8e2e931e33a18ec",
+    "after": "9773d34f31e5ae3aaf2b6780c81eca47749b1374081ec53ff94adac8ae867178"
+  },
+  "scripts/product_options.py": {
+    "before": null,
+    "after": "acd43602b6a0b4e20e1220a712c2617d5e90505ba6b58dc1c73edef2d940ed0c"
+  },
+  "tests/product-ui.md": {
+    "before": "b949b60898cd169c7b800346c2ed289ebd6863d9d8a84ffb7acf3ef70062222e",
+    "after": "cfc8eb1bdc501bdf07885bd5612566a4fddf560de883ce8b89c7310480cfb2aa"
+  },
+  "tests/test_product_options.py": {
+    "before": null,
+    "after": "0aec0dbe5ea39551a023379bff8db7d2b77c34ba406b38f9f733a0095d49c29d"
+  }
+}

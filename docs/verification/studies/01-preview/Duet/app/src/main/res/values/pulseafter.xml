@@ -1,0 +1,23 @@
+<resources>
+    <string name="pulseafter_pulse_brand">ИМПУЛЬС</string>
+    <string name="pulseafter_pulse_day">Пятница, 18 июля</string>
+    <string name="pulseafter_pulse_place">Порт</string>
+    <string name="pulseafter_pulse_address">Набережная, 12</string>
+    <string name="pulseafter_pulse_artist">ORBITAL FORM</string>
+    <string name="pulseafter_pulse_range">21:30–22:45</string>
+    <string name="pulseafter_pulse_genre">Электроника</string>
+    <string name="pulseafter_pulse_duration">75 минут</string>
+    <string name="pulseafter_pulse_stage_one">Сцена 01</string>
+    <string name="pulseafter_pulse_stage_two">Сцена 02</string>
+    <string name="pulseafter_pulse_other">ЕЩЁ В ПРОГРАММЕ</string>
+    <string name="pulseafter_pulse_selva">SELVA</string>
+    <string name="pulseafter_pulse_early">19:00</string>
+    <string name="pulseafter_pulse_tide">LOW TIDE</string>
+    <string name="pulseafter_pulse_late">23:00</string>
+    <string name="pulseafter_pulse_description">Два синтезатора и живые ударные. Полевая запись морского порта превращается в танцевальный ритм.</string>
+    <string name="pulseafter_pulse_open">Открыть описание сета</string>
+    <string name="pulseafter_pulse_back">К афише</string>
+    <string name="pulseafter_pulse_add">Добавить в план</string>
+    <string name="pulseafter_pulse_added">В плане</string>
+    <string name="pulseafter_pulse_remove">Убрать из плана</string>
+</resources>

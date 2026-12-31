@@ -1,0 +1,32 @@
+<resources>
+    <string name="bloomafter_moti">Моти</string>
+    <string name="bloomafter_collection">Завтрак выходного дня</string>
+    <string name="bloomafter_pancakes">Ягодные панкейки</string>
+    <string name="bloomafter_duration">25 мин</string>
+    <string name="bloomafter_servings">2 порции</string>
+    <string name="bloomafter_difficulty">Легко</string>
+    <string name="bloomafter_other_ideas">Ещё идеи</string>
+    <string name="bloomafter_toast">Тост с авокадо</string>
+    <string name="bloomafter_toast_duration">10 мин</string>
+    <string name="bloomafter_oatmeal">Грушевая каша</string>
+    <string name="bloomafter_oatmeal_duration">15 мин</string>
+    <string name="bloomafter_ingredients">Ингредиенты</string>
+    <string name="bloomafter_quantity">на 2 порции</string>
+    <string name="bloomafter_flour">Мука</string>
+    <string name="bloomafter_flour_amount">150 г</string>
+    <string name="bloomafter_milk">Молоко</string>
+    <string name="bloomafter_milk_amount">200 мл</string>
+    <string name="bloomafter_egg">Яйцо</string>
+    <string name="bloomafter_egg_amount">1 шт.</string>
+    <string name="bloomafter_berries">Ягоды</string>
+    <string name="bloomafter_berries_amount">80 г</string>
+    <string name="bloomafter_baking_powder">Разрыхлитель</string>
+    <string name="bloomafter_powder_amount">1 ч. л.</string>
+    <string name="bloomafter_method">Как готовить</string>
+    <string name="bloomafter_instructions">Смешайте тесто. Обжарьте панкейки по 2 минуты с каждой стороны и подайте с ягодами.</string>
+    <string name="bloomafter_save_recipe">В избранное</string>
+    <string name="bloomafter_saved_recipe">В избранном</string>
+    <string name="bloomafter_remove_recipe">Убрать из избранного</string>
+    <string name="bloomafter_open_recipe">Открыть рецепт</string>
+    <string name="bloomafter_back_to_collection">Назад к подборке</string>
+</resources>

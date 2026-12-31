@@ -1,0 +1,98 @@
+Printing with useUnmergedTree = 'true'
+Node #298 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #468 at (l=22.0, t=17.0, r=372.0, b=149.0)px, Tag: 'back'
+ | Focused = 'false'
+ | Role = 'Button'
+ | Actions = [OnClick, RequestFocus]
+ | MergeDescendants = 'true'
+ |  |-Node #471 at (l=133.0, t=57.0, r=344.0, b=109.0)px
+ |    Text = '[Входящие]'
+ |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #473 at (l=1012.0, t=17.0, r=1144.0, b=149.0)px, Tag: 'action'
+ | ContentDescription = '[Убрать из избранного]'
+ | Focused = 'false'
+ | Role = 'Checkbox'
+ | ToggleableState = 'On'
+ | Actions = [OnClick, RequestFocus]
+ | MergeDescendants = 'true'
+ |-Node #475 at (l=0.0, t=166.0, r=1166.0, b=2163.0)px
+ | CollectionInfo = 'androidx.compose.ui.semantics.CollectionInfo@58996104'
+ | IsTraversalGroup = 'true'
+ | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ | Actions = [GetScrollViewportLength, IndexForKey, ScrollBy, ScrollByOffset, ScrollToIndex]
+ |  |-Node #490 at (l=55.0, t=183.0, r=747.0, b=266.0)px
+ |  | Text = '[Айдентика «Севера»]'
+ |  | [Heading]
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #495 at (l=55.0, t=369.0, r=171.0, b=485.0)px
+ |  | ClearAndSetSemantics = 'true'
+ |  |  |-Node #496 at (l=85.0, t=403.0, r=142.0, b=451.0)px
+ |  |    Text = '[АЛ]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #499 at (l=204.0, t=380.0, r=471.0, b=432.0)px
+ |  | Text = '[Анна Левина]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #500 at (l=204.0, t=432.0, r=537.0, b=474.0)px
+ |  | Text = '[anna@sever.example]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #501 at (l=1023.0, t=369.0, r=1111.0, b=411.0)px
+ |  | Text = '[09:15]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #503 at (l=55.0, t=521.0, r=1111.0, b=705.0)px
+ |  | Text = '[Привет! Посмотрели оба варианта знака. Больше нравится второй, но на маленькой бирке буквы стоят слишком близко.]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #508 at (l=55.0, t=808.0, r=171.0, b=924.0)px
+ |  | ClearAndSetSemantics = 'true'
+ |  |  |-Node #509 at (l=90.0, t=842.0, r=136.0, b=890.0)px
+ |  |    Text = '[ЕГ]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #512 at (l=204.0, t=819.0, r=267.0, b=871.0)px
+ |  | Text = '[Вы]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #513 at (l=204.0, t=871.0, r=520.0, b=913.0)px
+ |  | Text = '[Кому: Анна Левина]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #514 at (l=1023.0, t=808.0, r=1111.0, b=850.0)px
+ |  | Text = '[09:48]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #516 at (l=55.0, t=960.0, r=1111.0, b=1144.0)px
+ |  | Text = '[Привет, Аня! Увеличила расстояние между буквами и обновила макет. На последней странице есть пример в масштабе 1:1.]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #521 at (l=55.0, t=1247.0, r=171.0, b=1363.0)px
+ |  | ClearAndSetSemantics = 'true'
+ |  |  |-Node #522 at (l=85.0, t=1281.0, r=142.0, b=1329.0)px
+ |  |    Text = '[АЛ]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #525 at (l=204.0, t=1258.0, r=471.0, b=1310.0)px
+ |  | Text = '[Анна Левина]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #526 at (l=204.0, t=1310.0, r=537.0, b=1352.0)px
+ |  | Text = '[anna@sever.example]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #527 at (l=1023.0, t=1247.0, r=1111.0, b=1289.0)px
+ |  | Text = '[10:42]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #529 at (l=55.0, t=1399.0, r=1111.0, b=1781.0)px
+ |    Text = '[Теперь всё читается, даже на узкой бирке. Оставляем этот вариант.
+
+Сможешь до 16:00 прислать логотип в кривых и отдельно версию для тиснения? Завтра утром отдаём тираж в печать.]'
+ |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #478 at (l=50.0, t=2205.0, r=1116.0, b=2354.0)px
+   ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+   ContentDescription = '[Ответить]'
+   EditableText = ''
+   Focused = 'false'
+   ImeAction = 'Default'
+   InputText = ''
+   IsEditable = 'true'
+   TextSelectionRange = 'TextRange(0, 0)'
+   Actions = [GetTextLayoutResult, InsertTextAtCursor, OnAutofillText, OnClick, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+   MergeDescendants = 'true'
+    |-Node #484 at (l=178.0, t=2254.0, r=368.0, b=2306.0)px
+    | ClearAndSetSemantics = 'true'
+    |-Node #487 at (l=984.0, t=2214.0, r=1116.0, b=2346.0)px
+      ContentDescription = '[Отправить ответ]'
+      Role = 'Button'
+      [Disabled]
+      Actions = [OnClick]
+      MergeDescendants = 'true'

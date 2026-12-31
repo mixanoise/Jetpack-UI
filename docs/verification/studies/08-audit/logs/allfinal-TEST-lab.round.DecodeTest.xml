@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.DecodeTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-31T18:52:26" hostname="local" time="2.354">
+  <properties/>
+  <testcase name="photos" classname="lab.round.DecodeTest" time="2.354"/>
+  <system-out><![CDATA[EXTRA SAME_PIXELS true decode4ms=[200, 241, 353, 208, 192, 185, 194] median=200 decode1ms=[63, 61, 75, 66, 50, 52, 57] median=61
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,19 @@
+test_added_file_refused (test_release_tools.ReleaseToolTests.test_added_file_refused) ... ok
+test_cli_defaults_to_codex (test_release_tools.ReleaseToolTests.test_cli_defaults_to_codex) ... ok
+test_codex_install (test_release_tools.ReleaseToolTests.test_codex_install) ... ok
+test_downgrade_refused (test_release_tools.ReleaseToolTests.test_downgrade_refused) ... ok
+test_foreign_adapter_rejected_before_install_or_package (test_release_tools.ReleaseToolTests.test_foreign_adapter_rejected_before_install_or_package) ... ok
+test_local_edits_refused (test_release_tools.ReleaseToolTests.test_local_edits_refused) ... ok
+test_package_reject_inside_source (test_release_tools.ReleaseToolTests.test_package_reject_inside_source) ... ok
+test_package_reproducible (test_release_tools.ReleaseToolTests.test_package_reproducible) ... ok
+test_plan_read_only (test_release_tools.ReleaseToolTests.test_plan_read_only) ... ok
+test_source_symlink (test_release_tools.ReleaseToolTests.test_source_symlink) ... ok
+test_target_symlink (test_release_tools.ReleaseToolTests.test_target_symlink) ... ok
+test_unmanaged_refused (test_release_tools.ReleaseToolTests.test_unmanaged_refused) ... ok
+test_unsupported_client (test_release_tools.ReleaseToolTests.test_unsupported_client) ... ok
+test_update_backup (test_release_tools.ReleaseToolTests.test_update_backup) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 6.836s
+
+OK

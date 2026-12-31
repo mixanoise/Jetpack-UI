@@ -1,0 +1,332 @@
+[
+  {
+    "id": "DAT-001",
+    "title": "Single KPI",
+    "tags": [
+      "data-first",
+      "dashboard"
+    ],
+    "recipe": "BasicText value/unit/period plus context",
+    "avoid": "Number without unit",
+    "verify": "Value and period clear"
+  },
+  {
+    "id": "DAT-002",
+    "title": "KPI delta",
+    "tags": [
+      "data-first",
+      "finance"
+    ],
+    "recipe": "Signed delta + basis and period",
+    "avoid": "Color-only change",
+    "verify": "Direction text visible"
+  },
+  {
+    "id": "DAT-003",
+    "title": "Sparkline",
+    "tags": [
+      "data-first",
+      "finance"
+    ],
+    "recipe": "Canvas trend with textual start/end",
+    "avoid": "No scale context",
+    "verify": "Time range labeled"
+  },
+  {
+    "id": "DAT-004",
+    "title": "Line chart",
+    "tags": [
+      "data-first",
+      "trend"
+    ],
+    "recipe": "Canvas axes, points, missing gaps",
+    "avoid": "Joining missing data",
+    "verify": "Gap visible"
+  },
+  {
+    "id": "DAT-005",
+    "title": "Area chart",
+    "tags": [
+      "data-first",
+      "trend"
+    ],
+    "recipe": "Canvas line and baseline fill",
+    "avoid": "Distorting zero baseline",
+    "verify": "Baseline clear"
+  },
+  {
+    "id": "DAT-006",
+    "title": "Step chart",
+    "tags": [
+      "data-first",
+      "trend"
+    ],
+    "recipe": "Canvas step transitions at change times",
+    "avoid": "Interpolating discrete states",
+    "verify": "Step timing correct"
+  },
+  {
+    "id": "DAT-007",
+    "title": "Vertical bars",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Canvas or layout bars with axis",
+    "avoid": "Truncated baseline",
+    "verify": "Magnitude comparison valid"
+  },
+  {
+    "id": "DAT-008",
+    "title": "Horizontal bars",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Row labels and proportional bars",
+    "avoid": "Labels truncated",
+    "verify": "Long labels readable"
+  },
+  {
+    "id": "DAT-009",
+    "title": "Grouped bars",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Cluster bars by category and series",
+    "avoid": "Color-only series",
+    "verify": "Legend and values available"
+  },
+  {
+    "id": "DAT-010",
+    "title": "Stacked bars",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Segments with category and total",
+    "avoid": "Mixed units in stack",
+    "verify": "Segments sum correctly"
+  },
+  {
+    "id": "DAT-011",
+    "title": "Percent stacked bars",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Normalize each group, report denominator",
+    "avoid": "Zero total divided",
+    "verify": "Zero groups handled"
+  },
+  {
+    "id": "DAT-012",
+    "title": "Diverging bars",
+    "tags": [
+      "data-first",
+      "finance"
+    ],
+    "recipe": "Bars centered at zero for signed values",
+    "avoid": "Unsigned direction",
+    "verify": "Signs and zero explicit"
+  },
+  {
+    "id": "DAT-013",
+    "title": "Donut allocation",
+    "tags": [
+      "data-first",
+      "finance"
+    ],
+    "recipe": "Canvas arcs + textual category shares",
+    "avoid": "Too many thin slices",
+    "verify": "Shares reconcile"
+  },
+  {
+    "id": "DAT-014",
+    "title": "Pie alternative",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Sorted labeled bars for composition",
+    "avoid": "Decoration replaces data",
+    "verify": "Categories and share visible"
+  },
+  {
+    "id": "DAT-015",
+    "title": "Scatter plot",
+    "tags": [
+      "data-first",
+      "analysis"
+    ],
+    "recipe": "Canvas x/y scales + accessible table",
+    "avoid": "Implied causal relation",
+    "verify": "Axes and units labeled"
+  },
+  {
+    "id": "DAT-016",
+    "title": "Bubble plot",
+    "tags": [
+      "data-first",
+      "analysis"
+    ],
+    "recipe": "Area proportional to third variable",
+    "avoid": "Radius proportional instead",
+    "verify": "Size legend accurate"
+  },
+  {
+    "id": "DAT-017",
+    "title": "Histogram",
+    "tags": [
+      "data-first",
+      "analysis"
+    ],
+    "recipe": "Bins and frequency bars",
+    "avoid": "Unequal bins without explanation",
+    "verify": "Bin boundaries explicit"
+  },
+  {
+    "id": "DAT-018",
+    "title": "Heatmap",
+    "tags": [
+      "data-first",
+      "calendar"
+    ],
+    "recipe": "Grid with labeled scale and text alternative",
+    "avoid": "Color-only intensity",
+    "verify": "Cell value accessible"
+  },
+  {
+    "id": "DAT-019",
+    "title": "Calendar activity",
+    "tags": [
+      "data-first",
+      "productivity"
+    ],
+    "recipe": "Date grid plus accessible summary/list",
+    "avoid": "Unknown days treated zero",
+    "verify": "Missing distinct from zero"
+  },
+  {
+    "id": "DAT-020",
+    "title": "Progress to goal",
+    "tags": [
+      "data-first",
+      "progress"
+    ],
+    "recipe": "Canvas bar/ring + current and target",
+    "avoid": "Overgoal clipped silently",
+    "verify": "Overgoal explicit"
+  },
+  {
+    "id": "DAT-021",
+    "title": "Gauge alternative",
+    "tags": [
+      "data-first",
+      "progress"
+    ],
+    "recipe": "Linear range with thresholds and value",
+    "avoid": "Decorative dial only",
+    "verify": "Thresholds named"
+  },
+  {
+    "id": "DAT-022",
+    "title": "Range band",
+    "tags": [
+      "data-first",
+      "trend"
+    ],
+    "recipe": "Canvas lower/upper bounds and line",
+    "avoid": "Band meaning unclear",
+    "verify": "Bounds labeled"
+  },
+  {
+    "id": "DAT-023",
+    "title": "Error bars",
+    "tags": [
+      "data-first",
+      "analysis"
+    ],
+    "recipe": "Canvas point/bar + interval and meaning",
+    "avoid": "Unspecified uncertainty",
+    "verify": "Interval type clear"
+  },
+  {
+    "id": "DAT-024",
+    "title": "Waterfall",
+    "tags": [
+      "data-first",
+      "finance"
+    ],
+    "recipe": "Signed deltas with cumulative connectors",
+    "avoid": "Wrong running total",
+    "verify": "End reconciles"
+  },
+  {
+    "id": "DAT-025",
+    "title": "Funnel",
+    "tags": [
+      "data-first",
+      "analytics"
+    ],
+    "recipe": "Stage counts and denominator",
+    "avoid": "Widths distort proportions",
+    "verify": "Conversion basis explicit"
+  },
+  {
+    "id": "DAT-026",
+    "title": "Leaderboard",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Ranked rows, score, tie policy",
+    "avoid": "Rank without metric",
+    "verify": "Tie policy visible"
+  },
+  {
+    "id": "DAT-027",
+    "title": "Comparison table",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Aligned columns and row headers; scroll fallback",
+    "avoid": "Different units",
+    "verify": "Comparable units normalized"
+  },
+  {
+    "id": "DAT-028",
+    "title": "Timeline chart",
+    "tags": [
+      "data-first",
+      "history"
+    ],
+    "recipe": "Ordered events and time axis/list",
+    "avoid": "Overlapping unreadable labels",
+    "verify": "All events reachable"
+  },
+  {
+    "id": "DAT-029",
+    "title": "Distribution summary",
+    "tags": [
+      "data-first",
+      "analysis"
+    ],
+    "recipe": "Median, range, quartiles + labels",
+    "avoid": "Mean presented as median",
+    "verify": "Definitions explicit"
+  },
+  {
+    "id": "DAT-030",
+    "title": "Accessible chart table",
+    "tags": [
+      "accessibility",
+      "data-first"
+    ],
+    "recipe": "LazyColumn rows with same underlying values",
+    "avoid": "Table diverges from chart",
+    "verify": "Data and totals match"
+  }
+]

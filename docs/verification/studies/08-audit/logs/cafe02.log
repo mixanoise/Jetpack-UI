@@ -1,0 +1,160 @@
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :app:generateDebugUnitTestConfig UP-TO-DATE
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+
+> Task :app:compileDebugUnitTestKotlin
+w: file:///<workspace>/work/audit/android/app/src/test/java/ControlsTest.kt:46:25 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///<workspace>/work/audit/android/app/src/test/java/Trial.kt:38:29 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :app:testDebugUnitTest
+
+FlowTest > keyboardFocus STANDARD_OUT
+    EXTRA Semantics focus independent of selection OK
+
+FlowTest > keyboardFocus PASSED
+
+FlowTest > hotOatAndReturn STANDARD_OUT
+    EXTRA layout two-oat Меню size=124 x 52 widthExcessPx=807.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat Настройки для всех чашек size=482 x 45 widthExcessPx=325.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat Капучино size=483 x 116 widthExcessPx=573.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat Молоко size=198 x 64 widthExcessPx=858.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat Обычное size=185 x 52 widthExcessPx=307.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat Овсяное +50 ₽ size=303 x 52 widthExcessPx=121.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat Объём size=173 x 64 widthExcessPx=883.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat 260 ₽ size=129 x 58 widthExcessPx=827.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat 310 ₽ size=129 x 58 widthExcessPx=827.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat 360 ₽ size=130 x 58 widthExcessPx=826.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat 720 ₽ size=165 x 74 widthExcessPx=891.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat Капучино · 400 мл size=391 x 54 widthExcessPx=665.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat Овсяное молоко size=319 x 48 widthExcessPx=737.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout two-oat 2 size=32 x 64 widthExcessPx=490.0 heightExcessPx=0.0 maxLines=false
+    EXTRA two-oat layoutsChecked=18
+
+FlowTest > hotOatAndReturn FAILED
+    java.lang.IllegalStateException: Text overflow in two-oat [Меню, Настройки для всех чашек, Капучино, Молоко, Обычное, Овсяное +50 ₽, Объём, 260 ₽, 310 ₽, 360 ₽, 720 ₽, Капучино · 400 мл, Овсяное молоко, 2]
+        at lab.round.FlowTest.textLayout(FlowTest.kt:71)
+        at lab.round.FlowTest.hotOatAndReturn(FlowTest.kt:92)
+
+FlowTest > largeTypeAndRtl STANDARD_OUT
+    EXTRA layout RTL-home Зерно size=324 x 135 widthExcessPx=468.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home Большая, 12 size=322 x 66 widthExcessPx=403.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home Самовывоз через 10 минут size=683 x 63 widthExcessPx=109.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home Все size=97 x 67 widthExcessPx=2.1474835E9 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home Горячие size=217 x 67 widthExcessPx=2.1474834E9 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home Холодные size=273 x 67 widthExcessPx=2.1474834E9 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home от 210 ₽ size=222 x 67 widthExcessPx=254.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home 280 ₽ size=148 x 67 widthExcessPx=328.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home 170 ₽ size=148 x 67 widthExcessPx=328.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home 320 ₽ size=148 x 67 widthExcessPx=328.0 heightExcessPx=0.0 maxLines=false
+    EXTRA layout RTL-home 0 ₽ size=95 x 76 widthExcessPx=598.0 heightExcessPx=0.0 maxLines=false
+    EXTRA RTL-home layoutsChecked=16
+
+FlowTest > largeTypeAndRtl FAILED
+    java.lang.IllegalStateException: Text overflow in RTL-home [Зерно, Большая, 12, Самовывоз через 10 минут, Все, Горячие, Холодные, от 210 ₽, 280 ₽, 170 ₽, 320 ₽, 0 ₽]
+        at lab.round.FlowTest.textLayout(FlowTest.kt:71)
+        at lab.round.FlowTest.largeTypeAndRtl(FlowTest.kt:128)
+
+FlowTest > directEntry STANDARD_OUT
+    EXTRA direct-entry active detail and return OK
+
+FlowTest > directEntry PASSED
+
+BatchPreviews > render STANDARD_OUT
+    PREVIEW_DIR shots\preview-14144492036689939188
+    SNAP example Home0 draw_ms=291 total_ms=607
+    SNAP example Home1 draw_ms=41 total_ms=359
+    SNAP example Detail0 draw_ms=29 total_ms=304
+    SNAP example Detail1 draw_ms=30 total_ms=407
+    BATCH example duration_ms=1694 overall_ms=1744
+
+BatchPreviews > render PASSED
+
+ControlsTest > dark STANDARD_OUT
+    EXTRA dark/secondary changedPx=135644
+    EXTRA dark/choice changedPx=135640
+    EXTRA dark/chosen changedPx=135644
+    EXTRA dark/primary changedPx=135644
+    EXTRA dark/toggle changedPx=127298
+    EXTRA dark/motion changedPx=29120
+    EXTRA cancelled, selected, reduced motion, disabled during touch OK dark
+
+ControlsTest > dark PASSED
+
+ControlsTest > light STANDARD_OUT
+    EXTRA light/secondary changedPx=135644
+    EXTRA light/choice changedPx=135640
+    EXTRA light/chosen changedPx=135644
+    EXTRA light/primary changedPx=135644
+    EXTRA light/toggle changedPx=127289
+    EXTRA light/motion changedPx=29120
+    EXTRA cancelled, selected, reduced motion, disabled during touch OK light
+
+ControlsTest > light PASSED
+
+DecodeTest > photos STANDARD_OUT
+    EXTRA SAME_PIXELS true decode4ms=[192, 203, 227, 189, 188, 221, 216] median=203 decode1ms=[52, 53, 64, 54, 52, 54, 54] median=54
+
+DecodeTest > photos PASSED
+
+Trial > order STANDARD_OUT
+    SNAP regular Home0 1308
+    SNAP regular Detail0 2079
+    SNAP regular Detail1 2789
+    SNAP regular Home1 3985
+
+Trial > order PASSED
+
+Trial > compact STANDARD_OUT
+    SNAP compact Home0 537
+    SNAP compact Detail0 820
+    SNAP compact Detail1 1026
+    SNAP compact Home1 1573
+
+Trial > compact PASSED
+
+10 tests completed, 2 failed
+
+> Task :app:testDebugUnitTest FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///<workspace>/work/audit/android/app/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 1m 10s
+26 actionable tasks: 5 executed, 21 up-to-date
+Elapsed: 70711

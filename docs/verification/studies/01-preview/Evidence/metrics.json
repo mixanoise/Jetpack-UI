@@ -1,0 +1,1983 @@
+{
+  "atlasBefore": {
+    "Home": {
+      "off": {
+        "png": "screens/atlasBefore/home0.png",
+        "method": "lab.duet.atlasbefore.FramesKt.atlasBeforeHome0",
+        "sha256": "faf27837bab6b75a39721caccfa0ca496039f82185334b7469b2e2ecf20cfab3",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 151,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 488,
+            "w": 1044,
+            "h": 1013,
+            "widthDp": 379.6,
+            "heightDp": 368.4,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "1 ч 30 мин",
+          "2 ч",
+          "3 ч 10 мин",
+          "320 м",
+          "4,1 км",
+          "5,2 км",
+          "8,4 км",
+          "Бухта Тихая",
+          "Выходные у моря",
+          "ЕЩЁ В ПОДБОРКЕ",
+          "Маяк Анива",
+          "Мыс Великан",
+          "ПОДБОРКА № 01",
+          "Сахалин",
+          "Средний",
+          "Тропа"
+        ]
+      },
+      "on": {
+        "png": "screens/atlasBefore/home1.png",
+        "method": "lab.duet.atlasbefore.FramesKt.atlasBeforeHome1",
+        "sha256": "dbe648c8174843f013f54b0a2caa1b030b1fe2233775e245c0184c10c99ecd72",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 158,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 488,
+            "w": 1044,
+            "h": 1013,
+            "widthDp": 379.6,
+            "heightDp": 368.4,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "1 ч 30 мин",
+          "2 ч",
+          "3 ч 10 мин",
+          "320 м",
+          "4,1 км",
+          "5,2 км",
+          "8,4 км",
+          "Бухта Тихая",
+          "Выходные у моря",
+          "ЕЩЁ В ПОДБОРКЕ",
+          "Маршрут сохранён",
+          "Маяк Анива",
+          "Мыс Великан",
+          "ПОДБОРКА № 01",
+          "Сахалин",
+          "Средний",
+          "Тропа"
+        ]
+      },
+      "changedPct": 1.983
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/atlasBefore/detail0.png",
+        "method": "lab.duet.atlasbefore.FramesKt.atlasBeforeDetail0",
+        "sha256": "e19c10b3572fcea4de50fffa22da82df750ab6f2c8311e3ab28ba1b8d8e8fea2",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 202,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 33,
+            "w": 282,
+            "h": 132,
+            "widthDp": 102.5,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 2189,
+            "w": 1044,
+            "h": 160,
+            "widthDp": 379.6,
+            "heightDp": 58.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "0 км",
+          "0 м",
+          "1",
+          "160 м",
+          "2",
+          "3",
+          "3 ч 10 мин",
+          "3,2 км",
+          "320 м",
+          "4",
+          "6,1 км",
+          "8,4 км",
+          "80 м",
+          "Арка",
+          "Время",
+          "Длина",
+          "Кедровый лес",
+          "Мыс",
+          "Мыс Великан",
+          "Подборка",
+          "Подъём",
+          "Профиль высоты",
+          "Сахалин",
+          "Сложность",
+          "Сохранить маршрут",
+          "Средний",
+          "Стоянка",
+          "Точки пути"
+        ]
+      },
+      "on": {
+        "png": "screens/atlasBefore/detail1.png",
+        "method": "lab.duet.atlasbefore.FramesKt.atlasBeforeDetail1",
+        "sha256": "06ceff01c6ef11466884aec54c1ab0124c5917955864d890ad36395956d9a842",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 207,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 33,
+            "w": 282,
+            "h": 132,
+            "widthDp": 102.5,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 2189,
+            "w": 1044,
+            "h": 160,
+            "widthDp": 379.6,
+            "heightDp": 58.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "0 км",
+          "0 м",
+          "1",
+          "160 м",
+          "2",
+          "3",
+          "3 ч 10 мин",
+          "3,2 км",
+          "320 м",
+          "4",
+          "6,1 км",
+          "8,4 км",
+          "80 м",
+          "Арка",
+          "Время",
+          "Длина",
+          "Кедровый лес",
+          "Маршрут сохранён",
+          "Мыс",
+          "Мыс Великан",
+          "Подборка",
+          "Подъём",
+          "Профиль высоты",
+          "Сахалин",
+          "Сложность",
+          "Средний",
+          "Стоянка",
+          "Точки пути"
+        ]
+      },
+      "changedPct": 6.177
+    }
+  },
+  "atlasAfter": {
+    "Home": {
+      "off": {
+        "png": "screens/atlasAfter/home0.png",
+        "method": "lab.duet.atlasafter.FramesKt.atlasAfterHome0",
+        "sha256": "60ce7fa9ec7568bd107d047197b6e6148ff43e8cdf998cb5bf7f4d6bf9ff34a2",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 129,
+        "controls": {
+          "open": {
+            "x": 0,
+            "y": 185,
+            "w": 1166,
+            "h": 1455,
+            "widthDp": 424.0,
+            "heightDp": 529.1,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "3 ч 10 мин",
+          "320 м",
+          "4,1 км  ·  1 ч 30 мин",
+          "5,2 км  ·  2 ч",
+          "8,4 км",
+          "Бухта Тихая",
+          "В пути",
+          "Выходные\nу моря",
+          "Длина",
+          "Ещё в подборке",
+          "Маяк Анива",
+          "Мыс Великан",
+          "ПЕШИЙ АТЛАС",
+          "Подъём",
+          "САХАЛИН",
+          "Средний",
+          "Тропа",
+          "Уровень"
+        ]
+      },
+      "on": {
+        "png": "screens/atlasAfter/home1.png",
+        "method": "lab.duet.atlasafter.FramesKt.atlasAfterHome1",
+        "sha256": "9deed9fd9def4f9f394b65bdd6936308d2a9a438b4a5fe6d635d28b2dcd767de",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 137,
+        "controls": {
+          "open": {
+            "x": 0,
+            "y": 185,
+            "w": 1166,
+            "h": 1455,
+            "widthDp": 424.0,
+            "heightDp": 529.1,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "3 ч 10 мин",
+          "320 м",
+          "4,1 км  ·  1 ч 30 мин",
+          "5,2 км  ·  2 ч",
+          "8,4 км",
+          "Бухта Тихая",
+          "В пути",
+          "Выходные\nу моря",
+          "Длина",
+          "Ещё в подборке",
+          "Маршрут сохранён",
+          "Маяк Анива",
+          "Мыс Великан",
+          "ПЕШИЙ АТЛАС",
+          "Подъём",
+          "САХАЛИН",
+          "Средний",
+          "Тропа",
+          "Уровень"
+        ]
+      },
+      "changedPct": 9.654
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/atlasAfter/detail0.png",
+        "method": "lab.duet.atlasafter.FramesKt.atlasAfterDetail0",
+        "sha256": "38e8300640fbbed318b4af7d81da3cbac06d88482ef986e46a6e8b1398c9e694",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 200,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 10,
+            "w": 945,
+            "h": 132,
+            "widthDp": 343.6,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 2200,
+            "w": 1044,
+            "h": 154,
+            "widthDp": 379.6,
+            "heightDp": 56.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "0 км",
+          "0 м",
+          "150 м",
+          "3 ч 10 мин",
+          "3,2 км",
+          "300 м",
+          "320 м",
+          "6,1 км",
+          "8,4 км",
+          "Арка",
+          "В пути",
+          "Выходные у моря",
+          "Длина",
+          "Кедровый лес",
+          "Мыс",
+          "Мыс Великан",
+          "Подъём",
+          "Профиль высоты",
+          "САХАЛИН",
+          "Сохранить маршрут",
+          "Средний",
+          "Стоянка",
+          "Схема",
+          "Точки пути",
+          "Уровень"
+        ]
+      },
+      "on": {
+        "png": "screens/atlasAfter/detail1.png",
+        "method": "lab.duet.atlasafter.FramesKt.atlasAfterDetail1",
+        "sha256": "31dafd6fabad0edc09d8853cb5ab5c424b78e8a066f327cd4560e3c0b5e07e6a",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 205,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 10,
+            "w": 945,
+            "h": 132,
+            "widthDp": 343.6,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 2200,
+            "w": 1044,
+            "h": 154,
+            "widthDp": 379.6,
+            "heightDp": 56.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "0 км",
+          "0 м",
+          "150 м",
+          "3 ч 10 мин",
+          "3,2 км",
+          "300 м",
+          "320 м",
+          "6,1 км",
+          "8,4 км",
+          "Арка",
+          "В пути",
+          "Выходные у моря",
+          "Длина",
+          "Кедровый лес",
+          "Маршрут сохранён",
+          "Мыс",
+          "Мыс Великан",
+          "Подъём",
+          "Профиль высоты",
+          "САХАЛИН",
+          "Средний",
+          "Стоянка",
+          "Схема",
+          "Точки пути",
+          "Уровень"
+        ]
+      },
+      "changedPct": 5.929
+    }
+  },
+  "pulseBefore": {
+    "Home": {
+      "off": {
+        "png": "screens/pulseBefore/home0.png",
+        "method": "lab.duet.pulsebefore.FramesKt.pulseBeforeHome0",
+        "sha256": "2d5cb227f2cdf328a993145ed035b315081a0bb2b8835a9ea749506c62a790ab",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 77,
+        "controls": {
+          "open": {
+            "x": 55,
+            "y": 426,
+            "w": 1056,
+            "h": 1418,
+            "widthDp": 384.0,
+            "heightDp": 515.6,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "19:00",
+          "21:30–22:45",
+          "23:00",
+          "LOW TIDE",
+          "ORBITAL\nFORM",
+          "SELVA",
+          "Ещё в пятницу",
+          "ИМПУЛЬС",
+          "Порт",
+          "Пятница, 18 июля",
+          "Сцена 01",
+          "Сцена 02",
+          "Электроника"
+        ]
+      },
+      "on": {
+        "png": "screens/pulseBefore/home1.png",
+        "method": "lab.duet.pulsebefore.FramesKt.pulseBeforeHome1",
+        "sha256": "0b7a64218bc0506b664912f9244b0d50e075c5550bf793586402eee1c8af7375",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 86,
+        "controls": {
+          "open": {
+            "x": 55,
+            "y": 426,
+            "w": 1056,
+            "h": 1418,
+            "widthDp": 384.0,
+            "heightDp": 515.6,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "19:00",
+          "21:30–22:45",
+          "23:00",
+          "LOW TIDE",
+          "ORBITAL\nFORM",
+          "SELVA",
+          "В плане",
+          "Ещё в пятницу",
+          "ИМПУЛЬС",
+          "Порт",
+          "Пятница, 18 июля",
+          "Сцена 01",
+          "Сцена 02",
+          "Электроника"
+        ]
+      },
+      "changedPct": 35.344
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/pulseBefore/detail0.png",
+        "method": "lab.duet.pulsebefore.FramesKt.pulseBeforeDetail0",
+        "sha256": "5db8c4ad9a6ea2fa12b35b9310de931b3a941bc0c3cfc1bf2d1de8077e2b6126",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 71,
+        "controls": {
+          "back": {
+            "x": 55,
+            "y": 28,
+            "w": 257,
+            "h": 132,
+            "widthDp": 93.5,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 55,
+            "y": 2161,
+            "w": 1056,
+            "h": 182,
+            "widthDp": 384.0,
+            "heightDp": 66.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "21:30–22:45",
+          "75 минут",
+          "ORBITAL FORM",
+          "Два синтезатора и живые ударные. Полевая запись морского порта превращается в танцевальный ритм.",
+          "Добавить в план",
+          "Набережная, 12",
+          "Назад",
+          "Порт",
+          "Пятница, 18 июля",
+          "Сцена 01",
+          "Электроника"
+        ]
+      },
+      "on": {
+        "png": "screens/pulseBefore/detail1.png",
+        "method": "lab.duet.pulsebefore.FramesKt.pulseBeforeDetail1",
+        "sha256": "98270c2f667a61204574e93799767d1aa29a7c1f689b3d0f3da56f5d3bb23529",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 71,
+        "controls": {
+          "back": {
+            "x": 55,
+            "y": 28,
+            "w": 257,
+            "h": 132,
+            "widthDp": 93.5,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 55,
+            "y": 2161,
+            "w": 1056,
+            "h": 182,
+            "widthDp": 384.0,
+            "heightDp": 66.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "21:30–22:45",
+          "75 минут",
+          "ORBITAL FORM",
+          "В плане",
+          "Два синтезатора и живые ударные. Полевая запись морского порта превращается в танцевальный ритм.",
+          "Набережная, 12",
+          "Назад",
+          "Порт",
+          "Пятница, 18 июля",
+          "Сцена 01",
+          "Электроника"
+        ]
+      },
+      "changedPct": 24.797
+    }
+  },
+  "pulseAfter": {
+    "Home": {
+      "off": {
+        "png": "screens/pulseAfter/home0.png",
+        "method": "lab.duet.pulseafter.FramesKt.pulseAfterHome0",
+        "sha256": "543ec1c3f0b36690d59b9ff747285782ea7f1cdb4d6d1ddb0d85f1d053b54054",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 89,
+        "controls": {
+          "open": {
+            "x": 55,
+            "y": 414,
+            "w": 1056,
+            "h": 1442,
+            "widthDp": 384.0,
+            "heightDp": 524.4,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "19:00",
+          "21:30–22:45",
+          "23:00",
+          "LOW TIDE",
+          "ORBITAL FORM",
+          "SELVA",
+          "ЕЩЁ В ПРОГРАММЕ",
+          "ИМПУЛЬС",
+          "Порт",
+          "Пятница, 18 июля",
+          "Сцена 01",
+          "Сцена 02",
+          "Электроника"
+        ]
+      },
+      "on": {
+        "png": "screens/pulseAfter/home1.png",
+        "method": "lab.duet.pulseafter.FramesKt.pulseAfterHome1",
+        "sha256": "be877f3085e006c89622f2f823e40d6b7c675126cb04503640c9a280b5216c21",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 97,
+        "controls": {
+          "open": {
+            "x": 55,
+            "y": 414,
+            "w": 1056,
+            "h": 1442,
+            "widthDp": 384.0,
+            "heightDp": 524.4,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "19:00",
+          "21:30–22:45",
+          "23:00",
+          "LOW TIDE",
+          "ORBITAL FORM",
+          "SELVA",
+          "В плане",
+          "ЕЩЁ В ПРОГРАММЕ",
+          "ИМПУЛЬС",
+          "Порт",
+          "Пятница, 18 июля",
+          "Сцена 01",
+          "Сцена 02",
+          "Электроника"
+        ]
+      },
+      "changedPct": 12.243
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/pulseAfter/detail0.png",
+        "method": "lab.duet.pulseafter.FramesKt.pulseAfterDetail0",
+        "sha256": "16d3f9f52bfd97b407dc58f4038f6879ec21bf296ed41c73873c82f2c74f6362",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 77,
+        "controls": {
+          "back": {
+            "x": 55,
+            "y": 28,
+            "w": 280,
+            "h": 132,
+            "widthDp": 101.8,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 55,
+            "y": 2129,
+            "w": 1056,
+            "h": 198,
+            "widthDp": 384.0,
+            "heightDp": 72.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": "false",
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "21:30–22:45",
+          "75 минут",
+          "ORBITAL FORM",
+          "Два синтезатора и живые ударные. Полевая запись морского порта превращается в танцевальный ритм.",
+          "Добавить в план",
+          "ИМПУЛЬС",
+          "К афише",
+          "Набережная, 12",
+          "Порт",
+          "Пятница, 18 июля",
+          "Сцена 01",
+          "Электроника"
+        ]
+      },
+      "on": {
+        "png": "screens/pulseAfter/detail1.png",
+        "method": "lab.duet.pulseafter.FramesKt.pulseAfterDetail1",
+        "sha256": "ae9628b4b068dc24c9311fbec954fae1df1b1322ea6d0ebf0bfbcdbf4abd5963",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 77,
+        "controls": {
+          "back": {
+            "x": 55,
+            "y": 28,
+            "w": 280,
+            "h": 132,
+            "widthDp": 101.8,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 55,
+            "y": 2129,
+            "w": 1056,
+            "h": 198,
+            "widthDp": 384.0,
+            "heightDp": 72.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": "true",
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "21:30–22:45",
+          "75 минут",
+          "ORBITAL FORM",
+          "В плане",
+          "Два синтезатора и живые ударные. Полевая запись морского порта превращается в танцевальный ритм.",
+          "ИМПУЛЬС",
+          "К афише",
+          "Набережная, 12",
+          "Порт",
+          "Пятница, 18 июля",
+          "Сцена 01",
+          "Электроника"
+        ]
+      },
+      "changedPct": 19.217
+    }
+  },
+  "bloomBefore": {
+    "Home": {
+      "off": {
+        "png": "screens/bloomBefore/home0.png",
+        "method": "lab.duet.bloombefore.FramesKt.bloomBeforeHome0",
+        "sha256": "d72390c8cd8005f8692228d136c5044523a3bec2549bd1ed02b6285ca4b9a71e",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 111,
+        "controls": {
+          "open": {
+            "x": 55,
+            "y": 561,
+            "w": 1056,
+            "h": 963,
+            "widthDp": 384.0,
+            "heightDp": 350.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "10 мин",
+          "15 мин",
+          "2 порции",
+          "25 мин",
+          "Грушевая каша",
+          "ДОМАШНИЕ РЕЦЕПТЫ",
+          "Ещё идеи",
+          "Завтрак",
+          "Моти",
+          "Тост с авокадо",
+          "Ягодные панкейки",
+          "выходного дня",
+          "легко"
+        ]
+      },
+      "on": {
+        "png": "screens/bloomBefore/home1.png",
+        "method": "lab.duet.bloombefore.FramesKt.bloomBeforeHome1",
+        "sha256": "60002dac01b929fc7d187ec6c76f2b88d4173c4fc26dd0221aef30b5093d76c1",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 119,
+        "controls": {
+          "open": {
+            "x": 55,
+            "y": 561,
+            "w": 1056,
+            "h": 963,
+            "widthDp": 384.0,
+            "heightDp": 350.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "10 мин",
+          "15 мин",
+          "2 порции",
+          "25 мин",
+          "В избранном",
+          "Грушевая каша",
+          "ДОМАШНИЕ РЕЦЕПТЫ",
+          "Ещё идеи",
+          "Завтрак",
+          "Моти",
+          "Тост с авокадо",
+          "Ягодные панкейки",
+          "выходного дня",
+          "легко"
+        ]
+      },
+      "changedPct": 22.563
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/bloomBefore/detail0.png",
+        "method": "lab.duet.bloombefore.FramesKt.bloomBeforeDetail0",
+        "sha256": "f5f0658b857a49635b1da7ef581a8be22db8d3a505872f62b5b28bb524651e4f",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 112,
+        "controls": {
+          "back": {
+            "x": 55,
+            "y": 30,
+            "w": 132,
+            "h": 132,
+            "widthDp": 48.0,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 55,
+            "y": 2187,
+            "w": 1056,
+            "h": 165,
+            "widthDp": 384.0,
+            "heightDp": 60.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "1 ч. л.",
+          "1 шт.",
+          "150 г",
+          "2 порции",
+          "200 мл",
+          "25 мин",
+          "80 г",
+          "В избранное",
+          "Ингредиенты",
+          "Молоко",
+          "Моти",
+          "Мука",
+          "Приготовление",
+          "Разрыхлитель",
+          "Смешайте тесто. Обжарьте панкейки по 2 минуты с каждой стороны и подайте с ягодами.",
+          "Ягодные панкейки",
+          "Ягоды",
+          "Яйцо",
+          "легко"
+        ]
+      },
+      "on": {
+        "png": "screens/bloomBefore/detail1.png",
+        "method": "lab.duet.bloombefore.FramesKt.bloomBeforeDetail1",
+        "sha256": "88e2577251f39bf6b5fdfa44bfb19bab1546e23e89fa07119707423a9311edd3",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 112,
+        "controls": {
+          "back": {
+            "x": 55,
+            "y": 30,
+            "w": 132,
+            "h": 132,
+            "widthDp": 48.0,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 55,
+            "y": 2187,
+            "w": 1056,
+            "h": 165,
+            "widthDp": 384.0,
+            "heightDp": 60.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "1 ч. л.",
+          "1 шт.",
+          "150 г",
+          "2 порции",
+          "200 мл",
+          "25 мин",
+          "80 г",
+          "В избранном",
+          "Ингредиенты",
+          "Молоко",
+          "Моти",
+          "Мука",
+          "Приготовление",
+          "Разрыхлитель",
+          "Смешайте тесто. Обжарьте панкейки по 2 минуты с каждой стороны и подайте с ягодами.",
+          "Ягодные панкейки",
+          "Ягоды",
+          "Яйцо",
+          "легко"
+        ]
+      },
+      "changedPct": 20.025
+    }
+  },
+  "bloomAfter": {
+    "Home": {
+      "off": {
+        "png": "screens/bloomAfter/home0.png",
+        "method": "lab.duet.bloomafter.FramesKt.bloomAfterHome0",
+        "sha256": "cbd9a7e4e17333b7eabea169418db499909616853a4a7c74dfbbd411a9107cb8",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 110,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 525,
+            "w": 1044,
+            "h": 997,
+            "widthDp": 379.6,
+            "heightDp": 362.5,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "10 мин",
+          "15 мин",
+          "2 порции",
+          "25 мин",
+          "Грушевая каша",
+          "Ещё идеи",
+          "Завтрак",
+          "Завтрак выходного дня",
+          "Легко",
+          "Моти",
+          "Тост с авокадо",
+          "Ягодные панкейки",
+          "выходного дня"
+        ]
+      },
+      "on": {
+        "png": "screens/bloomAfter/home1.png",
+        "method": "lab.duet.bloomafter.FramesKt.bloomAfterHome1",
+        "sha256": "4176ac4441e53ff3efcf73dc44e501a7eb7f04d175d309edcd5ed3687040312c",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 118,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 525,
+            "w": 1044,
+            "h": 997,
+            "widthDp": 379.6,
+            "heightDp": 362.5,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "10 мин",
+          "15 мин",
+          "2 порции",
+          "25 мин",
+          "В избранном",
+          "Грушевая каша",
+          "Ещё идеи",
+          "Завтрак",
+          "Завтрак выходного дня",
+          "Легко",
+          "Моти",
+          "Тост с авокадо",
+          "Ягодные панкейки",
+          "выходного дня"
+        ]
+      },
+      "changedPct": 13.133
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/bloomAfter/detail0.png",
+        "method": "lab.duet.bloomafter.FramesKt.bloomAfterDetail0",
+        "sha256": "07afe39cc09bab02a629b7b31b1153e1375dc21c51a40be350de5021fa0863ff",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 121,
+        "controls": {
+          "back": {
+            "x": 44,
+            "y": 44,
+            "w": 138,
+            "h": 138,
+            "widthDp": 50.2,
+            "heightDp": 50.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 72,
+            "y": 2178,
+            "w": 1022,
+            "h": 165,
+            "widthDp": 371.6,
+            "heightDp": 60.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": "false",
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "1 ч. л.",
+          "1 шт.",
+          "150 г",
+          "2 порции",
+          "200 мл",
+          "25 мин",
+          "80 г",
+          "В избранное",
+          "Ингредиенты",
+          "Как готовить",
+          "Легко",
+          "Молоко",
+          "Мука",
+          "Разрыхлитель",
+          "Смешайте тесто. Обжарьте панкейки по 2 минуты с каждой стороны и подайте с ягодами.",
+          "Ягодные панкейки",
+          "Ягоды",
+          "Яйцо",
+          "на 2 порции"
+        ]
+      },
+      "on": {
+        "png": "screens/bloomAfter/detail1.png",
+        "method": "lab.duet.bloomafter.FramesKt.bloomAfterDetail1",
+        "sha256": "9986fd5a1833e8edcd92dbfb14e89a93debd176f5cf0dbf91673e31e8749bd76",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 123,
+        "controls": {
+          "back": {
+            "x": 44,
+            "y": 44,
+            "w": 138,
+            "h": 138,
+            "widthDp": 50.2,
+            "heightDp": 50.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 72,
+            "y": 2178,
+            "w": 1022,
+            "h": 165,
+            "widthDp": 371.6,
+            "heightDp": 60.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": "true",
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "1 ч. л.",
+          "1 шт.",
+          "150 г",
+          "2 порции",
+          "200 мл",
+          "25 мин",
+          "80 г",
+          "В избранном",
+          "Ингредиенты",
+          "Как готовить",
+          "Легко",
+          "Молоко",
+          "Мука",
+          "Разрыхлитель",
+          "Смешайте тесто. Обжарьте панкейки по 2 минуты с каждой стороны и подайте с ягодами.",
+          "Ягодные панкейки",
+          "Ягоды",
+          "Яйцо",
+          "на 2 порции"
+        ]
+      },
+      "changedPct": 21.289
+    }
+  },
+  "lunaBefore": {
+    "Home": {
+      "off": {
+        "png": "screens/lunaBefore/home0.png",
+        "method": "lab.duet.lunabefore.FramesKt.lunaBeforeHome0",
+        "sha256": "9456bb7e209795ccfe0fd8ef3dd3f64f71ba08d443ec75d9c37d7ef3a23e642e",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 163,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 479,
+            "w": 1044,
+            "h": 972,
+            "widthDp": 379.6,
+            "heightDp": 353.5,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "0 из 3",
+          "00:40",
+          "02:15",
+          "12°",
+          "14 августа",
+          "23:10",
+          "24°",
+          "51°",
+          "86%",
+          "Вега",
+          "Ещё на небе",
+          "Звезда",
+          "Луна",
+          "Наблюдения",
+          "ОБЪЕКТ НОЧИ",
+          "Сатурн",
+          "Сегодня ночью",
+          "Спутник Земли",
+          "Териберка",
+          "ФАЗА",
+          "Юго-восток",
+          "Ясное небо"
+        ]
+      },
+      "on": {
+        "png": "screens/lunaBefore/home1.png",
+        "method": "lab.duet.lunabefore.FramesKt.lunaBeforeHome1",
+        "sha256": "af00aff8a4f1cd78c4ccc0c18c33b01b9b11ce02f955bd75328b78212fa976c2",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 163,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 479,
+            "w": 1044,
+            "h": 972,
+            "widthDp": 379.6,
+            "heightDp": 353.5,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "00:40",
+          "02:15",
+          "1 из 3",
+          "12°",
+          "14 августа",
+          "23:10",
+          "24°",
+          "51°",
+          "86%",
+          "Вега",
+          "Ещё на небе",
+          "Звезда",
+          "Луна",
+          "Наблюдение записано",
+          "Наблюдения",
+          "Сатурн",
+          "Сегодня ночью",
+          "Спутник Земли",
+          "Териберка",
+          "ФАЗА",
+          "Юго-восток",
+          "Ясное небо"
+        ]
+      },
+      "changedPct": 13.663
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/lunaBefore/detail0.png",
+        "method": "lab.duet.lunabefore.FramesKt.lunaBeforeDetail0",
+        "sha256": "36078180788a1d87e4b9b00029fea55e3b6341a3f68d15a69a8255c7ecd9ba26",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 116,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 44,
+            "w": 132,
+            "h": 132,
+            "widthDp": 48.0,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 2107,
+            "w": 1044,
+            "h": 171,
+            "widthDp": 379.6,
+            "heightDp": 62.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "00:00",
+          "00:20–01:10",
+          "00:30",
+          "00:40",
+          "01:00",
+          "01:30",
+          "132°",
+          "14 августа",
+          "24°",
+          "Азимут",
+          "Высота",
+          "Направление",
+          "Начните с малого увеличения. Для колец понадобится телескоп.",
+          "Окно наблюдения",
+          "Отметить наблюдение",
+          "Сатурн",
+          "Териберка",
+          "Юго-восток"
+        ]
+      },
+      "on": {
+        "png": "screens/lunaBefore/detail1.png",
+        "method": "lab.duet.lunabefore.FramesKt.lunaBeforeDetail1",
+        "sha256": "a3e312a29e89891692abd7b822e6703a96ba7006b169915357427faa49449530",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 116,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 44,
+            "w": 132,
+            "h": 132,
+            "widthDp": 48.0,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 2107,
+            "w": 1044,
+            "h": 171,
+            "widthDp": 379.6,
+            "heightDp": 62.2,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "00:00",
+          "00:20–01:10",
+          "00:30",
+          "00:40",
+          "01:00",
+          "01:30",
+          "132°",
+          "14 августа",
+          "24°",
+          "Азимут",
+          "Высота",
+          "Наблюдение записано",
+          "Направление",
+          "Начните с малого увеличения. Для колец понадобится телескоп.",
+          "Окно наблюдения",
+          "Сатурн",
+          "Териберка",
+          "Юго-восток"
+        ]
+      },
+      "changedPct": 14.094
+    }
+  },
+  "lunaAfter": {
+    "Home": {
+      "off": {
+        "png": "screens/lunaAfter/home0.png",
+        "method": "lab.duet.lunaafter.FramesKt.lunaAfterHome0",
+        "sha256": "057675b83e8fe432f741fd59ea722239f6469f315ad91bf3e56f33fa1e34c2d8",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 153,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 681,
+            "w": 1044,
+            "h": 1085,
+            "widthDp": 379.6,
+            "heightDp": 394.5,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "0 из 3",
+          "00:40",
+          "02:15",
+          "12°",
+          "14 августа",
+          "23:10",
+          "24°",
+          "51°",
+          "86%",
+          "Вега",
+          "ГЛАВНЫЙ ОБЪЕКТ",
+          "Звезда",
+          "Луна",
+          "План наблюдений",
+          "Сатурн",
+          "Сегодня ночью",
+          "Спутник Земли",
+          "Териберка",
+          "ФАЗА",
+          "Юго-восток",
+          "Ясное небо"
+        ]
+      },
+      "on": {
+        "png": "screens/lunaAfter/home1.png",
+        "method": "lab.duet.lunaafter.FramesKt.lunaAfterHome1",
+        "sha256": "a1c81a9ce16189834d1a3037646cedf185ab158f109a9a038887085e3edcdca2",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 153,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 681,
+            "w": 1044,
+            "h": 1085,
+            "widthDp": 379.6,
+            "heightDp": 394.5,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "00:40",
+          "02:15",
+          "1 из 3",
+          "12°",
+          "14 августа",
+          "23:10",
+          "24°",
+          "51°",
+          "86%",
+          "Вега",
+          "Звезда",
+          "Луна",
+          "Наблюдение записано",
+          "План наблюдений",
+          "Сатурн",
+          "Сегодня ночью",
+          "Спутник Земли",
+          "Териберка",
+          "ФАЗА",
+          "Юго-восток",
+          "Ясное небо"
+        ]
+      },
+      "changedPct": 10.405
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/lunaAfter/detail0.png",
+        "method": "lab.duet.lunaafter.FramesKt.lunaAfterDetail0",
+        "sha256": "bff5e2ef97551d37aafbcd84bda46ba6039422a024de2f7957793eb7bd2e6f4c",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 95,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 33,
+            "w": 132,
+            "h": 132,
+            "widthDp": 48.0,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 1974,
+            "w": 1044,
+            "h": 179,
+            "widthDp": 379.6,
+            "heightDp": 65.1,
+            "fullyInside": true,
+            "role": "Button",
+            "state": "false",
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "00:20–01:10",
+          "00:40",
+          "132°",
+          "14 августа",
+          "24°",
+          "Азимут",
+          "Время",
+          "Высота",
+          "Начните с малого увеличения. Для колец понадобится телескоп.",
+          "Окно наблюдения",
+          "Отметить наблюдение",
+          "Сатурн",
+          "Териберка",
+          "Юго-восток"
+        ]
+      },
+      "on": {
+        "png": "screens/lunaAfter/detail1.png",
+        "method": "lab.duet.lunaafter.FramesKt.lunaAfterDetail1",
+        "sha256": "ac55277ebcc038392d00bc84905e32d0b04727a9e7978f3295a21fa828fd5589",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 97,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 33,
+            "w": 132,
+            "h": 132,
+            "widthDp": 48.0,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 1974,
+            "w": 1044,
+            "h": 179,
+            "widthDp": 379.6,
+            "heightDp": 65.1,
+            "fullyInside": true,
+            "role": "Button",
+            "state": "true",
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "00:20–01:10",
+          "00:40",
+          "132°",
+          "14 августа",
+          "24°",
+          "Азимут",
+          "Время",
+          "Высота",
+          "Наблюдение записано",
+          "Нажмите ещё раз, чтобы отменить",
+          "Начните с малого увеличения. Для колец понадобится телескоп.",
+          "Окно наблюдения",
+          "Сатурн",
+          "Териберка",
+          "Юго-восток"
+        ]
+      },
+      "changedPct": 21.969
+    }
+  },
+  "formaBefore": {
+    "Home": {
+      "off": {
+        "png": "screens/formaBefore/home0.png",
+        "method": "lab.duet.formabefore.FramesKt.formaBeforeHome0",
+        "sha256": "5afbfa66b074b9469ffa2e430d2d2f6dae6fdb2ba8bc7d0304515e1d2834d256",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 75,
+        "controls": {
+          "open": {
+            "x": 58,
+            "y": 484,
+            "w": 1050,
+            "h": 1206,
+            "widthDp": 381.8,
+            "heightDp": 438.5,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "2 400 ₽",
+          "4 900 ₽",
+          "6 800 ₽",
+          "Ваза «Дюна»",
+          "КОЛЛЕКЦИЯ",
+          "Корзина пуста",
+          "Кувшин «Ил»",
+          "Тихий дом",
+          "ФОРМА",
+          "Чаша «Лён»",
+          "Шамот · 24 см"
+        ]
+      },
+      "on": {
+        "png": "screens/formaBefore/home1.png",
+        "method": "lab.duet.formabefore.FramesKt.formaBeforeHome1",
+        "sha256": "1b83a3b93712e552b31dc50af19dd7fc597c1ea2548303a91d3fd606f2b926e8",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 83,
+        "controls": {
+          "open": {
+            "x": 58,
+            "y": 484,
+            "w": 1050,
+            "h": 1206,
+            "widthDp": 381.8,
+            "heightDp": 438.5,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "2 400 ₽",
+          "4 900 ₽",
+          "6 800 ₽",
+          "В корзине",
+          "Ваза «Дюна»",
+          "КОЛЛЕКЦИЯ",
+          "Корзина · 6 800 ₽",
+          "Кувшин «Ил»",
+          "Тихий дом",
+          "ФОРМА",
+          "Чаша «Лён»",
+          "Шамот · 24 см"
+        ]
+      },
+      "changedPct": 1.254
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/formaBefore/detail0.png",
+        "method": "lab.duet.formabefore.FramesKt.formaBeforeDetail0",
+        "sha256": "1564c205221e7e3270cd8df8830f79b0e81500f40bac6f61c4a2452f281607fe",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 91,
+        "controls": {
+          "back": {
+            "x": 58,
+            "y": 25,
+            "w": 322,
+            "h": 132,
+            "widthDp": 117.1,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 58,
+            "y": 2173,
+            "w": 1050,
+            "h": 165,
+            "widthDp": 381.8,
+            "heightDp": 60.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "16 см",
+          "24 см",
+          "6 800 ₽",
+          "Ваза «Дюна»",
+          "Высота",
+          "Диаметр",
+          "Добавить в корзину",
+          "Корзина пуста",
+          "Материал",
+          "Отправка через 3 дня",
+          "Песочный",
+          "Ручная лепка. Внутри прозрачная глазурь, снаружи зернистая поверхность.",
+          "Тихий дом",
+          "Цвет",
+          "Шамот"
+        ]
+      },
+      "on": {
+        "png": "screens/formaBefore/detail1.png",
+        "method": "lab.duet.formabefore.FramesKt.formaBeforeDetail1",
+        "sha256": "17dda789114d9eff348a0b79466616be043364c78357f48fd92e9bfaa848685a",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 91,
+        "controls": {
+          "back": {
+            "x": 58,
+            "y": 25,
+            "w": 322,
+            "h": 132,
+            "widthDp": 117.1,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 58,
+            "y": 2173,
+            "w": 1050,
+            "h": 165,
+            "widthDp": 381.8,
+            "heightDp": 60.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "16 см",
+          "24 см",
+          "6 800 ₽",
+          "В корзине",
+          "Ваза «Дюна»",
+          "Высота",
+          "Диаметр",
+          "Корзина · 6 800 ₽",
+          "Материал",
+          "Отправка через 3 дня",
+          "Песочный",
+          "Ручная лепка. Внутри прозрачная глазурь, снаружи зернистая поверхность.",
+          "Тихий дом",
+          "Цвет",
+          "Шамот"
+        ]
+      },
+      "changedPct": 6.369
+    }
+  },
+  "formaAfter": {
+    "Home": {
+      "off": {
+        "png": "screens/formaAfter/home0.png",
+        "method": "lab.duet.formaafter.FramesKt.formaAfterHome0",
+        "sha256": "98a13bf4530777e09e8294c111f0e60e2156e8da49a2ed87c3fb364e138a48cb",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 79,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 453,
+            "w": 1044,
+            "h": 1224,
+            "widthDp": 379.6,
+            "heightDp": 445.1,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "2 400 ₽",
+          "4 900 ₽",
+          "6 800 ₽",
+          "Ваза Дюна",
+          "КОЛЛЕКЦИЯ",
+          "Корзина пуста",
+          "Кувшин Ил",
+          "Тихий дом",
+          "ФОРМА",
+          "Чаша Лён",
+          "Шамот · 24 см"
+        ]
+      },
+      "on": {
+        "png": "screens/formaAfter/home1.png",
+        "method": "lab.duet.formaafter.FramesKt.formaAfterHome1",
+        "sha256": "786c106a5f0f57ab1efce7fd077d3acc3d632db95e3dc21956783ab79ed3931b",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 87,
+        "controls": {
+          "open": {
+            "x": 61,
+            "y": 453,
+            "w": 1044,
+            "h": 1224,
+            "widthDp": 379.6,
+            "heightDp": 445.1,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "2 400 ₽",
+          "4 900 ₽",
+          "6 800 ₽",
+          "В корзине",
+          "Ваза Дюна",
+          "КОЛЛЕКЦИЯ",
+          "Корзина · 6 800 ₽",
+          "Кувшин Ил",
+          "Тихий дом",
+          "ФОРМА",
+          "Чаша Лён",
+          "Шамот · 24 см"
+        ]
+      },
+      "changedPct": 1.404
+    },
+    "Detail": {
+      "off": {
+        "png": "screens/formaAfter/detail0.png",
+        "method": "lab.duet.formaafter.FramesKt.formaAfterDetail0",
+        "sha256": "6ed56f73e0fcaa8ca4765d79614e1276c339b0b9d4c0ad5419938429eed27fd5",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 94,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 20,
+            "w": 313,
+            "h": 132,
+            "widthDp": 113.8,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 2077,
+            "w": 1044,
+            "h": 165,
+            "widthDp": 379.6,
+            "heightDp": 60.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": false,
+        "labels": [
+          "16 см",
+          "24 см",
+          "6 800 ₽",
+          "Ваза Дюна",
+          "Диаметр",
+          "Добавить в корзину",
+          "Корзина пуста",
+          "Материал",
+          "Отправка через 3 дня",
+          "Песочный",
+          "Ручная лепка. Внутри прозрачная глазурь, снаружи зернистая поверхность.",
+          "Тихий дом",
+          "Цвет",
+          "Шамот"
+        ]
+      },
+      "on": {
+        "png": "screens/formaAfter/detail1.png",
+        "method": "lab.duet.formaafter.FramesKt.formaAfterDetail1",
+        "sha256": "529db4eaf498aa1c436aa42b330fe21656c571994eee7f1a46ac6260ad1b376d",
+        "width": 1166,
+        "height": 2393,
+        "component_count": 94,
+        "controls": {
+          "back": {
+            "x": 61,
+            "y": 20,
+            "w": 313,
+            "h": 132,
+            "widthDp": 113.8,
+            "heightDp": 48.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          },
+          "action": {
+            "x": 61,
+            "y": 2077,
+            "w": 1044,
+            "h": 165,
+            "widthDp": 379.6,
+            "heightDp": 60.0,
+            "fullyInside": true,
+            "role": "Button",
+            "state": null,
+            "clickable": true
+          }
+        },
+        "confirmation_found": true,
+        "labels": [
+          "16 см",
+          "24 см",
+          "6 800 ₽",
+          "В корзине",
+          "Ваза Дюна",
+          "Диаметр",
+          "Корзина · 6 800 ₽",
+          "Материал",
+          "Отправка через 3 дня",
+          "Песочный",
+          "Ручная лепка. Внутри прозрачная глазурь, снаружи зернистая поверхность.",
+          "Тихий дом",
+          "Цвет",
+          "Шамот"
+        ]
+      },
+      "changedPct": 6.445
+    }
+  }
+}

@@ -4,8 +4,8 @@
 
 [Install](#installation) · [Workflow](#how-it-works) · [Capabilities](#capabilities) · [Documentation](#documentation)
 
-[![Python CI](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml/badge.svg?branch=main)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml)
-[![Android CI](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml/badge.svg?branch=main)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml)
+[![Python CI](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml/badge.svg?branch=buggs)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/benchmark-python.yml?query=branch%3Abuggs)
+[![Android CI](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml/badge.svg?branch=buggs)](https://github.com/mixanoise/Jetpack-UI/actions/workflows/design-lab.yml?query=branch%3Abuggs)
 
 Jetpack-UI is an Agent Skill, not an Android library. It gives Codex a structured way to make design decisions, work with your existing components, and implement UI in Kotlin using Compose Foundation, UI, Runtime and Animation. No Material 2 or Material 3.
 
@@ -13,7 +13,7 @@ Jetpack-UI is an Agent Skill, not an Android library. It gives Codex a structure
 
 ![Workflow: project context and brief, skill, design, native implementation or audit, quality checks and delivery](docs/images/workflow.svg)
 
-The agent reads your project before proposing changes. It retrieves only the guidance it needs, respects existing behavior and design decisions, and checks the result against the task. Small changes stay with a single agent; larger tasks may use specialist reviews.
+Codex reads the existing project, checks the brief and preserves approved behavior and design decisions. Small changes stay with a single agent. For an open redesign, Codex explores distinct layouts, selects a direction for the product and checks it against the task. Faithful implementation keeps the supplied layout.
 
 ## Capabilities
 
@@ -23,7 +23,8 @@ The agent reads your project before proposing changes. It retrieves only the gui
 | **Patterns** | 370 searchable specifications for screens, components, layouts, navigation, motion and data visualization. |
 | **Design system** | Custom semantic tokens, reusable component contracts, light/dark themes and a Kotlin token compiler. |
 | **UX** | User flows, navigation, state handling, accessibility, adaptive layouts and recovery paths. |
-| **Engineering** | Native Compose implementation, motion, state ownership, performance and dependency checks. |
+| **Interaction** | Press, cancellation, confirmation, reduced motion, accessible control states and Android haptics. |
+| **Engineering** | Native Compose implementation, state ownership, performance and dependency checks. |
 | **Product identity** | Eight Design DNA preferences, screen registry, token revisions and visual baseline records. |
 
 The pattern library is implementation guidance, not a collection of 370 compiled widgets. The skill adapts to your product instead of imposing a single aesthetic.
@@ -32,9 +33,9 @@ The pattern library is implementation guidance, not a collection of 370 compiled
 
 ![Optional multi-agent architecture: nine specialist roles and quality gate](docs/images/agents.svg)
 
-Nine optional Codex agent templates cover design, implementation and review. The main session owns the task and final acceptance; only an authorized implementation role edits assigned files. When delegation is unavailable, the same workflow runs sequentially.
+Nine [role briefs](jetpack-ui/agents/roles.json) live inside the skill. For substantial design or audit work, the main session delegates relevant assignments to ordinary Codex subagents and reviews their evidence. Only an authorized implementation role edits assigned files. No global agent profiles are required. If delegation is unavailable, Codex reports which checks it performed locally and which independent reviews are missing.
 
-[Architecture](jetpack-ui/references/multi-agent-architecture.md) · [Install subagents](jetpack-ui/adapters/SUBAGENTS.md)
+[Architecture](jetpack-ui/references/multi-agent-architecture.md) · [Using subagents](jetpack-ui/adapters/SUBAGENTS.md)
 
 ### Design that survives a new session
 
@@ -60,7 +61,7 @@ design/
 Clone the repository and review the skill. The optional managed installer requires Python 3.9+. Use `python3` on macOS/Linux and `python` on Windows when `python3` is not on PATH.
 
 ```bash
-git clone https://github.com/mixanoise/Jetpack-UI.git
+git clone --branch buggs https://github.com/mixanoise/Jetpack-UI.git
 cd Jetpack-UI
 ```
 
@@ -99,9 +100,13 @@ python3 jetpack-ui/scripts/living_design.py check /path/to/project
 
 ## Status
 
-Version 3.0.0 integrates the planned skill modules. Python regressions, the Design Lab and the neutral starter are checked in GitHub Actions. The [Fieldnotes device report](docs/verification/2026-12-31/) covers 29 tests in two locales on one Android phone before the Codex-only change. Native specialist discovery, hardware coverage and paired model benchmarks still require separate verification. The source package is a release candidate.
+[v3.0.0](https://github.com/mixanoise/Jetpack-UI/releases/tag/v3.0.0) is the stable release. This checkout includes subsequent work on product design, specialist reviews and interaction feedback. See the revision in [SKILL.md](jetpack-ui/SKILL.md) for the exact skill snapshot.
 
-[CI results](https://github.com/mixanoise/Jetpack-UI/actions/runs/52904065508) · [Release notes](RELEASE-NOTES.md) · [Benchmark](benchmark/)
+- [Design studies](docs/verification/studies/) cover Compose previews, independent comparisons and specialist audits.
+- [Zerno](examples/zerno/) is an offline Compose app. The [Robolectric project](examples/interaction-tests/) exercises the app and skill examples. The [interaction report](docs/verification/interaction/) separates rendered frames from observations on a physical device.
+- The earlier [Fieldnotes device report](docs/verification/2026-12-31/) covers 29 tests in two locales on one Android phone.
+
+[CI results](https://github.com/mixanoise/Jetpack-UI/actions) · [Release notes](RELEASE-NOTES.md) · [Benchmark](benchmark/)
 
 ## Documentation
 

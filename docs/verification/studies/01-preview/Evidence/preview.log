@@ -1,0 +1,247 @@
+OpenJDK 64-Bit Server VM warning: The UseAllWindowsProcessorGroups flag is not supported on this Windows version and will be ignored.
+Resolved Gradle project ':app' from working directory 'duet\preview\app'
+{
+  "success": true,
+  "results": [
+    {
+      "previewId": "lab.duet.atlasafter.FramesKt.atlasAfterDetail0_atlasAfterDetail0_6fd4da17",
+      "methodFqn": "lab.duet.atlasafter.FramesKt.atlasAfterDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\atlasafter\\FramesKt\\atlasAfterDetail0_atlasAfterDetail0_6fd4da17_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\atlasafter\\FramesKt\\atlasAfterDetail0_atlasAfterDetail0_6fd4da17_0.json"
+    },
+    {
+      "previewId": "lab.duet.atlasafter.FramesKt.atlasAfterDetail1_atlasAfterDetail1_1ba1564d",
+      "methodFqn": "lab.duet.atlasafter.FramesKt.atlasAfterDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\atlasafter\\FramesKt\\atlasAfterDetail1_atlasAfterDetail1_1ba1564d_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\atlasafter\\FramesKt\\atlasAfterDetail1_atlasAfterDetail1_1ba1564d_0.json"
+    },
+    {
+      "previewId": "lab.duet.atlasafter.FramesKt.atlasAfterHome0_atlasAfterHome0_bb585165",
+      "methodFqn": "lab.duet.atlasafter.FramesKt.atlasAfterHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\atlasafter\\FramesKt\\atlasAfterHome0_atlasAfterHome0_bb585165_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\atlasafter\\FramesKt\\atlasAfterHome0_atlasAfterHome0_bb585165_0.json"
+    },
+    {
+      "previewId": "lab.duet.atlasafter.FramesKt.atlasAfterHome1_atlasAfterHome1_a14297e0",
+      "methodFqn": "lab.duet.atlasafter.FramesKt.atlasAfterHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\atlasafter\\FramesKt\\atlasAfterHome1_atlasAfterHome1_a14297e0_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\atlasafter\\FramesKt\\atlasAfterHome1_atlasAfterHome1_a14297e0_0.json"
+    },
+    {
+      "previewId": "lab.duet.atlasbefore.FramesKt.atlasBeforeDetail0_atlasBeforeDetail0_352858ad",
+      "methodFqn": "lab.duet.atlasbefore.FramesKt.atlasBeforeDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\atlasbefore\\FramesKt\\atlasBeforeDetail0_atlasBeforeDetail0_352858ad_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\atlasbefore\\FramesKt\\atlasBeforeDetail0_atlasBeforeDetail0_352858ad_0.json"
+    },
+    {
+      "previewId": "lab.duet.atlasbefore.FramesKt.atlasBeforeDetail1_atlasBeforeDetail1_206d4008",
+      "methodFqn": "lab.duet.atlasbefore.FramesKt.atlasBeforeDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\atlasbefore\\FramesKt\\atlasBeforeDetail1_atlasBeforeDetail1_206d4008_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\atlasbefore\\FramesKt\\atlasBeforeDetail1_atlasBeforeDetail1_206d4008_0.json"
+    },
+    {
+      "previewId": "lab.duet.atlasbefore.FramesKt.atlasBeforeHome0_atlasBeforeHome0_b2a6624e",
+      "methodFqn": "lab.duet.atlasbefore.FramesKt.atlasBeforeHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\atlasbefore\\FramesKt\\atlasBeforeHome0_atlasBeforeHome0_b2a6624e_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\atlasbefore\\FramesKt\\atlasBeforeHome0_atlasBeforeHome0_b2a6624e_0.json"
+    },
+    {
+      "previewId": "lab.duet.atlasbefore.FramesKt.atlasBeforeHome1_atlasBeforeHome1_e613c030",
+      "methodFqn": "lab.duet.atlasbefore.FramesKt.atlasBeforeHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\atlasbefore\\FramesKt\\atlasBeforeHome1_atlasBeforeHome1_e613c030_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\atlasbefore\\FramesKt\\atlasBeforeHome1_atlasBeforeHome1_e613c030_0.json"
+    },
+    {
+      "previewId": "lab.duet.bloomafter.FramesKt.bloomAfterDetail0_bloomAfterDetail0_5a4ff3a5",
+      "methodFqn": "lab.duet.bloomafter.FramesKt.bloomAfterDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\bloomafter\\FramesKt\\bloomAfterDetail0_bloomAfterDetail0_5a4ff3a5_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\bloomafter\\FramesKt\\bloomAfterDetail0_bloomAfterDetail0_5a4ff3a5_0.json"
+    },
+    {
+      "previewId": "lab.duet.bloomafter.FramesKt.bloomAfterDetail1_bloomAfterDetail1_e9b90425",
+      "methodFqn": "lab.duet.bloomafter.FramesKt.bloomAfterDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\bloomafter\\FramesKt\\bloomAfterDetail1_bloomAfterDetail1_e9b90425_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\bloomafter\\FramesKt\\bloomAfterDetail1_bloomAfterDetail1_e9b90425_0.json"
+    },
+    {
+      "previewId": "lab.duet.bloomafter.FramesKt.bloomAfterHome0_bloomAfterHome0_a81c3d0f",
+      "methodFqn": "lab.duet.bloomafter.FramesKt.bloomAfterHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\bloomafter\\FramesKt\\bloomAfterHome0_bloomAfterHome0_a81c3d0f_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\bloomafter\\FramesKt\\bloomAfterHome0_bloomAfterHome0_a81c3d0f_0.json"
+    },
+    {
+      "previewId": "lab.duet.bloomafter.FramesKt.bloomAfterHome1_bloomAfterHome1_428cb0f2",
+      "methodFqn": "lab.duet.bloomafter.FramesKt.bloomAfterHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\bloomafter\\FramesKt\\bloomAfterHome1_bloomAfterHome1_428cb0f2_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\bloomafter\\FramesKt\\bloomAfterHome1_bloomAfterHome1_428cb0f2_0.json"
+    },
+    {
+      "previewId": "lab.duet.bloombefore.FramesKt.bloomBeforeDetail0_bloomBeforeDetail0_365047f8",
+      "methodFqn": "lab.duet.bloombefore.FramesKt.bloomBeforeDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\bloombefore\\FramesKt\\bloomBeforeDetail0_bloomBeforeDetail0_365047f8_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\bloombefore\\FramesKt\\bloomBeforeDetail0_bloomBeforeDetail0_365047f8_0.json"
+    },
+    {
+      "previewId": "lab.duet.bloombefore.FramesKt.bloomBeforeDetail1_bloomBeforeDetail1_0bc911e9",
+      "methodFqn": "lab.duet.bloombefore.FramesKt.bloomBeforeDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\bloombefore\\FramesKt\\bloomBeforeDetail1_bloomBeforeDetail1_0bc911e9_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\bloombefore\\FramesKt\\bloomBeforeDetail1_bloomBeforeDetail1_0bc911e9_0.json"
+    },
+    {
+      "previewId": "lab.duet.bloombefore.FramesKt.bloomBeforeHome0_bloomBeforeHome0_46bc0911",
+      "methodFqn": "lab.duet.bloombefore.FramesKt.bloomBeforeHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\bloombefore\\FramesKt\\bloomBeforeHome0_bloomBeforeHome0_46bc0911_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\bloombefore\\FramesKt\\bloomBeforeHome0_bloomBeforeHome0_46bc0911_0.json"
+    },
+    {
+      "previewId": "lab.duet.bloombefore.FramesKt.bloomBeforeHome1_bloomBeforeHome1_afdb5567",
+      "methodFqn": "lab.duet.bloombefore.FramesKt.bloomBeforeHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\bloombefore\\FramesKt\\bloomBeforeHome1_bloomBeforeHome1_afdb5567_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\bloombefore\\FramesKt\\bloomBeforeHome1_bloomBeforeHome1_afdb5567_0.json"
+    },
+    {
+      "previewId": "lab.duet.formaafter.FramesKt.formaAfterDetail0_formaAfterDetail0_b60191ee",
+      "methodFqn": "lab.duet.formaafter.FramesKt.formaAfterDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\formaafter\\FramesKt\\formaAfterDetail0_formaAfterDetail0_b60191ee_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\formaafter\\FramesKt\\formaAfterDetail0_formaAfterDetail0_b60191ee_0.json"
+    },
+    {
+      "previewId": "lab.duet.formaafter.FramesKt.formaAfterDetail1_formaAfterDetail1_4644f721",
+      "methodFqn": "lab.duet.formaafter.FramesKt.formaAfterDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\formaafter\\FramesKt\\formaAfterDetail1_formaAfterDetail1_4644f721_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\formaafter\\FramesKt\\formaAfterDetail1_formaAfterDetail1_4644f721_0.json"
+    },
+    {
+      "previewId": "lab.duet.formaafter.FramesKt.formaAfterHome0_formaAfterHome0_78334496",
+      "methodFqn": "lab.duet.formaafter.FramesKt.formaAfterHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\formaafter\\FramesKt\\formaAfterHome0_formaAfterHome0_78334496_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\formaafter\\FramesKt\\formaAfterHome0_formaAfterHome0_78334496_0.json"
+    },
+    {
+      "previewId": "lab.duet.formaafter.FramesKt.formaAfterHome1_formaAfterHome1_d945148b",
+      "methodFqn": "lab.duet.formaafter.FramesKt.formaAfterHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\formaafter\\FramesKt\\formaAfterHome1_formaAfterHome1_d945148b_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\formaafter\\FramesKt\\formaAfterHome1_formaAfterHome1_d945148b_0.json"
+    },
+    {
+      "previewId": "lab.duet.formabefore.FramesKt.formaBeforeDetail0_formaBeforeDetail0_9254bcb3",
+      "methodFqn": "lab.duet.formabefore.FramesKt.formaBeforeDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\formabefore\\FramesKt\\formaBeforeDetail0_formaBeforeDetail0_9254bcb3_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\formabefore\\FramesKt\\formaBeforeDetail0_formaBeforeDetail0_9254bcb3_0.json"
+    },
+    {
+      "previewId": "lab.duet.formabefore.FramesKt.formaBeforeDetail1_formaBeforeDetail1_9a781943",
+      "methodFqn": "lab.duet.formabefore.FramesKt.formaBeforeDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\formabefore\\FramesKt\\formaBeforeDetail1_formaBeforeDetail1_9a781943_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\formabefore\\FramesKt\\formaBeforeDetail1_formaBeforeDetail1_9a781943_0.json"
+    },
+    {
+      "previewId": "lab.duet.formabefore.FramesKt.formaBeforeHome0_formaBeforeHome0_53cea614",
+      "methodFqn": "lab.duet.formabefore.FramesKt.formaBeforeHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\formabefore\\FramesKt\\formaBeforeHome0_formaBeforeHome0_53cea614_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\formabefore\\FramesKt\\formaBeforeHome0_formaBeforeHome0_53cea614_0.json"
+    },
+    {
+      "previewId": "lab.duet.formabefore.FramesKt.formaBeforeHome1_formaBeforeHome1_1b695d8e",
+      "methodFqn": "lab.duet.formabefore.FramesKt.formaBeforeHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\formabefore\\FramesKt\\formaBeforeHome1_formaBeforeHome1_1b695d8e_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\formabefore\\FramesKt\\formaBeforeHome1_formaBeforeHome1_1b695d8e_0.json"
+    },
+    {
+      "previewId": "lab.duet.lunaafter.FramesKt.lunaAfterDetail0_lunaAfterDetail0_7465d71a",
+      "methodFqn": "lab.duet.lunaafter.FramesKt.lunaAfterDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\lunaafter\\FramesKt\\lunaAfterDetail0_lunaAfterDetail0_7465d71a_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\lunaafter\\FramesKt\\lunaAfterDetail0_lunaAfterDetail0_7465d71a_0.json"
+    },
+    {
+      "previewId": "lab.duet.lunaafter.FramesKt.lunaAfterDetail1_lunaAfterDetail1_b43e8fba",
+      "methodFqn": "lab.duet.lunaafter.FramesKt.lunaAfterDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\lunaafter\\FramesKt\\lunaAfterDetail1_lunaAfterDetail1_b43e8fba_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\lunaafter\\FramesKt\\lunaAfterDetail1_lunaAfterDetail1_b43e8fba_0.json"
+    },
+    {
+      "previewId": "lab.duet.lunaafter.FramesKt.lunaAfterHome0_lunaAfterHome0_5aee91a5",
+      "methodFqn": "lab.duet.lunaafter.FramesKt.lunaAfterHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\lunaafter\\FramesKt\\lunaAfterHome0_lunaAfterHome0_5aee91a5_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\lunaafter\\FramesKt\\lunaAfterHome0_lunaAfterHome0_5aee91a5_0.json"
+    },
+    {
+      "previewId": "lab.duet.lunaafter.FramesKt.lunaAfterHome1_lunaAfterHome1_80c01725",
+      "methodFqn": "lab.duet.lunaafter.FramesKt.lunaAfterHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\lunaafter\\FramesKt\\lunaAfterHome1_lunaAfterHome1_80c01725_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\lunaafter\\FramesKt\\lunaAfterHome1_lunaAfterHome1_80c01725_0.json"
+    },
+    {
+      "previewId": "lab.duet.lunabefore.FramesKt.lunaBeforeDetail0_lunaBeforeDetail0_90cd29a0",
+      "methodFqn": "lab.duet.lunabefore.FramesKt.lunaBeforeDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\lunabefore\\FramesKt\\lunaBeforeDetail0_lunaBeforeDetail0_90cd29a0_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\lunabefore\\FramesKt\\lunaBeforeDetail0_lunaBeforeDetail0_90cd29a0_0.json"
+    },
+    {
+      "previewId": "lab.duet.lunabefore.FramesKt.lunaBeforeDetail1_lunaBeforeDetail1_eab9e00c",
+      "methodFqn": "lab.duet.lunabefore.FramesKt.lunaBeforeDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\lunabefore\\FramesKt\\lunaBeforeDetail1_lunaBeforeDetail1_eab9e00c_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\lunabefore\\FramesKt\\lunaBeforeDetail1_lunaBeforeDetail1_eab9e00c_0.json"
+    },
+    {
+      "previewId": "lab.duet.lunabefore.FramesKt.lunaBeforeHome0_lunaBeforeHome0_74a208fa",
+      "methodFqn": "lab.duet.lunabefore.FramesKt.lunaBeforeHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\lunabefore\\FramesKt\\lunaBeforeHome0_lunaBeforeHome0_74a208fa_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\lunabefore\\FramesKt\\lunaBeforeHome0_lunaBeforeHome0_74a208fa_0.json"
+    },
+    {
+      "previewId": "lab.duet.lunabefore.FramesKt.lunaBeforeHome1_lunaBeforeHome1_648c092e",
+      "methodFqn": "lab.duet.lunabefore.FramesKt.lunaBeforeHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\lunabefore\\FramesKt\\lunaBeforeHome1_lunaBeforeHome1_648c092e_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\lunabefore\\FramesKt\\lunaBeforeHome1_lunaBeforeHome1_648c092e_0.json"
+    },
+    {
+      "previewId": "lab.duet.pulseafter.FramesKt.pulseAfterDetail0_pulseAfterDetail0_05e27c00",
+      "methodFqn": "lab.duet.pulseafter.FramesKt.pulseAfterDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\pulseafter\\FramesKt\\pulseAfterDetail0_pulseAfterDetail0_05e27c00_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\pulseafter\\FramesKt\\pulseAfterDetail0_pulseAfterDetail0_05e27c00_0.json"
+    },
+    {
+      "previewId": "lab.duet.pulseafter.FramesKt.pulseAfterDetail1_pulseAfterDetail1_af9094d7",
+      "methodFqn": "lab.duet.pulseafter.FramesKt.pulseAfterDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\pulseafter\\FramesKt\\pulseAfterDetail1_pulseAfterDetail1_af9094d7_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\pulseafter\\FramesKt\\pulseAfterDetail1_pulseAfterDetail1_af9094d7_0.json"
+    },
+    {
+      "previewId": "lab.duet.pulseafter.FramesKt.pulseAfterHome0_pulseAfterHome0_e68144b2",
+      "methodFqn": "lab.duet.pulseafter.FramesKt.pulseAfterHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\pulseafter\\FramesKt\\pulseAfterHome0_pulseAfterHome0_e68144b2_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\pulseafter\\FramesKt\\pulseAfterHome0_pulseAfterHome0_e68144b2_0.json"
+    },
+    {
+      "previewId": "lab.duet.pulseafter.FramesKt.pulseAfterHome1_pulseAfterHome1_176d7a83",
+      "methodFqn": "lab.duet.pulseafter.FramesKt.pulseAfterHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\pulseafter\\FramesKt\\pulseAfterHome1_pulseAfterHome1_176d7a83_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\pulseafter\\FramesKt\\pulseAfterHome1_pulseAfterHome1_176d7a83_0.json"
+    },
+    {
+      "previewId": "lab.duet.pulsebefore.FramesKt.pulseBeforeDetail0_pulseBeforeDetail0_fcd81dd1",
+      "methodFqn": "lab.duet.pulsebefore.FramesKt.pulseBeforeDetail0",
+      "imagePath": "duet\\frames\\lab\\duet\\pulsebefore\\FramesKt\\pulseBeforeDetail0_pulseBeforeDetail0_fcd81dd1_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\pulsebefore\\FramesKt\\pulseBeforeDetail0_pulseBeforeDetail0_fcd81dd1_0.json"
+    },
+    {
+      "previewId": "lab.duet.pulsebefore.FramesKt.pulseBeforeDetail1_pulseBeforeDetail1_bc8686df",
+      "methodFqn": "lab.duet.pulsebefore.FramesKt.pulseBeforeDetail1",
+      "imagePath": "duet\\frames\\lab\\duet\\pulsebefore\\FramesKt\\pulseBeforeDetail1_pulseBeforeDetail1_bc8686df_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\pulsebefore\\FramesKt\\pulseBeforeDetail1_pulseBeforeDetail1_bc8686df_0.json"
+    },
+    {
+      "previewId": "lab.duet.pulsebefore.FramesKt.pulseBeforeHome0_pulseBeforeHome0_2028796c",
+      "methodFqn": "lab.duet.pulsebefore.FramesKt.pulseBeforeHome0",
+      "imagePath": "duet\\frames\\lab\\duet\\pulsebefore\\FramesKt\\pulseBeforeHome0_pulseBeforeHome0_2028796c_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\pulsebefore\\FramesKt\\pulseBeforeHome0_pulseBeforeHome0_2028796c_0.json"
+    },
+    {
+      "previewId": "lab.duet.pulsebefore.FramesKt.pulseBeforeHome1_pulseBeforeHome1_350a3f3e",
+      "methodFqn": "lab.duet.pulsebefore.FramesKt.pulseBeforeHome1",
+      "imagePath": "duet\\frames\\lab\\duet\\pulsebefore\\FramesKt\\pulseBeforeHome1_pulseBeforeHome1_350a3f3e_0.png",
+      "componentTreePath": "duet\\frames\\lab\\duet\\pulsebefore\\FramesKt\\pulseBeforeHome1_pulseBeforeHome1_350a3f3e_0.json"
+    }
+  ]
+}

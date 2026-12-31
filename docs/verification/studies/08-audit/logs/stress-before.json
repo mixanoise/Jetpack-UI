@@ -1,0 +1,373 @@
+{
+  "design-tokens": {
+    "cases": 1170,
+    "unexpected": {
+      "['typography', 'displayLarge', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displayLarge', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displayLarge', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displayLarge', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displayMedium', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displayMedium', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displayMedium', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displayMedium', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displaySmall', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displaySmall', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displaySmall', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'displaySmall', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineLarge', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineLarge', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineLarge', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineLarge', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineMedium', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineMedium', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineMedium', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineMedium', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineSmall', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineSmall', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineSmall', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'headlineSmall', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleLarge', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleLarge', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleLarge', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleLarge', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleMedium', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleMedium', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleMedium', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleMedium', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleSmall', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleSmall', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleSmall', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'titleSmall', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodyLarge', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodyLarge', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodyLarge', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodyLarge', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodyMedium', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodyMedium', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodyMedium', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodyMedium', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodySmall', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodySmall', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodySmall', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'bodySmall', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelLarge', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelLarge', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelLarge', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelLarge', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelMedium', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelMedium', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelMedium', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelMedium', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelSmall', 'sizeSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelSmall', 'lineHeightSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelSmall', 'weight']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['typography', 'labelSmall', 'letterSpacingSp']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['spacing', 'none']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['spacing', 'xs']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['spacing', 'sm']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['spacing', 'md']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['spacing', 'lg']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['spacing', 'xl']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['spacing', 'xxl']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['spacing', 'screenGap']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['spacing', 'touchTarget']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['shapes', 'extraSmall']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['shapes', 'small']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['shapes', 'medium']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['shapes', 'large']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['shapes', 'extraLarge']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['elevation', 'none']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['elevation', 'low']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['elevation', 'medium']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['elevation', 'high']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['motion', 'instant']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['motion', 'fast']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['motion', 'normal']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ],
+      "['motion', 'slow']": [
+        "OverflowError",
+        "int too large to convert to float"
+      ]
+    }
+  },
+  "motion-contract": {
+    "cases": 84,
+    "unexpected": {}
+  },
+  "art-direction-contract": {
+    "cases": 306,
+    "unexpected": {}
+  },
+  "visual-audit": {
+    "cases": 468,
+    "unexpected": {}
+  },
+  "agent-run": {
+    "cases": 168,
+    "unexpected": {}
+  },
+  "ux-flow": {
+    "cases": 84,
+    "unexpected": {}
+  },
+  "reference-contract": {
+    "cases": 216,
+    "unexpected": {}
+  },
+  "DESIGN-DNA": {
+    "cases": 318,
+    "unexpected": {}
+  },
+  "screen-identity": {
+    "cases": 264,
+    "unexpected": {}
+  },
+  "bench": {
+    "screens": 20,
+    "status": "REVIEW_REQUIRED",
+    "reads": 521,
+    "elapsed_ms": 472.1
+  }
+}

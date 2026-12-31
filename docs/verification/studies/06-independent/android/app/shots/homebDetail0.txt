@@ -1,0 +1,92 @@
+Printing with useUnmergedTree = 'true'
+Node #5981 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #6078 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+   IsTraversalGroup = 'true'
+   VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+   Actions = [ScrollBy, ScrollByOffset]
+    |-Node #6079 at (l=55.0, t=44.0, r=377.0, b=176.0)px, Tag: 'back'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #6082 at (l=143.0, t=83.0, r=338.0, b=137.0)px
+    |    Text = '[Гостиная]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6084 at (l=55.0, t=226.0, r=557.0, b=336.0)px
+    | Text = '[Над столом]'
+    | [Heading]
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6086 at (l=55.0, t=344.0, r=534.0, b=396.0)px
+    | Text = '[Подвесной светильник]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6089 at (l=344.0, t=545.0, r=823.0, b=1024.0)px, Tag: 'action'
+    | ContentDescription = '[Включить]'
+    | Focused = 'false'
+    | Role = 'Switch'
+    | StateDescription = 'Выключено'
+    | ToggleableState = 'Off'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #6092 at (l=469.0, t=841.0, r=698.0, b=899.0)px
+    |    Text = '[Включить]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6096 at (l=105.0, t=1281.0, r=527.0, b=1339.0)px
+    | Text = '[Яркость]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6097 at (l=527.0, t=1244.0, r=659.0, b=1376.0)px
+    | ContentDescription = '[Яркость, уменьшить]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #6100 at (l=659.0, t=1276.0, r=929.0, b=1344.0)px
+    | Text = '[70 %]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6101 at (l=929.0, t=1244.0, r=1061.0, b=1376.0)px
+    | ContentDescription = '[Яркость, увеличить]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #6105 at (l=105.0, t=1398.0, r=1061.0, b=1563.0)px
+    | ContentDescription = '[Яркость]'
+    | Focused = 'false'
+    | ProgressBarRangeInfo = 'ProgressBarRangeInfo(current=70.0, range=1.0..100.0, steps=98)'
+    | StateDescription = '70 %'
+    | Actions = [RequestFocus, SetProgress]
+    |-Node #6108 at (l=105.0, t=1569.0, r=163.0, b=1614.0)px
+    | Text = '[1 %]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6109 at (l=961.0, t=1569.0, r=1061.0, b=1614.0)px
+    | Text = '[100 %]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6113 at (l=105.0, t=1795.0, r=527.0, b=1853.0)px
+    | Text = '[Температура]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6114 at (l=527.0, t=1758.0, r=659.0, b=1890.0)px
+    | ContentDescription = '[Температура, уменьшить]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #6117 at (l=659.0, t=1790.0, r=929.0, b=1858.0)px
+    | Text = '[3000 К]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6118 at (l=929.0, t=1758.0, r=1061.0, b=1890.0)px
+    | ContentDescription = '[Температура, увеличить]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #6122 at (l=105.0, t=1912.0, r=1061.0, b=2077.0)px
+    | ContentDescription = '[Температура]'
+    | Focused = 'false'
+    | ProgressBarRangeInfo = 'ProgressBarRangeInfo(current=3000.0, range=2200.0..6500.0, steps=42)'
+    | StateDescription = '3000 К'
+    | Actions = [RequestFocus, SetProgress]
+    |-Node #6125 at (l=105.0, t=2083.0, r=388.0, b=2128.0)px
+    | Text = '[Тёплый · 2200 К]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #6126 at (l=731.0, t=2083.0, r=1061.0, b=2128.0)px
+      Text = '[6500 К · Холодный]'
+      Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

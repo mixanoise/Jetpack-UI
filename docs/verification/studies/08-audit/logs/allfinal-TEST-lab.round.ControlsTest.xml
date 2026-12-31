@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.ControlsTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-31T18:52:16" hostname="local" time="9.983">
+  <properties/>
+  <testcase name="dark" classname="lab.round.ControlsTest" time="5.512"/>
+  <testcase name="light" classname="lab.round.ControlsTest" time="4.471"/>
+  <system-out><![CDATA[EXTRA dark/secondary changedPx=135644
+EXTRA dark/choice changedPx=135640
+EXTRA dark/chosen changedPx=135644
+EXTRA dark/primary changedPx=135644
+EXTRA dark/toggle changedPx=127298
+EXTRA dark/motion changedPx=29120
+EXTRA cancelled, selected, reduced motion, disabled during touch OK dark
+EXTRA light/secondary changedPx=135644
+EXTRA light/choice changedPx=135640
+EXTRA light/chosen changedPx=135644
+EXTRA light/primary changedPx=135644
+EXTRA light/toggle changedPx=127289
+EXTRA light/motion changedPx=29120
+EXTRA cancelled, selected, reduced motion, disabled during touch OK light
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

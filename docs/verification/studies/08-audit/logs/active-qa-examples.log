@@ -1,0 +1,184 @@
+{
+  "status": "INCOMPLETE",
+  "checks": [
+    {
+      "id": "roles",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\agent_brief.py",
+        "check"
+      ],
+      "stdout": "{\"status\": \"CHECKED\", \"issues\": [], \"roles\": 9, \"spawned\": false}\n",
+      "stderr": ""
+    },
+    {
+      "id": "product_options",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\product_options.py",
+        "monitor",
+        "--fact",
+        "series",
+        "--read-only"
+      ],
+      "stdout": "{\n  \"decisions\": {\n    \"monitor\": [\n      {\n        \"question\": \"Which current measure deserves priority and an explanation?\",\n        \"candidates\": [\n          \"LAY-003\",\n          \"DAT-001\",\n          \"DAT-004\",\n          \"DAT-030\"\n        ],\n        \"compact\": \"Never crop the unit, freshness or value.\"\n      },\n      {\n        \"question\": \"Can people find the exception across subjects at a glance?\",\n        \"candidates\": [\n          \"LAY-018\",\n          \"CMP-068\"\n        ],\n        \"compact\": \"Preserve subject and status as one reading group.\"\n      }\n    ]\n  },\n  \"patterns\": {\n    \"LAY-003\": {\n      \"title\": \"Metric-first hierarchy\",\n      \"recipe\": \"Column with primary metric then supporting rows\",\n      \"avoid\": \"Equal weight metrics\",\n      \"verify\": \"Primary number dominates\"\n    },\n    \"DAT-001\": {\n      \"title\": \"Single KPI\",\n      \"recipe\": \"BasicText value/unit/period plus context\",\n      \"avoid\": \"Number without unit\",\n      \"verify\": \"Value and period clear\"\n    },\n    \"DAT-004\": {\n      \"title\": \"Line chart\",\n      \"recipe\": \"Canvas axes, points, missing gaps\",\n      \"avoid\": \"Joining missing data\",\n      \"verify\": \"Gap visible\"\n    },\n    \"DAT-030\": {\n      \"title\": \"Accessible chart table\",\n      \"recipe\": \"LazyColumn rows with same underlying values\",\n      \"avoid\": \"Table diverges from chart\",\n      \"verify\": \"Data and totals match\"\n    },\n    \"LAY-018\": {\n      \"title\": \"Key-value alignment\",\n      \"recipe\": \"Row label/value with weight; stack if needed\",\n      \"avoid\": \"Values truncated\",\n      \"verify\": \"Long labels and numbers readable\"\n    },\n    \"CMP-068\": {\n      \"title\": \"Inline status\",\n      \"recipe\": \"Text semantic state\",\n      \"avoid\": \"Repeated announcements\",\n      \"verify\": \"Updates appropriate\"\n    }\n  },\n  \"facts\": [\n    \"series\"\n  ],\n  \"read_only\": true,\n  \"unused_facts\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "tokens",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\generate_theme.py",
+        "examples/design-tokens.json",
+        "--check"
+      ],
+      "stdout": "PASS: 48 base color pairs, minimum 6.52:1 plus 16 component checks. No files changed.\n",
+      "stderr": ""
+    },
+    {
+      "id": "ux",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\validate_ux_flow.py",
+        "examples/ux-flow.json"
+      ],
+      "stdout": "PASS: 7 states, 14 transitions, 2 entries (structural checks only)\n",
+      "stderr": ""
+    },
+    {
+      "id": "audit_contract",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\validate_visual_audit.py",
+        "examples/visual-audit.json",
+        "--structure-only"
+      ],
+      "stdout": "{\n  \"score\": 50,\n  \"coverage\": 20,\n  \"provisional\": true,\n  \"rated_weight\": 20,\n  \"applicable_weight\": 100,\n  \"unresolved_critical\": 0,\n  \"unresolved_high\": 1,\n  \"report_status\": \"INCOMPLETE\",\n  \"note\": \"Report arithmetic only; no independent verification of evidence.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "motion",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\validate_motion.py",
+        "examples/motion-contract.json",
+        "--tokens",
+        "examples/design-tokens.json"
+      ],
+      "stdout": "PASS: 3 motion contracts (structural checks only)\n",
+      "stderr": ""
+    },
+    {
+      "id": "reference",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\validate_reference.py",
+        "examples/reference-contract.json"
+      ],
+      "stdout": "PASS: 4 reference elements (structural checks only)\n",
+      "stderr": ""
+    },
+    {
+      "id": "patterns",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\find_patterns.py",
+        "--check"
+      ],
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"count\": 370,\n  \"categories\": {\n    \"screens\": 100,\n    \"layouts\": 50,\n    \"components\": 100,\n    \"interactions\": 40,\n    \"motion\": 30,\n    \"navigation\": 20,\n    \"data\": 30\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "art_direction",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\validate_art_direction.py",
+        "examples/art-direction-contract.json"
+      ],
+      "stdout": "{\n  \"status\": \"CONTRACT_VALID\",\n  \"direction_count\": 12,\n  \"pattern_count\": 3,\n  \"visual_validation\": \"NOT_RUN\",\n  \"android_validation\": \"NOT_RUN\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "dna",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "SKILL\\scripts\\design_dna.py",
+        "validate",
+        "examples/DESIGN-DNA.json",
+        "--art",
+        "examples/art-direction-contract.json",
+        "--tokens",
+        "examples/design-tokens.json"
+      ],
+      "stdout": "{\n  \"status\": \"PROFILE_VALID\",\n  \"approval\": \"draft\",\n  \"fingerprint_sha256\": \"3e8f3d5b952caecb8f09dfa7d086a65d163cd32a0343f60c65dd8a8278a7d951\",\n  \"guidance\": {\n    \"minimalism\": {\n      \"value\": 80,\n      \"band\": \"high\",\n      \"guidance\": \"Remove nonfunctional ornament and redundant containers; never hide essential labels.\"\n    },\n    \"expressiveness\": {\n      \"value\": 45,\n      \"band\": \"mid\",\n      \"guidance\": \"One recognizable visual signature.\"\n    },\n    \"geometry\": {\n      \"value\": 80,\n      \"band\": \"high\",\n      \"guidance\": \"Disciplined grid, repeated proportions and crisp geometric grouping; permit reflow.\"\n    },\n    \"density\": {\n      \"value\": 55,\n      \"band\": \"mid\",\n      \"guidance\": \"Moderate grouping and information density.\"\n    },\n    \"contrast\": {\n      \"value\": 75,\n      \"band\": \"high\",\n      \"guidance\": \"Pronounced focal hierarchy and distinct surfaces; avoid competing accents.\"\n    },\n    \"dynamism\": {\n      \"value\": 30,\n      \"band\": \"low\",\n      \"guidance\": \"Static layout with immediate necessary feedback.\"\n    },\n    \"emotion\": {\n      \"value\": 25,\n      \"band\": \"low\",\n      \"guidance\": \"Neutral direct language and restrained imagery.\"\n    },\n    \"asymmetry\": {\n      \"value\": 20,\n      \"band\": \"low\",\n      \"guidance\": \"Predictable aligned structures.\"\n    }\n  },\n  \"visual_validation\": \"NOT_RUN\",\n  \"android_validation\": \"NOT_RUN\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "material_lexical_and_supplied_reports",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "source_heuristics",
+      "status": "NOT_RUN"
+    }
+  ],
+  "scope": "bundled example contracts plus optional lexical project checks, not project contract validation",
+  "android_build": "NOT_RUN",
+  "render": "NOT_RUN",
+  "device_accessibility": "NOT_RUN",
+  "agent_ledger": "NOT_SUPPLIED",
+  "independent_review_verified": false,
+  "evidence_authenticated": false,
+  "dependency_coverage_verified": false,
+  "production_ready": false
+}

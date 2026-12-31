@@ -1,0 +1,11 @@
+{
+  "score": 50,
+  "coverage": 20,
+  "provisional": true,
+  "rated_weight": 20,
+  "applicable_weight": 100,
+  "unresolved_critical": 0,
+  "unresolved_high": 1,
+  "report_status": "INCOMPLETE",
+  "note": "Report arithmetic only; no independent verification of evidence."
+}

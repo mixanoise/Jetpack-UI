@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.Snap" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-31T17:51:25" hostname="local" time="17.512">
+  <properties/>
+  <testcase name="cafea" classname="lab.round.Snap" time="17.512"/>
+  <system-out><![CDATA[SNAP cafea Home0 3066
+SNAP cafea Detail0 4368
+SNAP cafea Detail1 5324
+SNAP cafea Home1 6828
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

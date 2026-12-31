@@ -1,0 +1,36 @@
+<resources>
+    <string name="lunaafter_phase_brand">ФАЗА</string>
+    <string name="lunaafter_phase_place">Териберка</string>
+    <string name="lunaafter_phase_date">14 августа</string>
+    <string name="lunaafter_phase_tonight">Сегодня ночью</string>
+    <string name="lunaafter_phase_forecast">Ясное небо</string>
+    <string name="lunaafter_phase_clear" formatted="false">86%</string>
+    <string name="lunaafter_phase_plan">План наблюдений</string>
+    <string name="lunaafter_phase_count">%1$d из 3</string>
+    <string name="lunaafter_phase_lead">Главный объект</string>
+    <string name="lunaafter_phase_saturn">Сатурн</string>
+    <string name="lunaafter_phase_vega">Вега</string>
+    <string name="lunaafter_phase_moon">Луна</string>
+    <string name="lunaafter_phase_star">Звезда</string>
+    <string name="lunaafter_phase_moon_type">Спутник Земли</string>
+    <string name="lunaafter_phase_vega_time">23:10</string>
+    <string name="lunaafter_phase_vega_alt">51°</string>
+    <string name="lunaafter_phase_moon_time">02:15</string>
+    <string name="lunaafter_phase_moon_alt">12°</string>
+    <string name="lunaafter_phase_time">Время</string>
+    <string name="lunaafter_phase_altitude">Высота</string>
+    <string name="lunaafter_phase_bearing">Азимут</string>
+    <string name="lunaafter_phase_time_value">00:40</string>
+    <string name="lunaafter_phase_alt_value">24°</string>
+    <string name="lunaafter_phase_bearing_value">132°</string>
+    <string name="lunaafter_phase_direction">Юго-восток</string>
+    <string name="lunaafter_phase_window">Окно наблюдения</string>
+    <string name="lunaafter_phase_interval">00:20–01:10</string>
+    <string name="lunaafter_phase_hint">Начните с малого увеличения. Для колец понадобится телескоп.</string>
+    <string name="lunaafter_phase_open">Открыть Сатурн</string>
+    <string name="lunaafter_phase_back">Вернуться к плану наблюдений</string>
+    <string name="lunaafter_phase_record">Отметить наблюдение</string>
+    <string name="lunaafter_phase_saved">Наблюдение записано</string>
+    <string name="lunaafter_phase_undo">Отменить отметку</string>
+    <string name="lunaafter_phase_repeat">Нажмите ещё раз, чтобы отменить</string>
+</resources>

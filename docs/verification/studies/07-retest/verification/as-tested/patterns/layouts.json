@@ -1,0 +1,551 @@
+[
+  {
+    "id": "LAY-001",
+    "title": "Single reading column",
+    "tags": [
+      "editorial",
+      "compact"
+    ],
+    "recipe": "Column + verticalScroll with readable max width",
+    "avoid": "Stretching body across tablet",
+    "verify": "Long paragraphs stay readable"
+  },
+  {
+    "id": "LAY-002",
+    "title": "Centered focus",
+    "tags": [
+      "premium-minimal",
+      "compact"
+    ],
+    "recipe": "Box center, bounded Column with scroll fallback",
+    "avoid": "Fixed centering clips on IME",
+    "verify": "All actions reachable on short window"
+  },
+  {
+    "id": "LAY-003",
+    "title": "Metric-first hierarchy",
+    "tags": [
+      "data-first",
+      "dashboard"
+    ],
+    "recipe": "Column with primary metric then supporting rows",
+    "avoid": "Equal weight metrics",
+    "verify": "Primary number dominates"
+  },
+  {
+    "id": "LAY-004",
+    "title": "Asymmetric editorial",
+    "tags": [
+      "editorial",
+      "visual"
+    ],
+    "recipe": "Weighted Row with image and text; stack on narrow",
+    "avoid": "Absolute offsets",
+    "verify": "Order remains meaningful"
+  },
+  {
+    "id": "LAY-005",
+    "title": "Full-bleed media",
+    "tags": [
+      "visual",
+      "editorial"
+    ],
+    "recipe": "Box image edge-to-edge, inset overlays",
+    "avoid": "Text on uncontrolled image",
+    "verify": "Text contrast in each image"
+  },
+  {
+    "id": "LAY-006",
+    "title": "Split hero",
+    "tags": [
+      "editorial",
+      "adaptive"
+    ],
+    "recipe": "Row two panes with compact Column fallback",
+    "avoid": "Half width on small screen",
+    "verify": "Both regions readable"
+  },
+  {
+    "id": "LAY-007",
+    "title": "List-detail",
+    "tags": [
+      "utility-first",
+      "adaptive"
+    ],
+    "recipe": "Row selected list and detail; single pane compact",
+    "avoid": "Losing selection on resize",
+    "verify": "Selected ID preserved"
+  },
+  {
+    "id": "LAY-008",
+    "title": "Supporting pane",
+    "tags": [
+      "data-first",
+      "adaptive"
+    ],
+    "recipe": "Primary content plus context column",
+    "avoid": "Secondary pane steals focus",
+    "verify": "Primary remains usable alone"
+  },
+  {
+    "id": "LAY-009",
+    "title": "Three-pane workspace",
+    "tags": [
+      "utility-first",
+      "expanded"
+    ],
+    "recipe": "Bounded Row with navigation, list, detail",
+    "avoid": "Tiny panes forced",
+    "verify": "Collapse when minimum widths fail"
+  },
+  {
+    "id": "LAY-010",
+    "title": "Master grid detail",
+    "tags": [
+      "visual",
+      "adaptive"
+    ],
+    "recipe": "LazyVerticalGrid and selected detail",
+    "avoid": "Duplicate selection states",
+    "verify": "Same selection on resize"
+  },
+  {
+    "id": "LAY-011",
+    "title": "Adaptive grid",
+    "tags": [
+      "visual",
+      "adaptive"
+    ],
+    "recipe": "LazyVerticalGrid GridCells.Adaptive",
+    "avoid": "Hardcoded column count",
+    "verify": "Card min width honored"
+  },
+  {
+    "id": "LAY-012",
+    "title": "Fixed comparison grid",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Grid equal widths or stacked comparison",
+    "avoid": "Unequal comparable cells",
+    "verify": "Attribute alignment maintained"
+  },
+  {
+    "id": "LAY-013",
+    "title": "Staggered gallery",
+    "tags": [
+      "visual",
+      "discovery"
+    ],
+    "recipe": "LazyVerticalStaggeredGrid with stable keys",
+    "avoid": "Random reading order",
+    "verify": "Focus order tested"
+  },
+  {
+    "id": "LAY-014",
+    "title": "Horizontal collection",
+    "tags": [
+      "visual",
+      "discovery"
+    ],
+    "recipe": "LazyRow showing next item hint",
+    "avoid": "Trapped horizontal scroll",
+    "verify": "All cards reachable"
+  },
+  {
+    "id": "LAY-015",
+    "title": "Sectioned vertical list",
+    "tags": [
+      "utility-first",
+      "list"
+    ],
+    "recipe": "LazyColumn grouped headers and stable IDs",
+    "avoid": "Nested unbounded lazy columns",
+    "verify": "Group identity survives scroll"
+  },
+  {
+    "id": "LAY-016",
+    "title": "Sticky section header",
+    "tags": [
+      "utility-first",
+      "list"
+    ],
+    "recipe": "LazyColumn stickyHeader where compatible",
+    "avoid": "Header covers focused row",
+    "verify": "Scroll to item remains visible"
+  },
+  {
+    "id": "LAY-017",
+    "title": "Grouped settings",
+    "tags": [
+      "utility-first",
+      "settings"
+    ],
+    "recipe": "Column rows separated by space or dividers",
+    "avoid": "Cards around every row",
+    "verify": "Grouping apparent without color"
+  },
+  {
+    "id": "LAY-018",
+    "title": "Key-value alignment",
+    "tags": [
+      "data-first",
+      "detail"
+    ],
+    "recipe": "Row label/value with weight; stack if needed",
+    "avoid": "Values truncated",
+    "verify": "Long labels and numbers readable"
+  },
+  {
+    "id": "LAY-019",
+    "title": "Dense table",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Horizontal scroll plus vertically lazy rows",
+    "avoid": "No row identity when scrolling",
+    "verify": "Headers and units associated"
+  },
+  {
+    "id": "LAY-020",
+    "title": "Responsive form",
+    "tags": [
+      "utility-first",
+      "form"
+    ],
+    "recipe": "Column groups; wider two-column only independent fields",
+    "avoid": "Tab order zigzag",
+    "verify": "Focus follows logical order"
+  },
+  {
+    "id": "LAY-021",
+    "title": "Wizard body",
+    "tags": [
+      "utility-first",
+      "form"
+    ],
+    "recipe": "Scrollable step body and stable action region",
+    "avoid": "Footer covers keyboard",
+    "verify": "Continue reachable with IME"
+  },
+  {
+    "id": "LAY-022",
+    "title": "Sticky primary action",
+    "tags": [
+      "utility-first",
+      "checkout"
+    ],
+    "recipe": "Box or Column with scroll content and inset footer",
+    "avoid": "Overlay obscures last row",
+    "verify": "Last row fully scrollable"
+  },
+  {
+    "id": "LAY-023",
+    "title": "Inline contextual action",
+    "tags": [
+      "utility-first",
+      "interaction"
+    ],
+    "recipe": "Row with related action next to content",
+    "avoid": "Tiny nested target",
+    "verify": "Independent click targets"
+  },
+  {
+    "id": "LAY-024",
+    "title": "Toolbar with overflow",
+    "tags": [
+      "utility-first",
+      "navigation"
+    ],
+    "recipe": "Row title, priorities, Popup for extras",
+    "avoid": "All actions squeezed",
+    "verify": "Long title and overflow usable"
+  },
+  {
+    "id": "LAY-025",
+    "title": "Search plus content",
+    "tags": [
+      "utility-first",
+      "search"
+    ],
+    "recipe": "Column search header and weighted results",
+    "avoid": "Keyboard covers results",
+    "verify": "Focus and search state preserved"
+  },
+  {
+    "id": "LAY-026",
+    "title": "Facet rail",
+    "tags": [
+      "data-first",
+      "search"
+    ],
+    "recipe": "Row filters and results; compact dialog",
+    "avoid": "Duplicate filter state",
+    "verify": "Apply/cancel consistent"
+  },
+  {
+    "id": "LAY-027",
+    "title": "Side-by-side comparison",
+    "tags": [
+      "data-first",
+      "compare"
+    ],
+    "recipe": "Row cards; stack with repeated labels compact",
+    "avoid": "Offscreen differences",
+    "verify": "Same attributes visible"
+  },
+  {
+    "id": "LAY-028",
+    "title": "Expandable section",
+    "tags": [
+      "utility-first",
+      "disclosure"
+    ],
+    "recipe": "Column header + AnimatedVisibility body",
+    "avoid": "Hidden focus remains",
+    "verify": "Expanded semantics correct"
+  },
+  {
+    "id": "LAY-029",
+    "title": "Inset surface",
+    "tags": [
+      "premium-minimal"
+    ],
+    "recipe": "Column clipped custom surface inside outer margin",
+    "avoid": "Excess nested layers",
+    "verify": "Container conveys grouping"
+  },
+  {
+    "id": "LAY-030",
+    "title": "Edge-aligned sections",
+    "tags": [
+      "editorial",
+      "compact"
+    ],
+    "recipe": "Column sections with consistent start grid",
+    "avoid": "Arbitrary per-section margins",
+    "verify": "Alignment visible"
+  },
+  {
+    "id": "LAY-031",
+    "title": "Overlapping media caption",
+    "tags": [
+      "visual",
+      "editorial"
+    ],
+    "recipe": "Box with bounded overlay or below fallback",
+    "avoid": "Caption clips on large text",
+    "verify": "Caption relocates when needed"
+  },
+  {
+    "id": "LAY-032",
+    "title": "Badge overlay",
+    "tags": [
+      "visual",
+      "status"
+    ],
+    "recipe": "Box with small noninteractive label",
+    "avoid": "Badge covers content/action",
+    "verify": "Underlying identity remains"
+  },
+  {
+    "id": "LAY-033",
+    "title": "Floating action region",
+    "tags": [
+      "utility-first",
+      "interaction"
+    ],
+    "recipe": "Box align end with safe inset and content clearance",
+    "avoid": "Floating covers list",
+    "verify": "Last item accessible"
+  },
+  {
+    "id": "LAY-034",
+    "title": "Bottom action cluster",
+    "tags": [
+      "utility-first",
+      "checkout"
+    ],
+    "recipe": "Column bottom actions stacked when narrow",
+    "avoid": "Unsafe gesture inset",
+    "verify": "Touch targets clear"
+  },
+  {
+    "id": "LAY-035",
+    "title": "Top summary collapse",
+    "tags": [
+      "data-first",
+      "dashboard"
+    ],
+    "recipe": "LazyColumn header scroll or nestedScroll if needed",
+    "avoid": "Scroll jitter",
+    "verify": "Header content accessible"
+  },
+  {
+    "id": "LAY-036",
+    "title": "Landscape short viewport",
+    "tags": [
+      "utility-first",
+      "adaptive"
+    ],
+    "recipe": "Scrollable content, compact header, side actions",
+    "avoid": "Fixed vertical chrome",
+    "verify": "Task can finish at short height"
+  },
+  {
+    "id": "LAY-037",
+    "title": "Large text reflow",
+    "tags": [
+      "utility-first",
+      "accessibility"
+    ],
+    "recipe": "FlowRow or Column stack on constraints",
+    "avoid": "Font scale capped",
+    "verify": "2x text fits or scrolls"
+  },
+  {
+    "id": "LAY-038",
+    "title": "RTL mirror",
+    "tags": [
+      "utility-first",
+      "accessibility"
+    ],
+    "recipe": "Start/end alignment, direction-aware drawing",
+    "avoid": "Hardcoded left/right",
+    "verify": "Reading and navigation mirror"
+  },
+  {
+    "id": "LAY-039",
+    "title": "Keyboard-safe body",
+    "tags": [
+      "utility-first",
+      "form"
+    ],
+    "recipe": "WindowInsets + imePadding + bringIntoView",
+    "avoid": "Double insets",
+    "verify": "Focused input visible"
+  },
+  {
+    "id": "LAY-040",
+    "title": "System-bar safe root",
+    "tags": [
+      "utility-first",
+      "adaptive"
+    ],
+    "recipe": "WindowInsets.safeDrawing at correct owner",
+    "avoid": "Padding applied twice",
+    "verify": "Content not obscured"
+  },
+  {
+    "id": "LAY-041",
+    "title": "Dialog content",
+    "tags": [
+      "utility-first",
+      "modal"
+    ],
+    "recipe": "Dialog + bounded scroll Column",
+    "avoid": "Fixed height truncates text",
+    "verify": "Dismiss and action reachable"
+  },
+  {
+    "id": "LAY-042",
+    "title": "Anchored popup",
+    "tags": [
+      "utility-first",
+      "modal"
+    ],
+    "recipe": "Popup positioned to anchor and window",
+    "avoid": "Offscreen menu",
+    "verify": "Repositions at edges"
+  },
+  {
+    "id": "LAY-043",
+    "title": "Bottom sheet body",
+    "tags": [
+      "utility-first",
+      "modal"
+    ],
+    "recipe": "Box overlay and scrollable panel",
+    "avoid": "Drag-only dismissal",
+    "verify": "Explicit dismiss and Back"
+  },
+  {
+    "id": "LAY-044",
+    "title": "Centered empty state",
+    "tags": [
+      "warm-human",
+      "recovery"
+    ],
+    "recipe": "Column with message and contextual action",
+    "avoid": "Forced illustration",
+    "verify": "Purpose and action clear"
+  },
+  {
+    "id": "LAY-045",
+    "title": "Inline error region",
+    "tags": [
+      "utility-first",
+      "recovery"
+    ],
+    "recipe": "Column near affected content",
+    "avoid": "Global alert loses location",
+    "verify": "Error associated with field"
+  },
+  {
+    "id": "LAY-046",
+    "title": "Skeleton geometry",
+    "tags": [
+      "utility-first",
+      "loading"
+    ],
+    "recipe": "Box placeholders matching final content",
+    "avoid": "Fake content semantics",
+    "verify": "No inaccessible placeholder actions"
+  },
+  {
+    "id": "LAY-047",
+    "title": "Responsive dashboard",
+    "tags": [
+      "data-first",
+      "adaptive"
+    ],
+    "recipe": "Rows of metrics stacked by width",
+    "avoid": "All tiles same hierarchy",
+    "verify": "Primary metric preserved"
+  },
+  {
+    "id": "LAY-048",
+    "title": "Calendar agenda hybrid",
+    "tags": [
+      "utility-first",
+      "calendar"
+    ],
+    "recipe": "Grid date selector plus lazy agenda",
+    "avoid": "Grid-only dates",
+    "verify": "Agenda lists selected day"
+  },
+  {
+    "id": "LAY-049",
+    "title": "Conversation composer",
+    "tags": [
+      "utility-first",
+      "messaging"
+    ],
+    "recipe": "Weighted LazyColumn and inset BasicTextField",
+    "avoid": "IME obscures send",
+    "verify": "Draft and latest message accessible"
+  },
+  {
+    "id": "LAY-050",
+    "title": "Dual-scroll panes",
+    "tags": [
+      "utility-first",
+      "adaptive"
+    ],
+    "recipe": "Separate bounded lazy columns with shared selection",
+    "avoid": "Unbounded nested scrolling",
+    "verify": "Independent scroll positions preserved"
+  }
+]

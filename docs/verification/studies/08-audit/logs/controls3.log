@@ -1,0 +1,83 @@
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:bundleDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:bundleDebugClassesToCompileJar UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :app:generateDebugUnitTestConfig UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+
+> Task :app:compileDebugUnitTestKotlin
+w: file:///<workspace>/work/audit/android/app/src/test/java/ControlsTest.kt:46:25 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :app:testDebugUnitTest
+
+ControlsTest > dark STANDARD_OUT
+    EXTRA dark/secondary changedPx=135644
+    EXTRA dark/choice changedPx=135640
+    EXTRA dark/chosen changedPx=135644
+    EXTRA dark/primary changedPx=135644
+    EXTRA dark/toggle changedPx=127298
+    EXTRA dark/motion changedPx=29120
+    EXTRA reveal [ | MergeDescendants = 'true',  |-Node #30 at (l=66.0, t=1385.0, r=399.0, b=1430.0)px,  | Text = '[Check the last digit]',  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution],  |-Node #35 at (l=66.0, t=1458.0, r=170.0, b=1503.0)px, Tag: 'reveal',    Text = '[Decor]',    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]]
+
+ControlsTest > dark FAILED
+    java.lang.IllegalStateException: Check failed.
+        at lab.round.ControlsTest.exercise(ControlsTest.kt:136)
+        at lab.round.ControlsTest.dark(ControlsTest.kt:31)
+
+ControlsTest > light STANDARD_OUT
+    EXTRA light/secondary changedPx=135644
+    EXTRA light/choice changedPx=135640
+    EXTRA light/chosen changedPx=135644
+    EXTRA light/primary changedPx=135644
+    EXTRA light/toggle changedPx=127289
+    EXTRA light/motion changedPx=29120
+    EXTRA reveal [ | MergeDescendants = 'true',  |-Node #65 at (l=66.0, t=1385.0, r=399.0, b=1430.0)px,  | Text = '[Check the last digit]',  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution],  |-Node #70 at (l=66.0, t=1458.0, r=170.0, b=1503.0)px, Tag: 'reveal',    Text = '[Decor]',    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]]
+
+ControlsTest > light FAILED
+    java.lang.IllegalStateException: Check failed.
+        at lab.round.ControlsTest.exercise(ControlsTest.kt:136)
+        at lab.round.ControlsTest.light(ControlsTest.kt:30)
+
+2 tests completed, 2 failed
+
+> Task :app:testDebugUnitTest FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///<workspace>/work/audit/android/app/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights.
+
+BUILD FAILED in 38s
+26 actionable tasks: 2 executed, 24 up-to-date
+Elapsed: 38242

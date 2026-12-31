@@ -1,0 +1,31 @@
+<resources>
+    <string name="forma_brand">ФОРМА</string>
+    <string name="forma_title">Тихий дом</string>
+    <string name="forma_collection">КОЛЛЕКЦИЯ</string>
+    <string name="forma_empty">Корзина пуста</string>
+    <string name="forma_amount">Корзина · %1$s</string>
+    <string name="forma_vase">Ваза Дюна</string>
+    <string name="forma_clay">Шамот</string>
+    <string name="forma_high">24 см</string>
+    <string name="forma_summary">%1$s   ·   %2$s</string>
+    <string name="forma_price">6 800 ₽</string>
+    <string name="forma_bowl">Чаша Лён</string>
+    <string name="forma_bowl_price">2 400 ₽</string>
+    <string name="forma_jug">Кувшин Ил</string>
+    <string name="forma_jug_price">4 900 ₽</string>
+    <string name="forma_description">Ручная лепка. Внутри прозрачная глазурь, снаружи зернистая поверхность.</string>
+    <string name="forma_material">Материал</string>
+    <string name="forma_color">Цвет</string>
+    <string name="forma_sand">Песочный</string>
+    <string name="forma_diameter">Диаметр</string>
+    <string name="forma_width">16 см</string>
+    <string name="forma_height">Высота</string>
+    <string name="forma_height_readout">Высота %1$s</string>
+    <string name="forma_ship">Отправка через 3 дня</string>
+    <string name="forma_add">Добавить в корзину</string>
+    <string name="forma_added">В корзине</string>
+    <string name="forma_remove">Убрать из корзины</string>
+    <string name="forma_read">Открыть вазу Дюна</string>
+    <string name="forma_return">Назад к коллекции</string>
+    <string name="forma_vase_alt">Песочная ваза с узким горлом и волнистым рельефом</string>
+</resources>

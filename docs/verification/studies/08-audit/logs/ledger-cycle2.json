@@ -1,0 +1,113 @@
+{
+  "version": "1.1",
+  "task_id": "preview-audit-cycle2",
+  "scope": "audit",
+  "execution_mode": "native",
+  "review_snapshot": "df933081b1b3209a407d42c8c35e69027bf5670e35c986ca07d6b46d1f6e2364",
+  "dna_fingerprint": null,
+  "required_gates": [
+    "scope",
+    "visual",
+    "accessibility"
+  ],
+  "reports": [
+    {
+      "role": "orchestrator",
+      "actor": "parent",
+      "task_id": "preview-audit-cycle2",
+      "snapshot": "df933081b1b3209a407d42c8c35e69027bf5670e35c986ca07d6b46d1f6e2364",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Physical device accessibility, user research and release are outside this ledger."
+      ],
+      "gates": [
+        {
+          "id": "scope",
+          "status": "PASS",
+          "evidence": [
+            "Two preview sizes, four states, Kotlin and semantic trees. Review covers the captured product flow."
+          ]
+        }
+      ]
+    },
+    {
+      "role": "visual-critic",
+      "actor": "/root/cycle_critic_final",
+      "task_id": "preview-audit-cycle2",
+      "snapshot": "df933081b1b3209a407d42c8c35e69027bf5670e35c986ca07d6b46d1f6e2364",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Best return to own booking. Earlier version preferred for the overall flow and program summary."
+      ],
+      "gates": [
+        {
+          "id": "visual",
+          "status": "PASS",
+          "evidence": [
+            "blind review inputs e636fd8e54953a76",
+            "review/cycle2/regularHome0.png",
+            "review/cycle2/regularDetail0.png",
+            "review/cycle2/regularDetail1.png",
+            "review/cycle2/regularHome1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "accessibility-expert",
+      "actor": "/root/cycle_access",
+      "task_id": "preview-audit-cycle2",
+      "snapshot": "df933081b1b3209a407d42c8c35e69027bf5670e35c986ca07d6b46d1f6e2364",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Status semantics present on the maintenance row. Booking and cancellation targets separated. Device accessibility not reviewed."
+      ],
+      "gates": [
+        {
+          "id": "accessibility",
+          "status": "PASS",
+          "evidence": [
+            "review inputs cde3a229c8d85bd7",
+            "review/cycle2/Product.kt",
+            "review/cycle2/compactDetail0.txt",
+            "review/cycle2/compactHome1.txt"
+          ]
+        }
+      ]
+    }
+  ],
+  "final_gates": [
+    {
+      "id": "scope",
+      "status": "PASS",
+      "evidence": [
+        "Two preview sizes, four states, Kotlin and semantic trees. Review covers the captured product flow."
+      ]
+    },
+    {
+      "id": "visual",
+      "status": "PASS",
+      "evidence": [
+        "blind review inputs e636fd8e54953a76",
+        "review/cycle2/regularHome0.png",
+        "review/cycle2/regularDetail0.png",
+        "review/cycle2/regularDetail1.png",
+        "review/cycle2/regularHome1.png"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "PASS",
+      "evidence": [
+        "review inputs cde3a229c8d85bd7",
+        "review/cycle2/Product.kt",
+        "review/cycle2/compactDetail0.txt",
+        "review/cycle2/compactHome1.txt"
+      ]
+    }
+  ],
+  "blockers": []
+}

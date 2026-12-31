@@ -1,0 +1,122 @@
+Printing with useUnmergedTree = 'true'
+Node #4571 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #4718 at (l=55.0, t=55.0, r=187.0, b=187.0)px, Tag: 'back'
+ | ContentDescription = '[Назад]'
+ | Focused = 'false'
+ | Role = 'Button'
+ | Actions = [OnClick, RequestFocus]
+ | MergeDescendants = 'true'
+ |-Node #4720 at (l=382.0, t=92.0, r=784.0, b=150.0)px
+ | Text = '[Разбор пробежки]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #4721 at (l=55.0, t=187.0, r=1111.0, b=2167.0)px
+ | IsTraversalGroup = 'true'
+ | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ | Actions = [ScrollBy, ScrollByOffset]
+ |  |-Node #4724 at (l=55.0, t=253.0, r=558.0, b=356.0)px
+ |  | Text = '[Набережная]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4726 at (l=947.0, t=285.0, r=1083.0, b=324.0)px
+ |  | Text = '[Без типа]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4728 at (l=55.0, t=373.0, r=371.0, b=425.0)px
+ |  | Text = '[14 июня · 08:15]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4733 at (l=150.0, t=546.0, r=340.0, b=610.0)px
+ |  | Text = '[5,00 км]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4735 at (l=155.0, t=618.0, r=335.0, b=660.0)px
+ |  | Text = '[Дистанция]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4738 at (l=513.0, t=546.0, r=654.0, b=610.0)px
+ |  | Text = '[25:30]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4740 at (l=531.0, t=618.0, r=637.0, b=660.0)px
+ |  | Text = '[Время]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4743 at (l=815.0, t=546.0, r=1028.0, b=610.0)px
+ |  | Text = '[5:06 /км]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4745 at (l=851.0, t=618.0, r=993.0, b=660.0)px
+ |  | Text = '[Ср. темп]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4747 at (l=55.0, t=803.0, r=686.0, b=880.0)px
+ |  | Text = '[Темп по километрам]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4751 at (l=110.0, t=974.0, r=159.0, b=1016.0)px
+ |  | Text = '[Км]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4752 at (l=931.0, t=974.0, r=1056.0, b=1016.0)px
+ |  | Text = '[мин/км]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4757 at (l=110.0, t=1038.0, r=1056.0, b=1173.0)px
+ |  | ContentDescription = '[1-й километр, 5:24]'
+ |  | ClearAndSetSemantics = 'true'
+ |  |  |-Node #4758 at (l=110.0, t=1080.0, r=226.0, b=1132.0)px
+ |  |  | Text = '[1]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #4762 at (l=959.0, t=1077.0, r=1056.0, b=1135.0)px
+ |  |    Text = '[5:24]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4763 at (l=110.0, t=1173.0, r=1056.0, b=1308.0)px
+ |  | ContentDescription = '[2-й километр, 5:12]'
+ |  | ClearAndSetSemantics = 'true'
+ |  |  |-Node #4764 at (l=110.0, t=1215.0, r=226.0, b=1267.0)px
+ |  |  | Text = '[2]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #4768 at (l=959.0, t=1212.0, r=1056.0, b=1270.0)px
+ |  |    Text = '[5:12]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4769 at (l=110.0, t=1308.0, r=1056.0, b=1443.0)px
+ |  | ContentDescription = '[3-й километр, 5:04]'
+ |  | ClearAndSetSemantics = 'true'
+ |  |  |-Node #4770 at (l=110.0, t=1350.0, r=226.0, b=1402.0)px
+ |  |  | Text = '[3]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #4774 at (l=959.0, t=1347.0, r=1056.0, b=1405.0)px
+ |  |    Text = '[5:04]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4775 at (l=110.0, t=1443.0, r=1056.0, b=1578.0)px
+ |  | ContentDescription = '[4-й километр, 4:58]'
+ |  | ClearAndSetSemantics = 'true'
+ |  |  |-Node #4776 at (l=110.0, t=1485.0, r=226.0, b=1537.0)px
+ |  |  | Text = '[4]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #4780 at (l=959.0, t=1482.0, r=1056.0, b=1540.0)px
+ |  |    Text = '[4:58]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4781 at (l=110.0, t=1578.0, r=1056.0, b=1713.0)px
+ |  | ContentDescription = '[5-й километр, 4:52, самый быстрый]'
+ |  | ClearAndSetSemantics = 'true'
+ |  |  |-Node #4782 at (l=110.0, t=1620.0, r=226.0, b=1672.0)px
+ |  |  | Text = '[5]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #4786 at (l=959.0, t=1617.0, r=1056.0, b=1675.0)px
+ |  |    Text = '[4:52]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4790 at (l=193.0, t=1727.0, r=258.0, b=1766.0)px
+ |  | Text = '[5:30]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4792 at (l=404.0, t=1727.0, r=469.0, b=1766.0)px
+ |  | Text = '[5:15]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4794 at (l=614.0, t=1727.0, r=679.0, b=1766.0)px
+ |  | Text = '[5:00]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4796 at (l=825.0, t=1727.0, r=890.0, b=1766.0)px
+ |  | Text = '[4:45]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4803 at (l=181.0, t=1880.0, r=505.0, b=1928.0)px
+ |  | Text = '[Самый быстрый]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4805 at (l=803.0, t=1878.0, r=1056.0, b=1930.0)px
+ |    Text = '[5-й км · 4:52]'
+ |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #4807 at (l=55.0, t=2167.0, r=1111.0, b=2327.0)px, Tag: 'action'
+   Focused = 'false'
+   Role = 'Button'
+   Actions = [OnClick, RequestFocus]
+   MergeDescendants = 'true'
+    |-Node #4811 at (l=361.0, t=2220.0, r=891.0, b=2274.0)px
+      Text = '[Отметить как темповую]'
+      Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

@@ -1,0 +1,8 @@
+{
+  "status": "NO_MATCHES",
+  "scanned_kotlin_files": 10,
+  "findings": [],
+  "skipped_large_files": [],
+  "errors": [],
+  "scope": "lexical heuristics; comments/strings may match, effects may be legitimate; not compiler lint"
+}

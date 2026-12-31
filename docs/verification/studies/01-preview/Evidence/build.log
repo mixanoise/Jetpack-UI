@@ -1,0 +1,164 @@
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :app:generateDebugUnitTestConfig UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+
+> Task :app:recordGraphs
+debugCompileClasspath 68 components verified
+debugRuntimeClasspath 81 components verified
+debugUnitTestCompileClasspath 112 components verified
+debugUnitTestRuntimeClasspath 135 components verified
+
+> Task :app:compileDebugKotlin
+w: file:///duet/preview/app/src/main/java/lab/duet/MainActivity.kt:16:38 The corresponding parameter in the supertype 'ComponentActivity' is named 'outState'. This may cause problems when calling this function with named arguments.
+w: file:///duet/preview/app/src/main/java/lab/duet/MainActivity.kt:20:27 The corresponding parameter in the supertype 'ComponentActivity' is named 'savedInstanceState'. This may cause problems when calling this function with named arguments.
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:388:30 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:405:9 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:408:27 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:409:27 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:410:27 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:424:27 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:524:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:541:27 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:577:29 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:578:29 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:580:29 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:607:9 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:626:29 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:657:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:664:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:668:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:669:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:686:9 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:687:28 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:688:9 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:690:9 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:692:9 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:711:21 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:712:40 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:728:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:730:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:738:21 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:830:56 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:832:39 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/bloombefore/Product.kt:833:21 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/formaafter/Product.kt:446:29 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/formaafter/Product.kt:448:29 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/formaafter/Product.kt:796:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/formaafter/Product.kt:803:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/formaafter/Product.kt:901:9 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/formabefore/Product.kt:326:26 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///duet/preview/app/src/main/java/lab/duet/formabefore/Product.kt:328:26 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:processDebugJavaRes
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
+> Task :app:mergeDebugJavaResource
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleDebug
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :app:testDebugUnitTest
+
+Behaviors > bloomafter_narrow PASSED
+
+Behaviors > formabefore_narrow PASSED
+
+Behaviors > lunaafter_navigation PASSED
+
+Behaviors > formaafter_narrow PASSED
+
+Behaviors > lunabefore_navigation PASSED
+
+Behaviors > pulseafter_restore PASSED
+
+Behaviors > bloombefore_navigation PASSED
+
+Behaviors > atlasbefore_narrow PASSED
+
+Behaviors > formaafter_restore PASSED
+
+Behaviors > lunaafter_narrow PASSED
+
+Behaviors > formabefore_navigation PASSED
+
+Behaviors > pulsebefore_navigation PASSED
+
+Behaviors > atlasafter_restore PASSED
+
+Behaviors > pulsebefore_restore PASSED
+
+Behaviors > pulseafter_narrow PASSED
+
+Behaviors > bloombefore_restore PASSED
+
+Behaviors > lunabefore_restore PASSED
+
+Behaviors > atlasafter_navigation PASSED
+
+Behaviors > pulseafter_navigation PASSED
+
+Behaviors > bloomafter_navigation PASSED
+
+Behaviors > formaafter_navigation PASSED
+
+Behaviors > atlasbefore_restore PASSED
+
+Behaviors > atlasbefore_navigation PASSED
+
+Behaviors > bloombefore_narrow PASSED
+
+Behaviors > lunabefore_narrow PASSED
+
+Behaviors > bloomafter_restore PASSED
+
+Behaviors > lunaafter_restore PASSED
+
+Behaviors > formabefore_restore PASSED
+
+Behaviors > atlasafter_narrow PASSED
+
+Behaviors > pulsebefore_narrow PASSED
+
+BUILD SUCCESSFUL in 1m 34s
+44 actionable tasks: 11 executed, 33 up-to-date

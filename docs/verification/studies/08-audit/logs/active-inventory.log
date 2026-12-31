@@ -1,0 +1,1 @@
+{'counts': Counter({'id_mentions': 407, 'patterns': 370, 'path_mentions': 189, 'manual_items': 151, 'files': 150, 'links': 148, 'original_files': 145, 'unchanged': 82, '.md': 66, 'updated': 63, '.py': 40, '.json': 29, '.toml': 9, 'schema_example_pairs': 9, '.kt': 5, 'new': 5, '.yaml': 1, 'removed': 0}), 'problems': []}

@@ -1,0 +1,8 @@
+{
+  "entry": "cafeA",
+  "frozenUtc": "2026-12-31T17:50:48.471675+00:00",
+  "sourceSha256": "ccf048241b9530e7fe678e8f16e5ace7101dac081633d17ebcdb2eb43521d019",
+  "sharedBriefSha256": "f02f6e5bbd7f263304e1bc21ff25613946dd6ffdae789822961c9daa1a9f3b30",
+  "priorB": "f0a2ce404049b5c50094b1b8fe06b1bf761b20ef9b25a494ca76420298ec03f8",
+  "note": "Final agent submission after its own source check"
+}

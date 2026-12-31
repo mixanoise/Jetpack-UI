@@ -1,0 +1,31 @@
+<resources>
+    <string name="formaafter_forma_brand">ФОРМА</string>
+    <string name="formaafter_forma_title">Тихий дом</string>
+    <string name="formaafter_forma_collection">КОЛЛЕКЦИЯ</string>
+    <string name="formaafter_forma_empty">Корзина пуста</string>
+    <string name="formaafter_forma_amount">Корзина · %1$s</string>
+    <string name="formaafter_forma_vase">Ваза Дюна</string>
+    <string name="formaafter_forma_clay">Шамот</string>
+    <string name="formaafter_forma_high">24 см</string>
+    <string name="formaafter_forma_summary">%1$s   ·   %2$s</string>
+    <string name="formaafter_forma_price">6 800 ₽</string>
+    <string name="formaafter_forma_bowl">Чаша Лён</string>
+    <string name="formaafter_forma_bowl_price">2 400 ₽</string>
+    <string name="formaafter_forma_jug">Кувшин Ил</string>
+    <string name="formaafter_forma_jug_price">4 900 ₽</string>
+    <string name="formaafter_forma_description">Ручная лепка. Внутри прозрачная глазурь, снаружи зернистая поверхность.</string>
+    <string name="formaafter_forma_material">Материал</string>
+    <string name="formaafter_forma_color">Цвет</string>
+    <string name="formaafter_forma_sand">Песочный</string>
+    <string name="formaafter_forma_diameter">Диаметр</string>
+    <string name="formaafter_forma_width">16 см</string>
+    <string name="formaafter_forma_height">Высота</string>
+    <string name="formaafter_forma_height_readout">Высота %1$s</string>
+    <string name="formaafter_forma_ship">Отправка через 3 дня</string>
+    <string name="formaafter_forma_add">Добавить в корзину</string>
+    <string name="formaafter_forma_added">В корзине</string>
+    <string name="formaafter_forma_remove">Убрать из корзины</string>
+    <string name="formaafter_forma_read">Открыть вазу Дюна</string>
+    <string name="formaafter_forma_return">Назад к коллекции</string>
+    <string name="formaafter_forma_vase_alt">Песочная ваза с узким горлом и волнистым рельефом</string>
+</resources>

@@ -1,0 +1,87 @@
+Printing with useUnmergedTree = 'true'
+Node #1 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #125 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+   IsTraversalGroup = 'true'
+   VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+   Actions = [ScrollBy, ScrollByOffset]
+    |-Node #129 at (l=28.0, t=33.0, r=160.0, b=165.0)px, Tag: 'back'
+    | ContentDescription = '[Назад к операциям]'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |-Node #131 at (l=381.0, t=70.0, r=786.0, b=128.0)px
+    | Text = '[Детали операции]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #136 at (l=487.0, t=463.0, r=680.0, b=534.0)px
+    | Text = '[Форма]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #138 at (l=371.0, t=553.0, r=796.0, b=682.0)px
+    | Text = '[−3 490 ₽]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #140 at (l=372.0, t=707.0, r=794.0, b=755.0)px
+    | Text = '[26 августа 2026, 17:42]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #144 at (l=504.0, t=792.0, r=727.0, b=840.0)px
+    | Text = '[Выполнено]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #145 at (l=61.0, t=926.0, r=1105.0, b=990.0)px
+    | Text = '[Категория расхода]'
+    | [Heading]
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #146 at (l=61.0, t=1026.0, r=1105.0, b=1339.0)px
+    | [SelectableGroup]
+    |  |-Node #147 at (l=61.0, t=1026.0, r=1105.0, b=1181.0)px
+    |  | Focused = 'false'
+    |  | Role = 'RadioButton'
+    |  | Selected = 'false'
+    |  | Actions = [OnClick, RequestFocus]
+    |  | MergeDescendants = 'true'
+    |  |  |-Node #150 at (l=205.0, t=1077.0, r=997.0, b=1131.0)px
+    |  |    Text = '[Покупки]'
+    |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #153 at (l=61.0, t=1184.0, r=1105.0, b=1339.0)px, Tag: 'action'
+    |    Focused = 'false'
+    |    Role = 'RadioButton'
+    |    Selected = 'true'
+    |    Actions = [OnClick, RequestFocus]
+    |    MergeDescendants = 'true'
+    |     |-Node #156 at (l=205.0, t=1235.0, r=997.0, b=1289.0)px
+    |       Text = '[Для дома]'
+    |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #158 at (l=61.0, t=1424.0, r=1105.0, b=1488.0)px
+    | Text = '[Информация]'
+    | [Heading]
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #160 at (l=108.0, t=1568.0, r=1058.0, b=1616.0)px
+    | MergeDescendants = 'true'
+    |  |-Node #161 at (l=108.0, t=1568.0, r=753.0, b=1616.0)px
+    |  | Text = '[Тип операции]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #162 at (l=775.0, t=1568.0, r=1058.0, b=1616.0)px
+    |    Text = '[Оплата картой]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #164 at (l=108.0, t=1707.0, r=1058.0, b=1755.0)px
+    | MergeDescendants = 'true'
+    |  |-Node #165 at (l=108.0, t=1707.0, r=572.0, b=1755.0)px
+    |  | Text = '[Счёт списания]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #166 at (l=594.0, t=1707.0, r=1058.0, b=1755.0)px
+    |    Text = '[Основной счёт  •••• 4821]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #168 at (l=108.0, t=1846.0, r=1058.0, b=1894.0)px
+    | MergeDescendants = 'true'
+    |  |-Node #169 at (l=108.0, t=1846.0, r=795.0, b=1894.0)px
+    |  | Text = '[Остаток после]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #170 at (l=817.0, t=1846.0, r=1058.0, b=1894.0)px
+    |    Text = '[127 960,50 ₽]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #172 at (l=108.0, t=1985.0, r=1058.0, b=2033.0)px
+      MergeDescendants = 'true'
+       |-Node #173 at (l=108.0, t=1985.0, r=809.0, b=2033.0)px
+       | Text = '[Номер операции]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #174 at (l=831.0, t=1985.0, r=1058.0, b=2033.0)px
+         Text = '[823 146 532]'
+         Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

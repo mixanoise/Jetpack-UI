@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "count": 370,
+  "categories": {
+    "screens": 100,
+    "layouts": 50,
+    "components": 100,
+    "interactions": 40,
+    "motion": 30,
+    "navigation": 20,
+    "data": 30
+  }
+}

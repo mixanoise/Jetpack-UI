@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.Snap" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-31T17:31:54" hostname="local" time="21.382">
+  <properties/>
+  <testcase name="stocka" classname="lab.round.Snap" time="1.536"/>
+  <testcase name="stockb" classname="lab.round.Snap" time="1.332"/>
+  <testcase name="runa" classname="lab.round.Snap" time="1.598"/>
+  <testcase name="runb" classname="lab.round.Snap" time="1.253"/>
+  <testcase name="cafea" classname="lab.round.Snap" time="4.648"/>
+  <testcase name="cafeb" classname="lab.round.Snap" time="4.651"/>
+  <testcase name="homea" classname="lab.round.Snap" time="1.878"/>
+  <testcase name="homeb" classname="lab.round.Snap" time="1.633"/>
+  <testcase name="mobilea" classname="lab.round.Snap" time="1.645"/>
+  <testcase name="mobileb" classname="lab.round.Snap" time="1.208"/>
+  <system-out><![CDATA[SNAP stocka Home0 496
+SNAP stocka Detail0 808
+SNAP stocka Detail1 1093
+SNAP stocka Home1 1446
+SNAP stockb Home0 376
+SNAP stockb Detail0 678
+SNAP stockb Detail1 957
+SNAP stockb Home1 1249
+SNAP runa Home0 499
+SNAP runa Detail0 802
+SNAP runa Detail1 1075
+SNAP runa Home1 1512
+SNAP runb Home0 307
+SNAP runb Detail0 607
+SNAP runb Detail1 884
+SNAP runb Home1 1185
+SNAP cafea Home0 1320
+SNAP cafea Detail0 2271
+SNAP cafea Detail1 3295
+SNAP cafea Home1 4572
+SNAP cafeb Home0 1278
+SNAP cafeb Detail0 2289
+SNAP cafeb Detail1 3236
+SNAP cafeb Home1 4577
+SNAP homea Home0 459
+SNAP homea Detail0 880
+SNAP homea Detail1 1284
+SNAP homea Home1 1806
+SNAP homeb Home0 421
+SNAP homeb Detail0 727
+SNAP homeb Detail1 1120
+SNAP homeb Home1 1554
+SNAP mobilea Home0 414
+SNAP mobilea Detail0 690
+SNAP mobilea Detail1 1157
+SNAP mobilea Home1 1576
+SNAP mobileb Home0 291
+SNAP mobileb Detail0 586
+SNAP mobileb Detail1 862
+SNAP mobileb Home1 1139
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

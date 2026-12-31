@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "updated": 63,
+    ".md": 66,
+    "links": 148,
+    "path_mentions": 189,
+    ".toml": 9,
+    ".yaml": 1,
+    ".json": 29,
+    "unchanged": 82,
+    ".kt": 5,
+    "id_mentions": 407,
+    "new": 5,
+    "schema_example_pairs": 9,
+    ".py": 40,
+    "manual_items": 151,
+    "files": 150,
+    "original_files": 145,
+    "patterns": 370,
+    "removed": 0
+  },
+  "problems": []
+}

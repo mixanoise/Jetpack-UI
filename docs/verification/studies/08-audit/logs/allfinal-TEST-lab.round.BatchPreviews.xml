@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.BatchPreviews" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-31T18:52:03" hostname="local" time="13.14">
+  <properties/>
+  <testcase name="render" classname="lab.round.BatchPreviews" time="13.14"/>
+  <system-out><![CDATA[PREVIEW_DIR shots\preview-12872467310777329484
+SNAP example Home0 draw_ms=1324 total_ms=1574
+SNAP example Home1 draw_ms=52 total_ms=276
+SNAP example Detail0 draw_ms=20 total_ms=257
+SNAP example Detail1 draw_ms=24 total_ms=251
+BATCH example duration_ms=2372 overall_ms=4534
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

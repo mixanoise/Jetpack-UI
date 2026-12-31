@@ -1,0 +1,88 @@
+Printing with useUnmergedTree = 'true'
+Node #4218 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #4363 at (l=0.0, t=9.0, r=154.0, b=163.0)px, Tag: 'back'
+ | ContentDescription = '[Назад к поставке]'
+ | Focused = 'false'
+ | Role = 'Button'
+ | Actions = [OnClick, RequestFocus]
+ | MergeDescendants = 'true'
+ |-Node #4365 at (l=154.0, t=54.0, r=936.0, b=118.0)px
+ | Text = '[Сверка позиции]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #4366 at (l=936.0, t=62.0, r=1111.0, b=110.0)px
+ | Text = '[ПР-1048]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #4369 at (l=0.0, t=174.0, r=1166.0, b=2010.0)px
+ | IsTraversalGroup = 'true'
+ | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ | Actions = [ScrollBy, ScrollByOffset]
+ |  |-Node #4371 at (l=55.0, t=240.0, r=211.0, b=292.0)px
+ |  | Text = '[UP-048]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4373 at (l=55.0, t=309.0, r=930.0, b=392.0)px
+ |  | Text = '[Лента упаковочная 48 мм]'
+ |  | [Heading]
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4379 at (l=144.0, t=504.0, r=908.0, b=556.0)px
+ |  | Text = '[Ячейка]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4380 at (l=908.0, t=501.0, r=1111.0, b=559.0)px
+ |  | Text = '[B-04-12]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4385 at (l=144.0, t=667.0, r=734.0, b=719.0)px
+ |  | Text = '[Штрихкод]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4386 at (l=734.0, t=664.0, r=1111.0, b=722.0)px
+ |  | Text = '[4601234567893]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4390 at (l=55.0, t=842.0, r=783.0, b=894.0)px
+ |  | Text = '[Принято]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4391 at (l=783.0, t=834.0, r=1111.0, b=902.0)px
+ |  | Text = '[18 из 24 шт.]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4393 at (l=55.0, t=935.0, r=1111.0, b=952.0)px
+ |  | ProgressBarRangeInfo = 'ProgressBarRangeInfo(current=0.75, range=0.0..1.0, steps=0)'
+ |  | MergeDescendants = 'true'
+ |  |-Node #4398 at (l=55.0, t=1087.0, r=821.0, b=1151.0)px
+ |  | Text = '[К приёмке]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4399 at (l=821.0, t=1095.0, r=1111.0, b=1143.0)px
+ |  | Text = '[Осталось 6 шт.]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4402 at (l=72.0, t=1212.0, r=237.0, b=1377.0)px
+ |  | ContentDescription = '[Убавить единицу]'
+ |  | Focused = 'false'
+ |  | Role = 'Button'
+ |  | Actions = [OnClick, RequestFocus]
+ |  | MergeDescendants = 'true'
+ |  |-Node #4404 at (l=254.0, t=1237.0, r=912.0, b=1353.0)px
+ |  | StateDescription = 'К приёмке 6 шт.'
+ |  | MergeDescendants = 'true'
+ |  |  |-Node #4405 at (l=510.0, t=1237.0, r=567.0, b=1353.0)px
+ |  |  | Text = '[6]'
+ |  |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #4406 at (l=567.0, t=1266.0, r=657.0, b=1324.0)px
+ |  |    Text = '[ шт.]'
+ |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #4407 at (l=929.0, t=1212.0, r=1094.0, b=1377.0)px
+ |    ContentDescription = '[Добавить единицу]'
+ |    Role = 'Button'
+ |    [Disabled]
+ |    Actions = [OnClick]
+ |    MergeDescendants = 'true'
+ |-Node #4412 at (l=55.0, t=2073.0, r=811.0, b=2125.0)px
+ | Text = '[После приёмки]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #4413 at (l=811.0, t=2068.0, r=1111.0, b=2129.0)px
+ | LiveRegion = 'Polite'
+ | Text = '[24 из 24 шт.]'
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #4415 at (l=55.0, t=2173.0, r=1111.0, b=2338.0)px, Tag: 'action'
+   Focused = 'false'
+   Role = 'Button'
+   Actions = [OnClick, RequestFocus]
+   MergeDescendants = 'true'
+    |-Node #4416 at (l=418.0, t=2227.0, r=748.0, b=2285.0)px
+      Text = '[Принять 6 шт.]'
+      Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

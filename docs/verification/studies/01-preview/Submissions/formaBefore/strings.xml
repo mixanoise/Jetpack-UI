@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="forma_brand">ФОРМА</string>
+    <string name="forma_empty">Корзина пуста</string>
+    <string name="forma_total">Корзина · 6 800 ₽</string>
+    <string name="forma_series">КОЛЛЕКЦИЯ</string>
+    <string name="forma_name">Тихий дом</string>
+    <string name="forma_dune">Ваза «Дюна»</string>
+    <string name="forma_dune_price">6 800 ₽</string>
+    <string name="forma_dune_note">Шамот · 24 см</string>
+    <string name="forma_bowl">Чаша «Лён»</string>
+    <string name="forma_bowl_price">2 400 ₽</string>
+    <string name="forma_jug">Кувшин «Ил»</string>
+    <string name="forma_jug_price">4 900 ₽</string>
+    <string name="forma_description">Ручная лепка. Внутри прозрачная глазурь, снаружи зернистая поверхность.</string>
+    <string name="forma_material">Материал</string>
+    <string name="forma_grog">Шамот</string>
+    <string name="forma_color">Цвет</string>
+    <string name="forma_sand">Песочный</string>
+    <string name="forma_height">Высота</string>
+    <string name="forma_height_value">24 см</string>
+    <string name="forma_diameter">Диаметр</string>
+    <string name="forma_diameter_value">16 см</string>
+    <string name="forma_dispatch">Отправка через 3 дня</string>
+    <string name="forma_add">Добавить в корзину</string>
+    <string name="forma_added">В корзине</string>
+    <string name="forma_remove">Убрать из корзины</string>
+    <string name="forma_open">Открыть карточку вазы</string>
+    <string name="forma_return">Вернуться к коллекции</string>
+</resources>

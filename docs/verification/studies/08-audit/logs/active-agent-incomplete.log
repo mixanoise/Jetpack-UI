@@ -1,0 +1,15 @@
+{
+  "status": "INCOMPLETE",
+  "failed_gates": [],
+  "pending_required_gates": [
+    "accessibility",
+    "material_free",
+    "scope",
+    "visual"
+  ],
+  "execution_mode": "sequential",
+  "declared_delegates": [],
+  "independent_review_verified": false,
+  "evidence_authenticated": false,
+  "release_approved": false
+}

@@ -1,0 +1,121 @@
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :app:generateDebugUnitTestConfig UP-TO-DATE
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+
+> Task :app:compileDebugUnitTestKotlin
+w: file:///<workspace>/work/audit/android/app/src/test/java/ControlsTest.kt:46:25 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///<workspace>/work/audit/android/app/src/test/java/Trial.kt:38:29 'fun setDecorFitsSystemWindows(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :app:testDebugUnitTest
+
+FlowTest > keyboardFocus STANDARD_OUT
+    EXTRA Semantics focus independent of selection OK
+
+FlowTest > keyboardFocus PASSED
+
+FlowTest > hotOatAndReturn STANDARD_OUT
+    EXTRA two-oat layoutsChecked=18
+    EXTRA real-touch filter/oat/size/reprice/double/back/remove/reset OK
+
+FlowTest > hotOatAndReturn PASSED
+
+FlowTest > largeTypeAndRtl STANDARD_OUT
+    EXTRA RTL-home layoutsChecked=16
+    EXTRA RTL-editor layoutsChecked=15
+    EXTRA RTL-added layoutsChecked=19
+    EXTRA RTL-return layoutsChecked=20
+    EXTRA RTL compact interaction OK
+
+FlowTest > largeTypeAndRtl PASSED
+
+FlowTest > directEntry STANDARD_OUT
+    EXTRA direct-entry active detail and return OK
+
+FlowTest > directEntry PASSED
+
+BatchPreviews > render STANDARD_OUT
+    PREVIEW_DIR shots\preview-2252411775346678887
+    SNAP example Home0 draw_ms=155 total_ms=424
+    SNAP example Home1 draw_ms=21 total_ms=245
+    SNAP example Detail0 draw_ms=18 total_ms=239
+    SNAP example Detail1 draw_ms=16 total_ms=240
+    BATCH example duration_ms=1156 overall_ms=1194
+
+BatchPreviews > render PASSED
+
+ControlsTest > dark STANDARD_OUT
+    EXTRA dark/secondary changedPx=135644
+    EXTRA dark/choice changedPx=135640
+    EXTRA dark/chosen changedPx=135644
+    EXTRA dark/primary changedPx=135644
+    EXTRA dark/toggle changedPx=127298
+    EXTRA dark/motion changedPx=29120
+    EXTRA cancelled, selected, reduced motion, disabled during touch OK dark
+
+ControlsTest > dark PASSED
+
+ControlsTest > light STANDARD_OUT
+    EXTRA light/secondary changedPx=135644
+    EXTRA light/choice changedPx=135640
+    EXTRA light/chosen changedPx=135644
+    EXTRA light/primary changedPx=135644
+    EXTRA light/toggle changedPx=127289
+    EXTRA light/motion changedPx=29120
+    EXTRA cancelled, selected, reduced motion, disabled during touch OK light
+
+ControlsTest > light PASSED
+
+DecodeTest > photos STANDARD_OUT
+    EXTRA SAME_PIXELS true decode4ms=[185, 188, 191, 182, 190, 182, 199] median=188 decode1ms=[48, 50, 50, 50, 48, 50, 49] median=50
+
+DecodeTest > photos PASSED
+
+Trial > order STANDARD_OUT
+    SNAP regular Home0 1232
+    SNAP regular Detail0 1979
+    SNAP regular Detail1 2667
+    SNAP regular Home1 3999
+
+Trial > order PASSED
+
+Trial > compact STANDARD_OUT
+    SNAP compact Home0 583
+    SNAP compact Detail0 859
+    SNAP compact Detail1 1064
+    SNAP compact Home1 1575
+
+Trial > compact PASSED
+
+BUILD SUCCESSFUL in 1m 8s
+26 actionable tasks: 5 executed, 21 up-to-date
+Elapsed: 69107

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="lab.round.Exercise" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-31T17:46:43" hostname="local" time="15.268">
+  <properties/>
+  <testcase name="cafeb" classname="lab.round.Exercise" time="13.782"/>
+  <testcase name="washb" classname="lab.round.Exercise" time="1.485"/>
+  <system-out><![CDATA[CHOICE cafeb taps=1
+PRICES cafeb 6
+EXTRA cafeb 3104
+CYCLE washb 190 18:45
+CYCLE washb 260 19:10
+CYCLE washb 320 19:40
+EXTRA washb 1331
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

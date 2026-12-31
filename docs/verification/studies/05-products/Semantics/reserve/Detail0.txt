@@ -1,0 +1,135 @@
+Printing with useUnmergedTree = 'true'
+Node #696 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #885 at (l=17.0, t=33.0, r=149.0, b=165.0)px, Tag: 'back'
+ | ContentDescription = '[Назад к расписанию]'
+ | Focused = 'false'
+ | Role = 'Button'
+ | Actions = [OnClick, RequestFocus]
+ | MergeDescendants = 'true'
+ |-Node #887 at (l=166.0, t=61.0, r=547.0, b=138.0)px
+ | Text = '[Новая бронь]'
+ | [Heading]
+ | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #889 at (l=0.0, t=201.0, r=1166.0, b=2148.0)px
+ | IsTraversalGroup = 'true'
+ | VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+ | Actions = [ScrollBy, ScrollByOffset]
+ |  |-Node #892 at (l=55.0, t=256.0, r=428.0, b=304.0)px
+ |  | Text = '[Среда, 16 сентября]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #894 at (l=55.0, t=315.0, r=495.0, b=402.0)px
+ |  | Text = '[11:30 – 12:30]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #897 at (l=966.0, t=305.0, r=1111.0, b=353.0)px
+ |  | Text = '[ 60 мин]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #899 at (l=66.0, t=457.0, r=1100.0, b=589.0)px
+ |  | [SelectableGroup]
+ |  |  |-Node #900 at (l=66.0, t=457.0, r=410.0, b=589.0)px
+ |  |  | Focused = 'false'
+ |  |  | Role = 'RadioButton'
+ |  |  | Selected = 'false'
+ |  |  | Actions = [OnClick, RequestFocus]
+ |  |  | MergeDescendants = 'true'
+ |  |  |  |-Node #901 at (l=171.0, t=499.0, r=306.0, b=547.0)px
+ |  |  |    Text = '[30 мин]'
+ |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #902 at (l=410.0, t=457.0, r=755.0, b=589.0)px
+ |  |  | Focused = 'false'
+ |  |  | Role = 'RadioButton'
+ |  |  | Selected = 'false'
+ |  |  | Actions = [OnClick, RequestFocus]
+ |  |  | MergeDescendants = 'true'
+ |  |  |  |-Node #903 at (l=515.0, t=499.0, r=650.0, b=547.0)px
+ |  |  |    Text = '[45 мин]'
+ |  |  |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |  |-Node #904 at (l=755.0, t=457.0, r=1100.0, b=589.0)px
+ |  |    Focused = 'false'
+ |  |    Role = 'RadioButton'
+ |  |    Selected = 'true'
+ |  |    Actions = [OnClick, RequestFocus]
+ |  |    MergeDescendants = 'true'
+ |  |     |-Node #905 at (l=860.0, t=499.0, r=995.0, b=547.0)px
+ |  |       Text = '[60 мин]'
+ |  |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #907 at (l=55.0, t=666.0, r=408.0, b=714.0)px
+ |  | Text = '[Название встречи]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #909 at (l=99.0, t=780.0, r=1067.0, b=834.0)px
+ |  | ContentDataType = 'AndroidContentDataType(androidAutofillType=1)'
+ |  | ContentDescription = '[Название встречи]'
+ |  | EditableText = 'Обсуждение релиза'
+ |  | Focused = 'false'
+ |  | ImeAction = 'Default'
+ |  | InputText = 'Обсуждение релиза'
+ |  | IsEditable = 'true'
+ |  | TextSelectionRange = 'TextRange(0, 0)'
+ |  | Actions = [GetTextLayoutResult, InsertTextAtCursor, OnAutofillText, OnClick, OnLongClick, PasteText, PerformImeAction, RequestFocus, SetSelection, SetText]
+ |  | MergeDescendants = 'true'
+ |  |-Node #919 at (l=144.0, t=964.0, r=715.0, b=1018.0)px
+ |  | Text = '[Участники]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #920 at (l=715.0, t=925.0, r=847.0, b=1057.0)px
+ |  | ContentDescription = '[Уменьшить число участников]'
+ |  | Focused = 'false'
+ |  | Role = 'Button'
+ |  | Actions = [OnClick, RequestFocus]
+ |  | MergeDescendants = 'true'
+ |  |-Node #923 at (l=899.0, t=962.0, r=928.0, b=1020.0)px
+ |  | Text = '[4]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #924 at (l=979.0, t=925.0, r=1111.0, b=1057.0)px
+ |  | ContentDescription = '[Увеличить число участников]'
+ |  | Focused = 'false'
+ |  | Role = 'Button'
+ |  | Actions = [OnClick, RequestFocus]
+ |  | MergeDescendants = 'true'
+ |  |-Node #929 at (l=55.0, t=1179.0, r=729.0, b=1243.0)px
+ |  | Text = '[Свободные переговорные]'
+ |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |  |-Node #931 at (l=55.0, t=1282.0, r=1111.0, b=1965.0)px
+ |    [SelectableGroup]
+ |     |-Node #932 at (l=55.0, t=1282.0, r=1111.0, b=1491.0)px
+ |     | Focused = 'false'
+ |     | Role = 'RadioButton'
+ |     | Selected = 'false'
+ |     | Actions = [OnClick, RequestFocus]
+ |     | MergeDescendants = 'true'
+ |     |  |-Node #935 at (l=273.0, t=1333.0, r=576.0, b=1387.0)px
+ |     |  | Text = '[Нева  ·  4 этаж]'
+ |     |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |  |-Node #937 at (l=273.0, t=1395.0, r=549.0, b=1440.0)px
+ |     |    Text = '[4 места · Экран]'
+ |     |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #939 at (l=55.0, t=1519.0, r=1111.0, b=1728.0)px
+ |     | Focused = 'false'
+ |     | Role = 'RadioButton'
+ |     | Selected = 'true'
+ |     | Actions = [OnClick, RequestFocus]
+ |     | MergeDescendants = 'true'
+ |     |  |-Node #942 at (l=273.0, t=1570.0, r=622.0, b=1624.0)px
+ |     |  | Text = '[Ладога  ·  4 этаж]'
+ |     |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |  |-Node #944 at (l=273.0, t=1632.0, r=700.0, b=1677.0)px
+ |     |    Text = '[6 мест · Экран и камера]'
+ |     |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |     |-Node #947 at (l=55.0, t=1756.0, r=1111.0, b=1965.0)px
+ |       Focused = 'false'
+ |       Role = 'RadioButton'
+ |       Selected = 'false'
+ |       Actions = [OnClick, RequestFocus]
+ |       MergeDescendants = 'true'
+ |        |-Node #950 at (l=273.0, t=1807.0, r=593.0, b=1861.0)px
+ |        | Text = '[Онега  ·  5 этаж]'
+ |        | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |        |-Node #952 at (l=273.0, t=1869.0, r=778.0, b=1914.0)px
+ |          Text = '[8 мест · Видеосвязь и доска]'
+ |          Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+ |-Node #955 at (l=55.0, t=2195.0, r=1111.0, b=2349.0)px, Tag: 'action'
+   Focused = 'false'
+   Role = 'Button'
+   Actions = [OnClick, RequestFocus]
+   MergeDescendants = 'true'
+    |-Node #956 at (l=420.0, t=2245.0, r=747.0, b=2299.0)px
+      Text = '[Забронировать]'
+      Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

@@ -1,0 +1,13 @@
+{
+  "status": "DECLARED_PASS",
+  "failed_gates": [],
+  "pending_required_gates": [],
+  "execution_mode": "native",
+  "declared_delegates": [
+    "/root/review_cafe_final",
+    "/root/role_access"
+  ],
+  "independent_review_verified": false,
+  "evidence_authenticated": false,
+  "release_approved": false
+}

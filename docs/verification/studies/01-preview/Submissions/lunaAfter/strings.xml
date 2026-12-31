@@ -1,0 +1,36 @@
+<resources>
+    <string name="phase_brand">ФАЗА</string>
+    <string name="phase_place">Териберка</string>
+    <string name="phase_date">14 августа</string>
+    <string name="phase_tonight">Сегодня ночью</string>
+    <string name="phase_forecast">Ясное небо</string>
+    <string name="phase_clear" formatted="false">86%</string>
+    <string name="phase_plan">План наблюдений</string>
+    <string name="phase_count">%1$d из 3</string>
+    <string name="phase_lead">Главный объект</string>
+    <string name="phase_saturn">Сатурн</string>
+    <string name="phase_vega">Вега</string>
+    <string name="phase_moon">Луна</string>
+    <string name="phase_star">Звезда</string>
+    <string name="phase_moon_type">Спутник Земли</string>
+    <string name="phase_vega_time">23:10</string>
+    <string name="phase_vega_alt">51°</string>
+    <string name="phase_moon_time">02:15</string>
+    <string name="phase_moon_alt">12°</string>
+    <string name="phase_time">Время</string>
+    <string name="phase_altitude">Высота</string>
+    <string name="phase_bearing">Азимут</string>
+    <string name="phase_time_value">00:40</string>
+    <string name="phase_alt_value">24°</string>
+    <string name="phase_bearing_value">132°</string>
+    <string name="phase_direction">Юго-восток</string>
+    <string name="phase_window">Окно наблюдения</string>
+    <string name="phase_interval">00:20–01:10</string>
+    <string name="phase_hint">Начните с малого увеличения. Для колец понадобится телескоп.</string>
+    <string name="phase_open">Открыть Сатурн</string>
+    <string name="phase_back">Вернуться к плану наблюдений</string>
+    <string name="phase_record">Отметить наблюдение</string>
+    <string name="phase_saved">Наблюдение записано</string>
+    <string name="phase_undo">Отменить отметку</string>
+    <string name="phase_repeat">Нажмите ещё раз, чтобы отменить</string>
+</resources>

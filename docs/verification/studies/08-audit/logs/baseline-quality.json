@@ -1,0 +1,123 @@
+{
+  "status": "INCOMPLETE",
+  "checks": [
+    {
+      "id": "tokens",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "<workspace>\\work\\audit\\before\\jetpack-ui\\scripts\\generate_theme.py",
+        "examples/design-tokens.json",
+        "--check"
+      ],
+      "stdout": "PASS: 48 color pairs; minimum 6.52:1. No files changed.\n",
+      "stderr": ""
+    },
+    {
+      "id": "ux",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "<workspace>\\work\\audit\\before\\jetpack-ui\\scripts\\validate_ux_flow.py",
+        "examples/ux-flow.json"
+      ],
+      "stdout": "PASS: 7 states, 14 transitions, 2 entries (structural checks only)\n",
+      "stderr": ""
+    },
+    {
+      "id": "audit_contract",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "<workspace>\\work\\audit\\before\\jetpack-ui\\scripts\\validate_visual_audit.py",
+        "examples/visual-audit.json"
+      ],
+      "stdout": "{\n  \"score\": 50,\n  \"coverage\": 20,\n  \"provisional\": true,\n  \"rated_weight\": 20,\n  \"applicable_weight\": 100,\n  \"unresolved_critical\": 0,\n  \"unresolved_high\": 1,\n  \"report_status\": \"INCOMPLETE\",\n  \"note\": \"Report arithmetic only; no independent verification of evidence.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "motion",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "<workspace>\\work\\audit\\before\\jetpack-ui\\scripts\\validate_motion.py",
+        "examples/motion-contract.json",
+        "--tokens",
+        "examples/design-tokens.json"
+      ],
+      "stdout": "PASS: 3 motion contracts (structural checks only)\n",
+      "stderr": ""
+    },
+    {
+      "id": "reference",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "<workspace>\\work\\audit\\before\\jetpack-ui\\scripts\\validate_reference.py",
+        "examples/reference-contract.json"
+      ],
+      "stdout": "PASS: 4 reference elements (structural checks only)\n",
+      "stderr": ""
+    },
+    {
+      "id": "patterns",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "<workspace>\\work\\audit\\before\\jetpack-ui\\scripts\\find_patterns.py",
+        "--check"
+      ],
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"count\": 370,\n  \"categories\": {\n    \"screens\": 100,\n    \"layouts\": 50,\n    \"components\": 100,\n    \"interactions\": 40,\n    \"motion\": 30,\n    \"navigation\": 20,\n    \"data\": 30\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "art_direction",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "<workspace>\\work\\audit\\before\\jetpack-ui\\scripts\\validate_art_direction.py",
+        "examples/art-direction-contract.json"
+      ],
+      "stdout": "{\n  \"status\": \"CONTRACT_VALID\",\n  \"direction_count\": 12,\n  \"pattern_count\": 3,\n  \"visual_validation\": \"NOT_RUN\",\n  \"android_validation\": \"NOT_RUN\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "dna",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "<user>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "<workspace>\\work\\audit\\before\\jetpack-ui\\scripts\\design_dna.py",
+        "validate",
+        "examples/DESIGN-DNA.json",
+        "--art",
+        "examples/art-direction-contract.json",
+        "--tokens",
+        "examples/design-tokens.json"
+      ],
+      "stdout": "{\n  \"status\": \"PROFILE_VALID\",\n  \"approval\": \"draft\",\n  \"fingerprint_sha256\": \"1bb51d34fe63cb31cef9dea968702dbd2c49ab63fc5351810ab1055aba89e9de\",\n  \"guidance\": {\n    \"minimalism\": {\n      \"value\": 80,\n      \"band\": \"high\",\n      \"guidance\": \"Remove nonfunctional ornament and redundant containers; never hide essential labels.\"\n    },\n    \"expressiveness\": {\n      \"value\": 45,\n      \"band\": \"mid\",\n      \"guidance\": \"One recognizable visual signature.\"\n    },\n    \"geometry\": {\n      \"value\": 80,\n      \"band\": \"high\",\n      \"guidance\": \"Disciplined grid, repeated proportions and crisp geometric grouping; permit reflow.\"\n    },\n    \"density\": {\n      \"value\": 55,\n      \"band\": \"mid\",\n      \"guidance\": \"Moderate grouping and information density.\"\n    },\n    \"contrast\": {\n      \"value\": 75,\n      \"band\": \"high\",\n      \"guidance\": \"Pronounced focal hierarchy and distinct surfaces; avoid competing accents.\"\n    },\n    \"dynamism\": {\n      \"value\": 30,\n      \"band\": \"low\",\n      \"guidance\": \"Static layout with immediate necessary feedback.\"\n    },\n    \"emotion\": {\n      \"value\": 25,\n      \"band\": \"low\",\n      \"guidance\": \"Neutral direct language and restrained imagery.\"\n    },\n    \"asymmetry\": {\n      \"value\": 20,\n      \"band\": \"low\",\n      \"guidance\": \"Predictable aligned structures.\"\n    }\n  },\n  \"visual_validation\": \"NOT_RUN\",\n  \"android_validation\": \"NOT_RUN\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "material_lexical_and_supplied_reports",
+      "status": "NOT_RUN"
+    },
+    {
+      "id": "source_heuristics",
+      "status": "NOT_RUN"
+    }
+  ],
+  "scope": "bundled example contracts plus optional lexical project checks, not project contract validation",
+  "android_build": "NOT_RUN",
+  "render": "NOT_RUN",
+  "device_accessibility": "NOT_RUN",
+  "dependency_coverage_verified": false,
+  "production_ready": false
+}

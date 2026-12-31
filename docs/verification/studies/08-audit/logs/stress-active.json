@@ -1,0 +1,44 @@
+{
+  "design-tokens": {
+    "cases": 1170,
+    "unexpected": {}
+  },
+  "motion-contract": {
+    "cases": 84,
+    "unexpected": {}
+  },
+  "art-direction-contract": {
+    "cases": 306,
+    "unexpected": {}
+  },
+  "visual-audit": {
+    "cases": 516,
+    "unexpected": {}
+  },
+  "agent-run": {
+    "cases": 168,
+    "unexpected": {}
+  },
+  "ux-flow": {
+    "cases": 84,
+    "unexpected": {}
+  },
+  "reference-contract": {
+    "cases": 216,
+    "unexpected": {}
+  },
+  "DESIGN-DNA": {
+    "cases": 318,
+    "unexpected": {}
+  },
+  "screen-identity": {
+    "cases": 264,
+    "unexpected": {}
+  },
+  "bench": {
+    "screens": 20,
+    "status": "REVIEW_REQUIRED",
+    "reads": 59,
+    "elapsed_ms": 63.8
+  }
+}

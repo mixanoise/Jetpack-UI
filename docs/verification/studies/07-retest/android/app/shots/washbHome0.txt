@@ -1,0 +1,105 @@
+Printing with useUnmergedTree = 'true'
+Node #4593 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+ |-Node #4597 at (l=0.0, t=0.0, r=1166.0, b=2393.0)px
+   IsTraversalGroup = 'true'
+   VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=0.0, reverseScrolling=false)'
+   Actions = [ScrollBy, ScrollByOffset]
+    |-Node #4599 at (l=55.0, t=55.0, r=213.0, b=132.0)px
+    | Text = '[Цикл]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4601 at (l=888.0, t=68.0, r=1111.0, b=120.0)px
+    | Text = '[Садовая, 7]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4603 at (l=55.0, t=220.0, r=832.0, b=313.0)px
+    | Text = '[Стиральные машины]'
+    | [Heading]
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4606 at (l=55.0, t=341.0, r=933.0, b=395.0)px
+    | LiveRegion = 'Polite'
+    | Text = '[Свободны 2 из 6]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4609 at (l=1000.0, t=342.0, r=1111.0, b=394.0)px
+    | Text = '[18:20]'
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4612 at (l=55.0, t=453.0, r=566.0, b=875.0)px, Tag: 'open'
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #4614 at (l=105.0, t=503.0, r=428.0, b=626.0)px
+    |  | Text = '[№ 02]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4618 at (l=105.0, t=634.0, r=252.0, b=686.0)px
+    |  | Text = '[До 9 кг]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4623 at (l=149.0, t=771.0, r=361.0, b=825.0)px
+    |    Text = '[Свободна]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4624 at (l=599.0, t=453.0, r=1111.0, b=875.0)px
+    | Focused = 'false'
+    | Role = 'Button'
+    | Actions = [OnClick, RequestFocus]
+    | MergeDescendants = 'true'
+    |  |-Node #4626 at (l=649.0, t=503.0, r=973.0, b=626.0)px
+    |  | Text = '[№ 03]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4630 at (l=649.0, t=634.0, r=796.0, b=686.0)px
+    |  | Text = '[До 6 кг]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4635 at (l=693.0, t=771.0, r=905.0, b=825.0)px
+    |    Text = '[Свободна]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4637 at (l=55.0, t=971.0, r=379.0, b=1035.0)px
+    | Text = '[Идёт стирка]'
+    | [Heading]
+    | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4639 at (l=55.0, t=1063.0, r=1111.0, b=1311.0)px
+    | MergeDescendants = 'true'
+    |  |-Node #4640 at (l=55.0, t=1155.0, r=303.0, b=1219.0)px
+    |  | Text = '[до 18:27]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4644 at (l=408.0, t=1138.0, r=518.0, b=1192.0)px
+    |  | Text = '[№ 06]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4645 at (l=408.0, t=1192.0, r=475.0, b=1237.0)px
+    |  | Text = '[9 кг]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4646 at (l=928.0, t=1165.0, r=1111.0, b=1210.0)px
+    |    Text = '[ещё 7 мин]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4647 at (l=55.0, t=1311.0, r=1111.0, b=1559.0)px
+    | MergeDescendants = 'true'
+    |  |-Node #4648 at (l=55.0, t=1403.0, r=303.0, b=1467.0)px
+    |  | Text = '[до 18:35]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4652 at (l=408.0, t=1386.0, r=518.0, b=1440.0)px
+    |  | Text = '[№ 01]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4653 at (l=408.0, t=1440.0, r=475.0, b=1485.0)px
+    |  | Text = '[6 кг]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4654 at (l=907.0, t=1413.0, r=1111.0, b=1458.0)px
+    |    Text = '[ещё 15 мин]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4655 at (l=55.0, t=1559.0, r=1111.0, b=1807.0)px
+    | MergeDescendants = 'true'
+    |  |-Node #4656 at (l=55.0, t=1651.0, r=303.0, b=1715.0)px
+    |  | Text = '[до 18:55]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4660 at (l=408.0, t=1634.0, r=518.0, b=1688.0)px
+    |  | Text = '[№ 04]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4661 at (l=408.0, t=1688.0, r=475.0, b=1733.0)px
+    |  | Text = '[9 кг]'
+    |  | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |  |-Node #4662 at (l=907.0, t=1661.0, r=1111.0, b=1706.0)px
+    |    Text = '[ещё 35 мин]'
+    |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+    |-Node #4666 at (l=55.0, t=1923.0, r=1111.0, b=1984.0)px
+      MergeDescendants = 'true'
+       |-Node #4669 at (l=149.0, t=1928.0, r=871.0, b=1980.0)px
+       | Text = '[На обслуживании]'
+       | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+       |-Node #4670 at (l=871.0, t=1928.0, r=1111.0, b=1980.0)px
+         Text = '[№ 05  ·  6 кг]'
+         Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

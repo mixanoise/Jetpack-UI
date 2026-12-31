@@ -1,0 +1,113 @@
+{
+  "version": "1.1",
+  "task_id": "preview-audit-r3",
+  "scope": "audit",
+  "execution_mode": "native",
+  "review_snapshot": "05fee515e9b31da1596b2ae84760a014dbb682dde02d853d981969ddb28b2a60",
+  "dna_fingerprint": null,
+  "required_gates": [
+    "scope",
+    "visual",
+    "accessibility"
+  ],
+  "reports": [
+    {
+      "role": "orchestrator",
+      "actor": "parent",
+      "task_id": "preview-audit-r3",
+      "snapshot": "05fee515e9b31da1596b2ae84760a014dbb682dde02d853d981969ddb28b2a60",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Physical device accessibility, user research and release are outside this ledger."
+      ],
+      "gates": [
+        {
+          "id": "scope",
+          "status": "PASS",
+          "evidence": [
+            "Two preview sizes, four states, Kotlin and semantic trees. Review covers the captured product flow."
+          ]
+        }
+      ]
+    },
+    {
+      "role": "visual-critic",
+      "actor": "/root/review_cafe_final",
+      "task_id": "preview-audit-r3",
+      "snapshot": "05fee515e9b31da1596b2ae84760a014dbb682dde02d853d981969ddb28b2a60",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Best overall flow in this blind review. Competing variant preferred for first impression and configuration. Only cappuccino has an order action."
+      ],
+      "gates": [
+        {
+          "id": "visual",
+          "status": "PASS",
+          "evidence": [
+            "blind review inputs b54a22c575737c48",
+            "review/r3/regularHome0.png",
+            "review/r3/regularDetail0.png",
+            "review/r3/regularDetail1.png",
+            "review/r3/regularHome1.png"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "accessibility-expert",
+      "actor": "/root/role_access",
+      "task_id": "preview-audit-r3",
+      "snapshot": "05fee515e9b31da1596b2ae84760a014dbb682dde02d853d981969ddb28b2a60",
+      "dna_fingerprint": null,
+      "changed_files": [],
+      "findings": [
+        "Review limited to renders, source and available tests. Earlier focus, outline contrast and mirroring issues closed. TalkBack and hardware keyboard on device not run."
+      ],
+      "gates": [
+        {
+          "id": "accessibility",
+          "status": "PASS",
+          "evidence": [
+            "review inputs be84d349cf936e9d",
+            "review/r3/Product.kt",
+            "review/r3/compactDetail0.txt",
+            "review/r3/compactHome1.txt"
+          ]
+        }
+      ]
+    }
+  ],
+  "final_gates": [
+    {
+      "id": "scope",
+      "status": "PASS",
+      "evidence": [
+        "Two preview sizes, four states, Kotlin and semantic trees. Review covers the captured product flow."
+      ]
+    },
+    {
+      "id": "visual",
+      "status": "PASS",
+      "evidence": [
+        "blind review inputs b54a22c575737c48",
+        "review/r3/regularHome0.png",
+        "review/r3/regularDetail0.png",
+        "review/r3/regularDetail1.png",
+        "review/r3/regularHome1.png"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "status": "PASS",
+      "evidence": [
+        "review inputs be84d349cf936e9d",
+        "review/r3/Product.kt",
+        "review/r3/compactDetail0.txt",
+        "review/r3/compactHome1.txt"
+      ]
+    }
+  ],
+  "blockers": []
+}
