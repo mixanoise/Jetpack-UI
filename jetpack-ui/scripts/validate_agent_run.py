@@ -141,7 +141,7 @@ def review_identity(run, reports, root):
     return issues
 
 
-def validate(run, *, renders=None):
+def validate(run, *, renders=None, expected_gates=()):
     require(isinstance(run, dict), "expected a ledger object")
     latest = run.get("version") == "1.2"
     fields(run, {"version", "task_id", "scope", "execution_mode", "review_snapshot", "dna_fingerprint",
@@ -158,6 +158,10 @@ def validate(run, *, renders=None):
     require(dna is None or isinstance(dna, str) and re.fullmatch(r"[a-f0-9]{64}", dna), "invalid DNA fingerprint")
     texts(run["required_gates"], 1, len(GATES), "required gates")
     required = set(run["required_gates"])
+    expected = set(expected_gates)
+    require(expected <= GATES, "unknown expected gate")
+    if run["scope"] == "audit" and "motion" in required | expected:
+        expected.add("interaction")
     require(BASE[run["scope"]] <= required <= GATES, "missing mandatory or unknown gate")
     require(dna is None or "identity" in required, "identity gate required with DNA")
     texts(run["blockers"], 0, 50, "blockers")
@@ -211,9 +215,12 @@ def validate(run, *, renders=None):
             require(all(status == "PASS" for status in statuses), "PASS masks incomplete specialist check")
     failed = sorted(g for g, row in final.items() if row["status"] == "FAIL")
     gaps = review_identity(run, reports, renders)
-    pending = sorted({g for g in required if final[g]["status"] != "PASS"} | ({"identity"} if gaps else set()))
+    missing = sorted(expected - required)
+    pending = sorted({g for g in required if final[g]["status"] != "PASS"} | set(missing)
+                     | ({"identity"} if gaps else set()))
     status = "BLOCKED" if failed or run["blockers"] else "INCOMPLETE" if pending else "DECLARED_PASS"
     return {"status": status, "failed_gates": failed, "pending_required_gates": pending,
+            "missing_planned_gates": missing,
             "identity_gaps": gaps, "execution_mode": mode, "declared_delegates": sorted(delegates),
             "independent_review_verified": False,
             "evidence_authenticated": False, "release_approved": False}
@@ -222,8 +229,10 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("ledger", type=Path)
     p.add_argument("--renders", type=Path, help="Authorize checking submitted PNGs beneath this directory")
+    p.add_argument("--require", choices=sorted(GATES), action="append", default=[],
+                   help="Repeat for requested gates. A ledger cannot silently drop a planned check.")
     args = p.parse_args()
-    result = validate(load(args.ledger), renders=args.renders)
+    result = validate(load(args.ledger), renders=args.renders, expected_gates=args.require)
     print(json.dumps(result, indent=2))
     return {"BLOCKED": 1, "INCOMPLETE": 2, "DECLARED_PASS": 0}[result["status"]]
 

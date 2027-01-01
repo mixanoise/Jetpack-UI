@@ -57,7 +57,7 @@ class DispatchTests(unittest.TestCase):
 
     def test_audit_review_is_read_only_even_when_layout_is_fixed(self):
         p=dispatch.plan("audit",open_layout=False,performance=True,motion=True)
-        self.assertEqual(set(sum(p["phases"],[])),{"visual-critic","accessibility-expert","performance-expert","motion-designer"})
+        self.assertEqual(set(sum(p["phases"],[])),{"visual-critic","accessibility-expert","performance-expert","motion-designer","ux-architect"})
         self.assertTrue(all(len(wave)<=3 for wave in p["phases"]))
 
     def test_small_and_locked_changes_skip_concepts(self):

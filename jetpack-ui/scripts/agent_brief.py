@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path, PureWindowsPath
 from generate_theme import load
-from validate_agent_run import ROLES as KNOWN_ROLES, GATE_OWNERS
+from validate_agent_run import ROLES as KNOWN_ROLES, GATE_OWNERS, BASE
 
 ROOT = Path(__file__).resolve().parents[1]
 SCOPES = ("design", "build", "redesign", "audit")
@@ -25,17 +25,35 @@ def instructions(role):
             "\nUse the relevant sections of the supplied skill, starting with "+refs+
             ".\nEligible gates - "+", ".join(r["gates"])+". "+OUTPUT)
 
-def plan(scope, *, open_layout=True, motion=None, performance=False, small=False, sequential=False, review=False):
+def plan(scope, *, open_layout=True, motion=None, performance=False, small=False, sequential=False, review=False, device=False):
     """Suggested dependencies for substantial work. Only the parent actually delegates."""
     if scope not in SCOPES:
         raise ValueError("Unknown scope")
+    if device and scope == "design":
+        raise ValueError("Use audit for a device check of existing UI")
     explicit_motion = motion is True
     if motion is None:
-        motion = scope in ("design", "build", "redesign")
+        motion = device or scope in ("design", "build", "redesign")
     phases=[]
+    interactive_review = motion and (device or scope == "audit")
+    required = set(BASE[scope])
+    needs_identity = scope != "audit" and open_layout and not small
+    if needs_identity:
+        required.update(("identity", "visual"))
+    if interactive_review:
+        required.update(("interaction", "motion"))
+    if performance:
+        required.add("performance")
+    if motion and scope != "design" and (explicit_motion or review or (scope != "audit" and open_layout and not small)):
+        required.add("motion")
+    evidence = {"device_review": device, "required_gates": sorted(required)}
+    if device:
+        # A plan consumes supplied evidence. It cannot grant access to a phone.
+        evidence.update(device_operator="parent", device_access_granted_by_plan=False,
+                        guide="references/device-audit.md")
     direct = small or (scope != "audit" and not open_layout)
-    if sequential or (direct and not (review or performance or explicit_motion)):
-        return {"owner":"orchestrator","scope":scope,"phases":phases,"spawned":False,
+    if sequential or (direct and not (review or performance or explicit_motion or device)):
+        return {**evidence,"owner":"orchestrator","scope":scope,"phases":phases,"spawned":False,
                 "review":"sequential" if sequential else "direct"}
     if scope!="audit" and not direct:
         phases += [["art-director","ux-architect"],["ui-designer"]]
@@ -46,15 +64,18 @@ def plan(scope, *, open_layout=True, motion=None, performance=False, small=False
     reviewers=["visual-critic","accessibility-expert"]
     if performance: reviewers.append("performance-expert")
     # A plan for a transition is not evidence of the actual intermediate frames.
-    if motion and (explicit_motion or review or not direct) and (scope != "design" or direct):
+    if motion and (explicit_motion or review or device or not direct) and (scope != "design" or direct):
         reviewers.append("motion-designer")
+    if interactive_review:
+        # A behavioral audit needs an interaction gate owner independent of the writer.
+        reviewers.append("ux-architect")
     review_phase = len(phases) + 1
     phases.extend([reviewers[j:j+3] for j in range(0,len(reviewers),3)])
-    return {"owner":"orchestrator","scope":scope,"phases":phases,"spawned":False,
-            "identity_review": scope != "audit" and open_layout and not small,
+    return {**evidence,"owner":"orchestrator","scope":scope,"phases":phases,"spawned":False,
+            "identity_review": needs_identity,
             "review_starts_at_phase": review_phase, "independent_review_requested": review}
 
-def handoff(role, scope, task, snapshot, inputs, writes=()):
+def handoff(role, scope, task, snapshot, inputs, writes=(), *, device=False):
     if scope not in SCOPES or role not in ROLES:
         raise ValueError("Unknown scope or role")
     if (not isinstance(inputs,(tuple,list)) or not inputs or not isinstance(writes,(tuple,list))
@@ -68,7 +89,15 @@ def handoff(role, scope, task, snapshot, inputs, writes=()):
         if (any(k in path for k in ("*","?","[","]","\r","\n")) or ".." in PureWindowsPath(path).parts
                 or not PureWindowsPath(path).name or path.endswith(("/","\\")) or Path(path).is_dir()):
             raise ValueError("List specific files as writer outputs")
-    return instructions(role)+f"\nSkill root - {ROOT}\nTask - {task}\nScope - {scope}\nSnapshot - {snapshot}\nInputs - "+", ".join(inputs)+"\nAuthorized writes - "+(", ".join(writes) if writes else "none. Work read-only.")
+    task_rules = ""
+    if device:
+        if scope == "design":
+            raise ValueError("Use audit for a device check of existing UI")
+        task_rules = ("\nDevice review - Read references/device-audit.md. Only the parent operates the device. "
+                      "Use the supplied sanitized evidence, pair observations with the exact build and action, "
+                      "and separate simulated results, OS signals and human perception. "
+                      "List missing checks even if other evidence passes.")
+    return instructions(role)+task_rules+f"\nSkill root - {ROOT}\nTask - {task}\nScope - {scope}\nSnapshot - {snapshot}\nInputs - "+", ".join(inputs)+"\nAuthorized writes - "+(", ".join(writes) if writes else "none. Work read-only.")
 
 def template(role):
     r=ROLES[role]
@@ -115,17 +144,24 @@ def main():
     hh.add_argument("--snapshot",required=True)
     hh.add_argument("--input",action="append",required=True)
     hh.add_argument("--write",action="append",default=[])
+    for command in (pp, hh):
+        command.add_argument("--device",action="store_true",help="Review device evidence. No hardware access is granted.")
     sub.add_parser("check")
     args=parser.parse_args()
     if args.cmd=="plan":
-        print(json.dumps(plan(args.scope,open_layout=not args.fixed,motion=args.motion,performance=args.performance,small=args.small,sequential=args.sequential,review=args.review),indent=2))
+        try:
+            print(json.dumps(plan(args.scope,open_layout=not args.fixed,motion=args.motion,
+                                  performance=args.performance,small=args.small,sequential=args.sequential,
+                                  review=args.review,device=args.device),indent=2))
+        except ValueError as exc:
+            parser.error(str(exc))
     elif args.cmd=="check":
         issues=check()
         print(json.dumps({"status":"FAIL" if issues else "CHECKED","issues":issues,"roles":len(ROLES),"spawned":False}))
         return int(bool(issues))
     else:
         try:
-            print(handoff(args.role,args.scope,args.task,args.snapshot,args.input,args.write))
+            print(handoff(args.role,args.scope,args.task,args.snapshot,args.input,args.write,device=args.device))
         except ValueError as exc:
             parser.error(str(exc))
     return 0

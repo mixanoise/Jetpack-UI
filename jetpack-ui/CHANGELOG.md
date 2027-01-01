@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased · device audit 2027-01-01.1
+
+- Assign interaction review to a UX Architect for behavioral audits. Keep the existing visual, accessibility and motion reviewers and the single operator of an authorized device.
+- Check the planned gates against the ledger. Expose missing declarations separately from evidence that a person still needs to verify.
+- Add offline diagnostics for paired frame timings and app-specific haptic intervals. Inspect the first visit, warm return, thermal conditions and historical log blocks.
+- Check the stable region around a moving selection as well as the mark, focus and click area. Cover hidden shortcuts, interrupted data updates and incomplete accessibility exports.
+
 ## Unreleased · product identity 2026-12-31.3
 
 - Separate product rules from each screen's application. Require independent visual evidence in an open redesign, including projects without a DNA fingerprint.

@@ -15,6 +15,8 @@ When image input is available, inspect the supplied reference. Note viewport, ap
 
 ## Audit
 
+For interactive audits include the user task and its return path, motion evidence and a specific control case. For [on-device checks](device-audit.md) preserve personal choices and compare the exact builds. A static audit stays within the supplied artifacts.
+
 Use [Visual Critic](visual-critic.md) for structured evidence, priorities and regression review. A report validator does not independently verify any finding.
 
 Inspect source and screenshots if available. For each issue give: severity (critical/high/medium/low), observed evidence, user impact, recommended fix, and verification method. Distinguish static review from rendered review. Prioritize broken tasks, accessibility, unreadable or clipped content and navigation before polish. Offer specific Compose changes when useful. Do not modify the project in audit-only mode.

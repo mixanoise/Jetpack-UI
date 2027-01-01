@@ -18,6 +18,10 @@ Use for substantial implementations and performance reviews. The priority is cor
 5. For drawing use drawWithCache only for genuinely reusable objects; avoid per-frame allocation and unbounded loops; supply alternative semantics for meaningful Canvas content. For image-heavy UI use existing image loading/caching with appropriate decode sizes, placeholders and failure behavior.
 6. Change one plausible bottleneck at a time, rerun equivalent tests, inspect regressions. Report before/after values only from comparable measurements. Use Macrobenchmark and Baseline Profiles if already supported or explicitly approved; do not force tooling changes.
 
+## Measure transitions on a phone
+
+Use [device evidence](device-audit.md) to separate the first visit, warm cycles, return and rest. Report early outliers alongside percentiles. Use paired local framestats with `scripts/device_frames.py` for Android counter deltas and the first transition window. Check sample overlap, input contamination, thermal conditions and differing totals. A suspected remount needs a lifetime or subscription count. Measure the cost of the first visit and hidden work again after caching.
+
 ## Verification matrix
 
 - State: initial, content, refresh, empty, failure, retry, cancellation, recreation; test late and duplicate events.

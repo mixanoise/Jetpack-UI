@@ -10,6 +10,8 @@ Respect edge-to-edge system bars, cutouts, gestures and IME. Apply root/content 
 
 ## Accessibility
 
+A [device export](device-audit.md) may omit state descriptions or separate a clickable parent from its label. Retain ancestry. Check merged semantics, platform nodes and observed speech as distinct evidence. Exercise shortcuts under a modal and beside a panel. Check the former focus target after a cancelled drag and the opener after dismissal.
+
 - Aim for at least 48 x 48 dp touch targets for interactive elements on Android, including small visual icons. Avoid overlapping targets.
 - Use semantic labels and roles for actions and controls, selected/toggle states and relevant error feedback. Decorative images/icons should not add redundant announcements; meaningful icons need appropriate descriptions.
 - Avoid encoding status only through color. As a baseline, aim for WCAG AA contrast of 4.5:1 for normal text and 3:1 for large text and relevant non-text control indicators; verify against actual rendered backgrounds. Use stronger contrast where appropriate. Disabled controls have different contrast considerations; do not make essential information unreadable.

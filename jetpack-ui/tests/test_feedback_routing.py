@@ -41,7 +41,7 @@ class FeedbackRouting(unittest.TestCase):
     def test_interaction_audit_has_no_author(self):
         self.assertNotIn("motion-designer",sum(dispatch.plan("audit")["phases"],[]))
         roles=sum(dispatch.plan("audit",motion=True,open_layout=False)["phases"],[])
-        self.assertEqual(set(roles),{"motion-designer","visual-critic","accessibility-expert"})
+        self.assertEqual(set(roles),{"motion-designer","visual-critic","accessibility-expert","ux-architect"})
 
     def test_cli_defaults_and_explicit_modes(self):
         for args,expected in [(("build",),True),(("design","--static"),False),

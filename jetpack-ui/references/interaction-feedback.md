@@ -57,6 +57,7 @@ A quantity step is a discrete choice, including reaching zero. On API 34+ prefer
 For authorized device testing, distinguish four levels of evidence. The reducer accepted the event. The view received one intended constant. The OS recorded completion. The user actually felt it. No earlier level establishes a later one.
 
 - When available, examine app-scoped vibrator service diagnostics for the exact test window. In a local ADB session filter `dumpsys vibrator_manager` in memory to this package and these timestamps. Diagnostic format and access vary. Keep only aggregate action, constant and status. Never disclose unrelated apps, user input or identifiers. Do not disturb a live user session or change phone settings. Missing logs mean unknown.
+- Read all package-matched records in the action interval. Some devices append older history after recent events. Never take a fixed tail first. Use the local [diagnostic procedure](device-audit.md) when applicable.
 - A `finished` entry supports OS completion. `ignored_unsupported` indicates that this request fell through on this device. If a discrete step maps to an unsupported texture, choose an appropriate standard tick that the same device completed for an equivalent interaction. Retest the affected actions and their silent paths. Do not retry on every click, use a second motor API, disable user preferences or special-case a device model.
 - A suppressed effect due to policy, system settings or the view is a silent outcome to respect. The [Android haptics guide](https://developer.android.com/develop/ui/views/haptics/haptics-apis) distinguishes optimized effect support from a platform fallback. Hardware capability lists alone do not establish delivery. Treat a human report about strength or comfort separately.
 
@@ -75,6 +76,9 @@ When the focused control is replaced, move keyboard focus to a logical next acti
 Use the motion catalogue for concrete mechanics. MOT-001 covers contact, MOT-003 through MOT-005 cover markers, MOT-008 handles counts, MOT-009 covers replacement, MOT-023 through MOT-025 cover navigation and measured tabs, MOT-029 covers success and MOT-030 covers motion reduction. Choose the relevant cases and run their checks.
 
 ## Where successful end states can hide a failure
+
+- Check the active mark and the unchanged surrounding material separately on hover, down, hold, up, cancel and reversal. A generic full-column overlay can flash through a moving or translucent selection. Keep the full semantic and hit area. Localize feedback to the control, preserve a visible focus indication and verify the untouched background with a second crop. Include horizontal and stacked alternatives where applicable.
+- Change a secondary value during an in-flight animation. Keep current data authoritative after the next frame and on completion. Cover alternate inputs under a modal and in a visible second pane. See [phone testing](device-audit.md) for paired device evidence.
 
 - For replacement, fade, drawer and sheet transitions, pause immediately before the incoming command becomes visible. Try a coordinate tap where the hidden control would be. Check the active accessibility tree and keyboard focus. Raw unmerged descendants alone cannot establish that input is possible.
 - On return, try a real pointer tap at the first moment a control looks usable. A semantics action bypasses hit testing. Verify its effect once, then reverse the gesture slowly across the boundary and check both focus and wasted work. Sample the frame and the actual event against the same test clock.

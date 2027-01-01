@@ -20,6 +20,8 @@ From the skill directory:
 | Compose linter | ui_tools.py lint | Forbidden imports plus heuristic review prompts |
 | Dependency inspector | check_material_free.py | Existing lexical scan plus supplied reports |
 | Screenshot comparator | compare_reference_images.py | Existing aligned-pixel diagnostics |
+| Device frame diagnostics | device_frames.py | Local paired single-window Android framestats. [Limits and examples](device-audit.md) |
+| Haptic diagnostics | device_haptics.py | Local filtered records and an explicit time interval. No raw log output |
 | Quality runner | quality_runner.py | Fixed bundled examples plus optional lexical project checks |
 
 Examples:
