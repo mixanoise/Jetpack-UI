@@ -1,5 +1,9 @@
 # Reference Intelligence — screenshot to native Compose
 
+## Quick guidance
+
+For faithful work match measured geometry, text wrapping, crop and states. Label estimated px-to-dp ratios. For inspiration reuse only the requested traits.
+
 Use when a user supplies a screenshot, mockup, sketch, design specification or multiple reference screens. Prefer faithful implementation over unsolicited redesign. No Material 2/3, HTML, WebView, flattened screenshot as UI, or invisible hit regions over a screenshot. Use real Compose layout, text, semantics and state. Preserve existing project architecture and tokens unless change is requested.
 
 ## 1. Capture the evidence

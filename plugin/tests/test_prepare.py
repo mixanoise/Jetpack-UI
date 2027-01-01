@@ -125,12 +125,26 @@ class PrepareTests(unittest.TestCase):
         self.assertIn("No style", str(result["warnings"]))
         self.assertTrue(1 <= len(result["patterns"]) <= 3)
 
+    def test_long_query_keeps_intent_and_a_short_reply(self):
+        # A full sentence pasted instead of keywords used to require an MCP retry.
+        self.assertEqual(
+            PREPARE["inputSchema"]["properties"]["query"]["maxLength"], 1024
+        )
+        for size in (512, 1024):
+            suffix = " доступность"
+            query = "x" * (size - len(suffix)) + suffix
+            result = prepare(
+                {**self.args, "query": query}, _product_options, _find_patterns
+            )
+            self.assertIn("adaptive-accessibility", result["guidance"])
+            self.assertNotIn(query, json.dumps(result, ensure_ascii=False))
+
     def test_reject_invalid_before_callbacks(self):
         self.assertEqual(PREPARE["name"], "prepare")
         callback = Mock()
         for invalid in (
             {"query": "  "},
-            {"query": "x" * 501},
+            {"query": "x" * 1025},
             {"width_dp": False},
             {"height_dp": -1},
             {"font_scale": float("inf")},

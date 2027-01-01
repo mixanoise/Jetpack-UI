@@ -1,5 +1,9 @@
 # Motion Engine — Material-free
 
+## Quick guidance
+
+Explain the state change with motion. Handle interruptions, cancellation and reduced motion. Check the end state and avoid per-frame layout work.
+
 Start with [interaction feedback](interaction-feedback.md) for all live controls. Choose a change that describes the task, then implement its physical response. An example timing or scale value is a starting point.
 
 ## Design intent and selection

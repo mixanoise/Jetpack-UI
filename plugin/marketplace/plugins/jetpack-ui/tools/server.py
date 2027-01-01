@@ -468,7 +468,7 @@ _WORKFLOW_NAMES = frozenset(tool["name"] for tool in _WORKFLOWS)
 
 
 def workflows_only():
-    return os.environ.get("JETPACK_UI_TOOLS") == "workflows"
+    return os.environ.get("JETPACK_UI_TOOLS") != "all"
 
 
 def _reply(message_id, result=None, error=None):

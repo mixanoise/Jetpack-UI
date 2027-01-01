@@ -57,7 +57,7 @@ class UniversalReleaseTests(unittest.TestCase):
         self.assertRegex(metadata, r"(?m)^  default_prompt: .*\$jetpack-ui\b")
 
     def test_module_coverage(self):
-        text = (ROOT/'SKILL.md').read_text(encoding='utf-8')
+        text = (ROOT/'GUIDE.md').read_text(encoding='utf-8')
         for name in ('art-direction','advanced-art-director','design-dna-engine','living-design-system','multi-agent-architecture','tooling-automation','release-workflow','design-pattern-library','design-system-engine','component-library','ux-intelligence','visual-critic','motion-engine','reference-intelligence','compose-engineering','engineering-performance','dependency-guard'):
             self.assertIn(f'references/{name}.md', text)
 

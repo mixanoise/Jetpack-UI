@@ -1,5 +1,9 @@
 # Adaptive and accessible design
 
+## Quick guidance
+
+Reflow at compact widths and large fonts. Check wrapping, focus order, roles, labels and 48 dp targets. Show status without relying on color.
+
 ## Window adaptation
 
 Use available window dimensions, not device identity or orientation alone. Use Foundation constraints and project-defined width breakpoints, or non-Material window metrics APIs when available. On compact widths, prioritize one focused pane; on wider layouts, consider list-detail, supporting panes, rails, grids or a bounded readable content width. Preserve selection and navigation state across window resizing. Account for multi-window, landscape, foldable hinges/postures when in scope. Avoid merely stretching phone layouts across tablets. Verify current adaptive API signatures before implementation.

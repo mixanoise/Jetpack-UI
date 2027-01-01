@@ -1,5 +1,9 @@
 # Fast local Compose screenshots
 
+## Quick guidance
+
+Batch viewports in review. Match density, scale, state and locale. Inspect the actual PNG and merged tree. Recheck after edits against the last accepted report.
+
 Respect an explicit renderer choice. Layoutlib produces Android previews. Robolectric with native graphics can capture a ComposeView on the local JVM. Identify the renderer on comparisons and hold it constant. A Robolectric image is not a device run. Neither renderer establishes gesture handling, accessibility or performance.
 
 ## Independent A/B captures

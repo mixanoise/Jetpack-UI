@@ -6,6 +6,7 @@ import re
 from collections import Counter
 
 import skill_guide
+import task_guidance
 from inspect_project import inspect_project
 
 PRODUCT_JOBS = (
@@ -40,11 +41,13 @@ PRODUCT_FACTS = (
     "range",
     "series",
 )
+MAX_QUERY = 1024
 PREPARE = {
     "name": "prepare",
     "title": "Подготовка",
     "description": (
-        f"Compose guide, project scan and patterns. Short English query. {skill_guide.GUIDE}"
+        "Project scan, patterns and inline task guidance. Include intent in query. "
+        "Use this guidance directly. Skip manuals unless a detail is missing."
     ),
     "annotations": {"readOnlyHint": True, "openWorldHint": False},
     "inputSchema": {
@@ -56,7 +59,12 @@ PREPARE = {
                 "type": "string",
                 "description": "Absolute folder or .kt",
             },
-            "query": {"type": "string", "minLength": 1, "maxLength": 500},
+            "query": {
+                "type": "string",
+                "description": "Action + target in 3-12 words. Example: audit checkout for clipped text.",
+                "minLength": 1,
+                "maxLength": MAX_QUERY,
+            },
             "jobs": {
                 "type": "array",
                 "minItems": 1,
@@ -82,10 +90,10 @@ def options_for(args):
     if (
         not isinstance(query, str)
         or not query.strip()
-        or len(query) > 500
+        or len(query) > MAX_QUERY
         or "\0" in query
     ):
-        raise ValueError("Use a non-empty query up to 500 characters")
+        raise ValueError(f"Use a short task phrase up to {MAX_QUERY} characters")
     jobs = args.get("jobs", ["review"])
     facts = args.get("facts", [])
     if (
@@ -264,6 +272,7 @@ def prepare(args, product_options, find_patterns):
     decisions, matches = guidance(product, patterns, args["query"], warnings)
     return {
         **skill_guide.brief(),
+        "guidance": task_guidance.select(args, project),
         "project": project,
         "decisions": decisions,
         "patterns": matches,

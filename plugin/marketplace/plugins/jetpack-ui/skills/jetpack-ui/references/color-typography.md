@@ -1,5 +1,9 @@
 # Design Intelligence: color and typography
 
+## Quick guidance
+
+Use project type roles and contrast pairs. Test the longest localized label and large text. Reflow before shrinking text. Keep hierarchy legible without color.
+
 ## Color workflow
 
 1. Start with existing semantic tokens and brand requirements. Separate identity colors from semantic action/status colors. Choose a neutral surface family and a primary/onPrimary pair; use secondary/tertiary roles only for distinct purposes. Specify surface/onSurface, muted text, outline, error and other needed roles rather than raw per-screen hex values.

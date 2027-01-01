@@ -1,5 +1,9 @@
 # What happens under the finger
 
+## Quick guidance
+
+Give each enabled target a distinct press state. Commit on release, cancel on drag or interruption, and expose role, enabled and selected states in semantics.
+
 Use this for a runnable screen, a control or an interaction audit. Keep the user’s scope. A faithful still, a preview task and a product that will run on a phone can have different acceptance criteria.
 
 ## Decide how an action feels

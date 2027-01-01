@@ -1,4 +1,4 @@
-# Jetpack UI for Codex · 0.7.1
+# Jetpack UI for Codex · 0.8.1
 
 This directory contains the Jetpack UI plugin, its [bundled skill](marketplace/plugins/jetpack-ui/skills/jetpack-ui/SKILL.md), a Python MCP server and an offline Compose preview host. The [standalone skill](../jetpack-ui/) at the repository root has its own release history. Installing the plugin requires no separate skill installation.
 
@@ -26,7 +26,19 @@ Open a new Codex session. Verify that `jetpack-ui-tools` is enabled. Try asking 
 | `review` | Render trusted Kotlin or inspect existing snapshots, check layout and data, and optionally replay a [user journey](marketplace/plugins/jetpack-ui/skills/jetpack-ui/references/interaction-scenarios.md). |
 | `recheck` | Compare edits with the previous review and report regressions or missing evidence. |
 
-A normal session exposes all 19 tools. For the three workflows only, use `.\.venv\Scripts\python.exe -B session.py --workflows` from this directory. The launcher only changes the current session. The server sends the core skill at startup. Read the full instructions at `jetpack-ui://skill/SKILL.md` or pass `--full-guide` to the launcher.
+By default Codex sees just these three workflows. Start Codex normally. The MCP manifest allows all 19 tools so diagnostics can be enabled for a single session. The server filters both discovery and calls, including legacy names.
+
+### How the agent gets instructions
+
+The server sends the short [core skill](marketplace/plugins/jetpack-ui/skills/jetpack-ui/SKILL.md) at startup. Call `prepare` once. Use a short action and target in `query`, such as “audit the checkout for text clipping”, and pass the relevant `jobs`, `facts` and window constraints. The optional fields still use the existing schema.
+
+The `guidance` object contains one to three short instructions, up to 540 characters of advice in total. For example, a booking form with a quantity and price gets guidance on validation, totals and interaction checks. Local rules match English and Russian task wording first, then use viewport, product mechanics and project evidence. Generic requests get a fallback. Topic names and advice come from bundled references. Project text cannot supply instructions.
+
+Follow those instructions directly. If a detail is missing, read just the selected topic at `jetpack-ui://skill/references/{topic}.md`. The core is available at `jetpack-ui://skill/SKILL.md` and the [detailed guide](marketplace/plugins/jetpack-ui/skills/jetpack-ui/GUIDE.md) at `jetpack-ui://skill/GUIDE.md`.
+
+### Optional session settings
+
+From this directory, run `.\.venv\Scripts\python.exe -B session.py --all-tools` for all 19 tools, or use `--full-guide` to send the detailed guide at startup. These options can be combined. The previous `--workflows` flag still explicitly selects the compact set. For other MCP clients the equivalent server environment settings are `JETPACK_UI_TOOLS=all` and `JETPACK_UI_GUIDE=full`.
 
 ## Optional Android rendering
 

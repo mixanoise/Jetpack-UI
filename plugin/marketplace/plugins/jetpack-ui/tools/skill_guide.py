@@ -6,14 +6,16 @@ from pathlib import Path
 SKILL_ROOT = Path(__file__).resolve().parents[1] / "skills" / "jetpack-ui"
 BASE = "jetpack-ui://skill/"
 GUIDE = BASE + "SKILL.md"
+DETAILS = BASE + "GUIDE.md"
 MARKDOWN = "text/markdown"
 RESOURCES = [
     {
         "uri": GUIDE,
         "name": "Jetpack UI guide",
-        "description": "Complete instructions and links to task-specific references.",
+        "description": "Core rules. Use the inline guidance from prepare first.",
         "mimeType": MARKDOWN,
     },
+    {"uri": DETAILS, "name": "Detailed Jetpack UI guide", "mimeType": MARKDOWN},
     {
         "uri": BASE + "agents/roles.json",
         "name": "Review roles",
@@ -76,13 +78,12 @@ BODY = _guide()
 
 def instructions():
     """Ship the skill's operating rules once. Keep the full text opt-in."""
-    core, marker, _ = BODY.partition("\n## Three MCP scenarios")
-    if not marker:
-        raise ValueError("Missing routing section in the bundled Jetpack UI skill")
-    body = BODY if os.environ.get("JETPACK_UI_GUIDE") == "full" else core.rstrip()
+    body = BODY
+    if os.environ.get("JETPACK_UI_GUIDE") == "full":
+        body += "\n\n" + read(DETAILS)["text"].strip()
     return (
-        f"For Jetpack UI tasks only. Full built-in skill via MCP resources/read at {GUIDE}. "
-        f"Resolve relevant links against {BASE}.\n\n" + body
+        f"For Jetpack UI only. Core {GUIDE}. "
+        f"Optional topic via {BASE}references/{{topic}}.md.\n\n" + body
     )
 
 

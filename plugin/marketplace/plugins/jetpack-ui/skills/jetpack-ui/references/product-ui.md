@@ -1,5 +1,9 @@
 # Everyday Android product UI
 
+## Quick guidance
+
+Make the main decision and next action visible together. Distinguish exceptional states in words. Use real content to test the most constrained state.
+
 Design the interface someone would use for the twentieth time. Apply to everyday applications, mockups, new concepts, high-end UI and product redesigns. Approved designs, faithful references and scoped product requirements take priority.
 
 For substantial original layouts with design freedom, use [Independent product layouts](product-alternatives.md) before implementation. Preserve approved structure for faithful references, narrow fixes and component-only work. Use the job table below as a checklist of user needs. In substantial open work, test a different way to group, compare or act on the content before settling on a familiar arrangement.

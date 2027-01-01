@@ -25,7 +25,7 @@ def resource(uri):
 
 
 class GuideTests(unittest.TestCase):
-    @patch.dict(os.environ, {"JETPACK_UI_GUIDE": "compact"})
+    @patch.dict(os.environ, {"JETPACK_UI_GUIDE": "compact", "JETPACK_UI_TOOLS": ""})
     def test_initialize_contains_the_bundled_core_once(self):
         body = (
             (SKILL / "SKILL.md")
@@ -41,6 +41,7 @@ class GuideTests(unittest.TestCase):
                 self.assertEqual(reply["instructions"].count(core), 1)
                 self.assertIn(skill_guide.GUIDE, reply["instructions"])
                 self.assertLess(len(reply["instructions"]), 1500)
+                self.assertNotIn("## Three MCP scenarios", reply["instructions"])
                 for token in (
                     "PASS",
                     "FAIL",
@@ -55,12 +56,14 @@ class GuideTests(unittest.TestCase):
                 self.assertNotIn(str(Path.home()), reply["instructions"])
                 for name in ("prepare", "review", "recheck"):
                     self.assertIn(f"\x60{name}\x60", reply["instructions"])
-        self.assertEqual(len(rpc("tools/list")["tools"]), 19)
+        self.assertEqual(len(rpc("tools/list")["tools"]), 3)
 
     @patch.dict(os.environ, {"JETPACK_UI_GUIDE": "full"})
     def test_full_mode_contains_the_complete_bundled_guide_once(self):
         guide = resource(skill_guide.GUIDE)["text"].split("\n---\n", 1)[1].strip()
-        self.assertEqual(rpc("initialize")["instructions"].count(guide), 1)
+        full = rpc("initialize")["instructions"]
+        self.assertEqual(full.count(guide), 1)
+        self.assertEqual(full.count(resource(skill_guide.DETAILS)["text"].strip()), 1)
 
     def test_resources_include_only_packaged_guidance(self):
         entries = rpc("resources/list")["resources"]
@@ -68,6 +71,7 @@ class GuideTests(unittest.TestCase):
             {e["uri"] for e in entries},
             {
                 skill_guide.GUIDE,
+                skill_guide.DETAILS,
                 skill_guide.BASE + "agents/roles.json",
                 skill_guide.BASE + "adapters/INSTALL.md",
             },
@@ -87,6 +91,9 @@ class GuideTests(unittest.TestCase):
     def test_guide_links_and_fragments_resolve(self):
         guide = resource(skill_guide.GUIDE)["text"]
         self.assertEqual(guide, (SKILL / "SKILL.md").read_text(encoding="utf8"))
+        details = resource(skill_guide.DETAILS)["text"]
+        self.assertEqual(details, (SKILL / "GUIDE.md").read_text(encoding="utf8"))
+        guide += "\n" + details
         for link in re.findall(r"\]\(([^)]+)\)", guide):
             path, _, anchor = link.partition("#")
             text = resource(skill_guide.BASE + path)["text"]
@@ -109,7 +116,7 @@ class GuideTests(unittest.TestCase):
                 resource(uri)
         self.assertEqual(rpc("ping"), {})
 
-    def test_prepare_contains_only_the_core_and_link(self):
+    def test_prepare_contains_the_core_link_and_guidance(self):
         result = rpc(
             "tools/call",
             name="prepare",
@@ -123,9 +130,10 @@ class GuideTests(unittest.TestCase):
         self.assertIn("Exclude Material", result["instructions"])
         self.assertIn(result["instructions"], resource(result["guide"])["text"])
         self.assertLess(len(result["instructions"]), 750)
+        self.assertIn("product-ui", result["guidance"])
 
     @patch.dict(os.environ, {"JETPACK_UI_TOOLS": "workflows"})
-    def test_optional_workflows_only_mode(self):
+    def test_explicit_workflows_only_mode(self):
         tools = rpc("tools/list")["tools"]
         self.assertEqual([t["name"] for t in tools], ["prepare", "review", "recheck"])
         with patch.dict(
@@ -134,9 +142,10 @@ class GuideTests(unittest.TestCase):
             for name in ("audit", "jetpack_ui_audit_render"):
                 with self.assertRaisesRegex(server.ToolError, "unknown tool"):
                     rpc("tools/call", name=name, arguments={})
-        self.test_prepare_contains_only_the_core_and_link()
-        self.assertIn("## Three MCP scenarios", resource(skill_guide.GUIDE)["text"])
+        self.test_prepare_contains_the_core_link_and_guidance()
+        self.assertIn("## Three MCP scenarios", resource(skill_guide.DETAILS)["text"])
 
+    @patch.dict(os.environ, {"JETPACK_UI_TOOLS": "all"})
     def test_diagnostics_do_not_repeat_the_guide(self):
         for name in ("review", "recheck", "audit"):
             with patch.dict(server.HANDLERS, {name: lambda args: {"ok": True}}):

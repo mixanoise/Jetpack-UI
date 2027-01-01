@@ -1,9 +1,11 @@
 """P1 contract and sensitivity tests using synthetic, deterministic fixtures."""
 
+import os
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from PIL import Image, ImageDraw
 
@@ -163,6 +165,7 @@ class VisualTools(unittest.TestCase):
         self.assertEqual(shifted["signal"], "different")
         self.assertLess(shifted["score"], 0.2)
 
+    @patch.dict(os.environ, {"JETPACK_UI_TOOLS": "all"})
     def test_mismatched_tree_and_transport(self):
         bad = self.root / "wrong.txt"
         bad.write_text("Node #1 at (l=0, t=0, r=700, b=400)px", encoding="utf8")

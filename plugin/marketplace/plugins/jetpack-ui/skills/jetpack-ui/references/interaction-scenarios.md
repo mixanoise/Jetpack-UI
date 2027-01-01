@@ -1,5 +1,9 @@
 # Check a Compose user journey
 
+## Quick guidance
+
+Pass scenario or scenario_path to review for live UI. Check a cancelled press, a meaningful state change and return. Verify the first failure before editing.
+
 Use live `review` on authorized, trusted Kotlin. The offline Android host executes local code outside a sandbox. Each viewport starts at the entry point and runs the same steps. Saved `snapshots` cannot replay input.
 
 ## Review and recheck

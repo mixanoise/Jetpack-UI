@@ -1,5 +1,9 @@
 # Design System Engine
 
+## Quick guidance
+
+Trace project theme and token owners before changing styles. Reuse named primitives, resolve conflicting values in source and cover existing theme variants.
+
 ## Start with the project, not the generator
 
 1. Inspect current theme, dependency versions, component wrappers, resources and token ownership. For an existing design system, reuse or extend it with minimal diffs. Never replace a theme or upgrade dependencies just to fit this engine.

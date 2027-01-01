@@ -1,5 +1,9 @@
 # Material-free dependency guard
 
+## Quick guidance
+
+Check imports and actual dependency reports separately. Reuse approved Foundation primitives. Report pre-existing Material separately from delivered UI.
+
 The skill must not add or use Material 2, Material 3, Material icon packs, ripple artifacts or Material adaptive modules. Reject Kotlin package references in `androidx.compose.material` and `androidx.compose.material3` namespaces, and dependencies in those Maven groups or subgroups. Standalone `androidx.compose.foundation`, `androidx.compose.ui`, `androidx.compose.runtime`, `androidx.compose.animation` and non-Material AndroidX libraries are allowed when justified. The optional scanner also flags classic Android `com.google.android.material` dependencies as a conservative safeguard against introducing a Material UI stack. If the host app already uses them outside the target Compose UI, report the conflict; do not remove existing dependencies without authorization.
 
 ## Three separate checks

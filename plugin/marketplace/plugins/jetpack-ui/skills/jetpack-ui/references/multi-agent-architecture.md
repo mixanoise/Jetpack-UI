@@ -1,5 +1,9 @@
 # Working with ordinary Codex subagents
 
+## Quick guidance
+
+For substantial open work use one writer and independent reviews when allowed. Otherwise check locally and report missing independent evidence.
+
 The parent owns the scope, briefs, integration and final response. For substantial original layouts, premium work, repeated visual failures and substantive audits, use the supported Codex delegation tool. **Spawn real ordinary subagents and collect the reports.** Keep everything inside this skill. No installation step, extra configuration, model override or special agent name is required. Use the user's instructions, time budget, host capabilities and permissions. For a small edit, one component or a faithful implementation, work directly unless the user requests independent checks. A substantial audit of a locked reference still starts with independent reviewers. When delegation is disallowed or unavailable, report a sequential review and its limitations.
 
 ## Routing and ownership

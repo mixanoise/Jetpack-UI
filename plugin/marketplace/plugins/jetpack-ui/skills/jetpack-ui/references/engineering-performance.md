@@ -1,5 +1,9 @@
 # Performance, state and lifecycle
 
+## Quick guidance
+
+Measure the slow interaction first. Check stable keys, recomposition scope and work during layout or draw. Compare the same release workload after a fix.
+
 Use for substantial implementations and performance reviews. The priority is correct behavior and readable code, then measured optimization. Keep all UI Material-free.
 
 ## State and effects

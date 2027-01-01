@@ -1,5 +1,9 @@
 # UX Intelligence — Material-free interaction design
 
+## Quick guidance
+
+Map entry, validation, errors, retry and Back. Keep user input on return, clear invalid choices with an explanation and disable unsafe actions.
+
 Use for multi-screen design, navigation, forms, search, onboarding, screen states or UX audits. For a small visual edit, preserve existing flows. Do not invent research findings or product capabilities. Treat proposed user journeys as hypotheses until tested.
 
 ## Workflow and deliverables

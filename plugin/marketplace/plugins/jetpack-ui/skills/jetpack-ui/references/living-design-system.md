@@ -1,5 +1,9 @@
 # Living Design System
 
+## Quick guidance
+
+Check project-owned design records and their revision before reusing an identity. Keep approved components and screen conventions consistent.
+
 Codex reuses project-owned files across sessions. This is local versioned documentation and declared
 contracts, not a background service, automatic memory or source-code analyzer.
 

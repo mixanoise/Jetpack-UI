@@ -1,5 +1,9 @@
 # Compose engineering
 
+## Quick guidance
+
+Preserve approved geometry and behavior outside the requested scope. Hoist changing state, expose Modifier and use stable keys. Check the edited state in Compose.
+
 ## Project compatibility first
 
 Inspect the module Gradle files, version catalog, BOM, Kotlin/Compose compiler setup, minSdk, targetSdk, existing theme and navigation. Use the project's actual versions. Prefer stable APIs; use experimental APIs only for a specific benefit, with necessary opt-in and disclosure. The BOM coordinates supported Compose libraries, not every AndroidX dependency. If no project is available, state the assumed Foundation/UI/Runtime Compose setup without inventing current versions. Use only dependencies that are present or explicitly proposed.

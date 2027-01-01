@@ -1,5 +1,9 @@
 # Phone testing and device evidence
 
+## Quick guidance
+
+Check real focus, input cancellation, Back and restoration on an authorized device. Without a device mark those checks NOT_RUN. A preview cannot establish them.
+
 Use this for an authorized Android run or a review of supplied device evidence. A request to review files alone supplies no authority to install software or operate a phone. Respect a screenshot-only brief. A specialist reads the scoped evidence. One parent operates the device and owns the input sequence.
 
 ## Establish the target before interaction

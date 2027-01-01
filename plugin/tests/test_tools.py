@@ -1,6 +1,7 @@
 """Run python -B -m unittest discover -s tests from the marketplace parent."""
 
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -162,6 +163,29 @@ class Preview(unittest.TestCase):
                     render({"source_path": str(source), "composable": name})
             compiler.assert_not_called()
 
+
+class CompactTools(unittest.TestCase):
+    @patch.dict(os.environ)
+    def test_only_explicit_all_enables_diagnostics(self):
+        for mode in (None, "", "workflows", "unknown", "ALL"):
+            with self.subTest(mode=mode):
+                if mode is None:
+                    os.environ.pop("JETPACK_UI_TOOLS", None)
+                else:
+                    os.environ["JETPACK_UI_TOOLS"] = mode
+                tools = server._dispatch({"method": "tools/list"})["tools"]
+                self.assertEqual(
+                    [t["name"] for t in tools], ["prepare", "review", "recheck"]
+                )
+                for name in ("patterns", "jetpack_ui_find_patterns"):
+                    with self.assertRaisesRegex(server.ToolError, "unknown tool"):
+                        server._dispatch(
+                            {"method": "tools/call", "params": {"name": name}}
+                        )
+
+
+@patch.dict(os.environ, {"JETPACK_UI_TOOLS": "all"})
+class AllTools(unittest.TestCase):
     def test_manifest_and_server_agree(self):
         enabled = json.loads((PLUGIN / ".mcp.json").read_text(encoding="utf8"))[
             "mcpServers"

@@ -1,5 +1,9 @@
 # Visual Critic — evidence-driven audit
 
+## Quick guidance
+
+Keep audits read-only unless fixes were requested. Rank blockers before polish. Cite a state or bound for each finding. Pixels cannot prove behavior or TalkBack.
+
 Use for substantial new UI, redesigns, screenshot reviews, comparisons and final visual QA. For small edits, apply only relevant checks. Preserve the brief, existing product behavior, approved visual identity, and Material-free architecture. Audit mode is read-only. Never treat aesthetic preferences as defects without explaining the user impact or conflict with the brief.
 
 ## 1. Establish comparable evidence

@@ -9,7 +9,7 @@ NAME = "jetpack-ui-tools"
 WORKFLOWS = ["prepare", "review", "recheck"]
 
 
-def session_args(*, workflows, full_guide):
+def session_args(*, workflows, full_guide, all_tools=False):
     status = json.loads(
         subprocess.check_output(
             ["codex", "mcp", "get", NAME, "--json"], encoding="utf8"
@@ -26,6 +26,8 @@ def session_args(*, workflows, full_guide):
     env = dict(transport.get("env") or {})
     if workflows:
         env["JETPACK_UI_TOOLS"] = "workflows"
+    elif all_tools:
+        env["JETPACK_UI_TOOLS"] = "all"
     if full_guide:
         env["JETPACK_UI_GUIDE"] = "full"
 
@@ -53,8 +55,16 @@ def session_args(*, workflows, full_guide):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--workflows", action="store_true", help="Only prepare, review and recheck"
+    tools = parser.add_mutually_exclusive_group()
+    tools.add_argument(
+        "--workflows",
+        action="store_true",
+        help="Only prepare, review and recheck (default)",
+    )
+    tools.add_argument(
+        "--all-tools",
+        action="store_true",
+        help="Also enable diagnostic tools for this session",
     )
     parser.add_argument(
         "--full-guide", action="store_true", help="Send the complete skill on connect"
@@ -63,11 +73,13 @@ def main():
         "codex_args", nargs=argparse.REMAINDER, help="Optional Codex arguments after --"
     )
     args = parser.parse_args()
-    if not args.workflows and not args.full_guide:
+    if not (args.workflows or args.all_tools or args.full_guide):
         parser.error(
-            "Select --workflows or --full-guide, or start codex directly for the default profile"
+            "Select --workflows, --all-tools or --full-guide, or start codex directly for the default profile"
         )
-    options = session_args(workflows=args.workflows, full_guide=args.full_guide)
+    options = session_args(
+        workflows=args.workflows, all_tools=args.all_tools, full_guide=args.full_guide
+    )
     rest = args.codex_args
     if rest[:1] == ["--"]:
         rest = rest[1:]

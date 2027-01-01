@@ -1,5 +1,9 @@
 # Design Intelligence: art direction and style selection
 
+## Quick guidance
+
+Build one coherent visual identity from purpose, hierarchy and materials. Keep decoration away from labels and controls. Respect approved regions.
+
 Use for explicit art direction or extending an established visual identity. For ordinary interfaces, begin with [Product UI](product-ui.md). Respect user constraints, usability and accessibility.
 
 ## Decision process

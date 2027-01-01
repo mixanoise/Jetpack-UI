@@ -1,5 +1,9 @@
 # Design Intelligence: layout, hierarchy and composition
 
+## Quick guidance
+
+Use available window constraints. Keep related values aligned and the main action reachable. Test expansion, scrolling and the longest content together.
+
 ## Compose a screen from meaning
 
 Inventory content and interactions; classify each as primary task, supporting information, secondary action, navigation or feedback. Order by user need, not by available components. Identify one visual anchor for a focused screen; dense workflows can have multiple coordinated anchors. Define the reading order, scroll boundaries, and how each section leads to the next action. Use proximity/alignment/whitespace first; introduce a distinct surface when it communicates grouping, interaction, elevation or state.
