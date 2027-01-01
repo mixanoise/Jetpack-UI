@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "mode": "faithful",
+  "source": {"widthPx":1080,"heightPx":2400,"contentBounds":[0,72,1080,2328],"densityDpi":480,"exportScale":1,"fontScale":1,"theme":"light","locale":"en-US","state":"profile content","notes":"Synthetic illustrative measurements; no actual reference screenshot or render."},
+  "elements": [
+    {"id":"root","parent":null,"role":"container","bounds":[0,72,1080,2328],"confidence":"inferred","evidence":"Illustrative app content rectangle"},
+    {"id":"header","parent":"root","role":"text","bounds":[48,120,1032,240],"confidence":"inferred","evidence":"Illustrative title group"},
+    {"id":"avatar","parent":"root","role":"image","bounds":[48,288,240,480],"confidence":"inferred","evidence":"Illustrative avatar slot"},
+    {"id":"edit","parent":"root","role":"action","bounds":[48,540,1032,684],"confidence":"inferred","evidence":"Illustrative action; semantics require implementation"}
+  ],
+  "colors":[{"name":"surface","hex":"#F6FAF7","confidence":"inferred","evidence":"Illustrative color, not sampled"}],
+  "assets":[{"id":"avatar-photo","status":"missing","notes":"Use labeled placeholder until a permitted original is supplied"}],
+  "deviations":["Avatar placeholder pending original resource"]
+}

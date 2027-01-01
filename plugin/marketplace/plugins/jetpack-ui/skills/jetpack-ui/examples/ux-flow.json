@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "name": "Edit profile display name",
+  "entries": ["profile", "edit"],
+  "states": [
+    {"id":"profile","kind":"screen","description":"Profile with edit action"},
+    {"id":"edit","kind":"screen","description":"Editable draft; validate before submitting"},
+    {"id":"discard_confirm","kind":"overlay","description":"Unsaved changes: discard or stay"},
+    {"id":"saving","kind":"screen","description":"Pending request; prevent duplicate submit"},
+    {"id":"save_error","kind":"screen","description":"Save failed; retain draft and allow retry"},
+    {"id":"saved","kind":"success","description":"Backend-confirmed save and return to profile"},
+    {"id":"left","kind":"exit","description":"Leave task without a save"}
+  ],
+  "transitions": [
+    {"from":"profile","event":"open_edit","to":"edit"},
+    {"from":"profile","event":"back","to":"left"},
+    {"from":"edit","event":"invalid_input","to":"edit"},
+    {"from":"edit","event":"submit_valid","to":"saving"},
+    {"from":"edit","event":"back_clean","to":"left"},
+    {"from":"edit","event":"back_dirty","to":"discard_confirm"},
+    {"from":"discard_confirm","event":"stay","to":"edit"},
+    {"from":"discard_confirm","event":"back","to":"edit"},
+    {"from":"discard_confirm","event":"discard","to":"left"},
+    {"from":"saving","event":"save_ok","to":"saved"},
+    {"from":"saving","event":"save_failed","to":"save_error"},
+    {"from":"save_error","event":"retry","to":"saving"},
+    {"from":"save_error","event":"edit_draft","to":"edit"},
+    {"from":"save_error","event":"back","to":"discard_confirm"}
+  ]
+}

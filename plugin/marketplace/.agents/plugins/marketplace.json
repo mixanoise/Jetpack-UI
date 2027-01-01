@@ -1,0 +1,12 @@
+{
+  "name": "jetpack-ui-local",
+  "plugins": [
+    {
+      "name": "jetpack-ui",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jetpack-ui"
+      }
+    }
+  ]
+}

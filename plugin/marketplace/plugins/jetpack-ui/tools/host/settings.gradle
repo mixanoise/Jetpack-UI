@@ -1,0 +1,9 @@
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement {
+    repositories {
+        maven { url = uri(new File(System.getenv('JETPACK_UI_HOST'), 'maven')) }
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = 'JetpackPreview'

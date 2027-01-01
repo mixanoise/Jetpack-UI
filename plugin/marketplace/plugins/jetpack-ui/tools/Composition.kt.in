@@ -1,0 +1,89 @@
+package @PACKAGE@
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.*
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+// Fixture-driven study. Feed the same slots from application state in production.
+private data class Record(val name: String, val facts: List<String>)
+private const val contextLabel = @CONTEXT@
+private val totals = @TOTALS@
+private val target = @TARGET@
+private val peers = listOf<Record>(@PEERS@)
+private val events = listOf<Record>(@EVENTS@)
+
+@Composable private fun Copy(label: String, big: Boolean = false) {
+    BasicText(label, style = TextStyle(
+        color = Color(0xFF123C35), fontSize = if (big) 18.sp else 14.sp,
+        lineHeight = if (big) 23.sp else 19.sp,
+        fontWeight = if (big) FontWeight.Bold else FontWeight.Normal))
+}
+
+@Composable private fun Action(record: Record, picked: String?, open: (String) -> Unit, compact: Boolean, box: Modifier = Modifier) {
+    val active = picked == record.name
+    val color = when {
+        active -> Color(0xFFD5EAE1)
+        record == target -> Color(0xFFFFE7D9)
+        else -> Color(0xFFF1F5F4)
+    }
+    Column(box.fillMaxWidth().heightIn(min = 52.dp).background(color)
+        .semantics { selected = active; stateDescription = contextLabel }
+        .clickable(role = Role.Button, onClickLabel = "Open " + record.name) { open(record.name) }
+        .padding(10.dp)) {
+        Copy(record.name + if (active) "  ✓" else "  ›", true)
+        if (compact) record.facts.forEach { Copy(it) }
+        else Copy(record.facts.joinToString("   ·   "))
+    }
+}
+
+@Composable private fun Totals() {
+    Column(Modifier.fillMaxWidth().semantics(mergeDescendants = true) { heading() }) {
+        Copy(contextLabel, true)
+        totals.forEach { Copy(it, true) }
+    }
+}
+
+@Composable private fun ActivityList() {
+    if (events.isNotEmpty()) {
+        Copy("Recent", true)
+        events.forEach { Copy(it.name + "   " + it.facts.joinToString("   ")) }
+    }
+}
+
+@Composable fun CompositionPreview(modifier: Modifier = Modifier) {
+    var picked by rememberSaveable { mutableStateOf<String?>(null) }
+    var detail by rememberSaveable { mutableStateOf(false) }
+    val scroll = rememberScrollState()
+    val selectedRecord = (peers + target).firstOrNull { it.name == picked }
+    val open: (String) -> Unit = { picked = it; detail = true }
+    BoxWithConstraints(modifier.fillMaxSize().background(Color.White)) {
+        val wide = maxWidth.value / LocalDensity.current.fontScale >= 360f
+        if (detail && selectedRecord != null) {
+            Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Box(Modifier.fillMaxWidth().heightIn(min = 50.dp)
+                    .clickable(role = Role.Button) { detail = false }.padding(10.dp)) { Copy("Back to " + contextLabel, true) }
+                Copy(selectedRecord.name, true)
+                selectedRecord.facts.forEach { Copy(it, true) }
+            }
+        } else {
+            Column(Modifier.fillMaxSize().verticalScroll(scroll).padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)) {
+@BODY@
+            }
+        }
+    }
+}

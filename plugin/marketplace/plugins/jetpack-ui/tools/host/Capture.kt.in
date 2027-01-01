@@ -1,0 +1,106 @@
+package jetpack.preview.host
+
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.view.View
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.requiredSize
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.test.*
+import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.dp
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
+import java.io.File
+import java.net.URLClassLoader
+import java.util.concurrent.Executors
+import java.util.concurrent.Future
+import java.util.concurrent.TimeUnit
+import androidx.compose.runtime.Composable
+import org.junit.After
+
+@RunWith(RobolectricTestRunner::class)
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+class Capture {
+    @get:Rule val compose = createComposeRule()
+
+    // Isolate user static variables and load the current compiled classes for
+    // each JUnit method. Robolectric and Compose stay in the warmed parent.
+    private var inputs: URLClassLoader? = null
+
+    @After fun closeInputs() { inputs?.close() }
+
+    @Suppress("UNCHECKED_CAST")
+    private fun screen(): @Composable () -> Unit {
+        val loader = System.getProperty("jetpack.payload")?.let { jar ->
+            URLClassLoader(arrayOf(File(jar).toURI().toURL()), javaClass.classLoader).also { inputs = it }
+        } ?: javaClass.classLoader
+        val type = loader.loadClass("jetpack.preview.payload.Entry")
+        val instance = type.getDeclaredConstructor().newInstance()
+        return type.getMethod("content").invoke(instance) as (@Composable () -> Unit)
+    }
+
+@TESTS@
+
+    private fun capture(key: String, width: Int, height: Int, scale: Float) {
+        lateinit var view: View
+        val output = File(System.getProperty("jetpack.output") ?: requireNotNull(System.getenv("JETPACK_UI_OUT")))
+        val target = screen()
+        compose.setContent {
+            view = LocalView.current
+            CompositionLocalProvider(LocalDensity provides Density(2f, scale)) {
+                Box(Modifier.requiredSize(width.dp, height.dp)) { target() }
+            }
+        }
+        // Draw synchronously. Hand off only finished, independently owned bitmaps.
+        // Bound both in-flight work and native pixel memory, including tablets.
+        val parallel = if (width * height > 1_000_000) 1 else 2
+        val writers = Executors.newFixedThreadPool(parallel)
+        val pending = ArrayDeque<Future<*>>()
+        fun snap(key: String) {
+            if (pending.size == parallel) pending.removeFirst().get()
+            compose.waitForIdle()
+            val semantics = compose.onAllNodes(isRoot()).printToString(maxDepth = 40)
+            File(output, "$key.txt").writeText(semantics)
+            compose.runOnIdle {
+                check(view.width == width * 2 && view.height == height * 2) {
+                    "Unexpected Android viewport ${view.width}x${view.height}, expected ${width * 2}x${height * 2}"
+                }
+                val bitmap = Bitmap.createBitmap(view.width, view.height, Bitmap.Config.ARGB_8888)
+                try {
+                    bitmap.density = 320
+                    bitmap.eraseColor(android.graphics.Color.WHITE)
+                    view.draw(Canvas(bitmap))
+                    pending.addLast(writers.submit {
+                        try {
+                            File(output, "$key.png").outputStream().buffered().use {
+                                check(bitmap.compress(Bitmap.CompressFormat.PNG, 100, it))
+                            }
+                        } finally {
+                            bitmap.recycle()
+                        }
+                    })
+                } catch (failure: Throwable) {
+                    bitmap.recycle()
+                    throw failure
+                }
+            }
+        }
+        try {
+            snap(key)
+            runScenario(compose, key, output, ::snap)
+            while (pending.isNotEmpty()) pending.removeFirst().get()
+        } finally {
+            writers.shutdown()
+            check(writers.awaitTermination(30, TimeUnit.SECONDS)) { "PNG writer timeout" }
+        }
+    }
+}

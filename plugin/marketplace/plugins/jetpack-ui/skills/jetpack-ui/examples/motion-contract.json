@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "1.0",
+  "animations": [
+    {"id":"button-press","intent":"Acknowledge press","trigger":"Enabled button press or release","property":"Visual scale and static pressed color","spec":{"type":"tween","token":"fast","easing":"standard"},"interrupt":"retarget","reducedMotion":"snap","acceptance":"Rapid tap preserves hit area and invokes each accepted click once; no scale motion when reduced."},
+    {"id":"panel-settle","intent":"Preserve spatial continuity","trigger":"Release or cancel drag","property":"Panel offset","spec":{"type":"spring","dampingRatio":0.9,"stiffness":400},"interrupt":"settle","reducedMotion":"snap","acceptance":"Cancel restores stable panel; a new drag interrupts settle; explicit close action works."},
+    {"id":"status-reveal","intent":"Acknowledge state change","trigger":"Decorative status becomes visible","property":"Opacity","spec":{"type":"tween","token":"normal","easing":"standard"},"interrupt":"retarget","reducedMotion":"snap","acceptance":"Final state is immediate when reduced; status information remains accessible separately."}
+  ]
+}

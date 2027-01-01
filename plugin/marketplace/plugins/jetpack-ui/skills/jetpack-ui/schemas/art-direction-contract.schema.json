@@ -1,0 +1,446 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Jetpack-UI art-direction contract 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "scope",
+    "job",
+    "assumptions",
+    "attributes",
+    "exclusions",
+    "primary",
+    "supporting",
+    "decisions",
+    "signature",
+    "patterns",
+    "verification"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "scope": {
+      "enum": [
+        "new",
+        "redesign",
+        "faithful"
+      ]
+    },
+    "job": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "assumptions": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 20,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "attributes": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "exclusions": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "primary": {
+      "enum": [
+        "swiss",
+        "bauhaus",
+        "editorial",
+        "japanese-minimal",
+        "neo-brutalism",
+        "functionalism",
+        "organic",
+        "luxury",
+        "industrial",
+        "retro-futurism",
+        "experimental",
+        "contemporary"
+      ]
+    },
+    "supporting": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "domains",
+            "reason"
+          ],
+          "properties": {
+            "id": {
+              "enum": [
+                "swiss",
+                "bauhaus",
+                "editorial",
+                "japanese-minimal",
+                "neo-brutalism",
+                "functionalism",
+                "organic",
+                "luxury",
+                "industrial",
+                "retro-futurism",
+                "experimental",
+                "contemporary"
+              ]
+            },
+            "domains": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "composition",
+                  "color",
+                  "type",
+                  "surface",
+                  "motion"
+                ]
+              }
+            },
+            "reason": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          }
+        }
+      ]
+    },
+    "decisions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "composition",
+        "color",
+        "type",
+        "surface",
+        "motion"
+      ],
+      "properties": {
+        "composition": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "properties": {
+            "owner": {
+              "enum": [
+                "swiss",
+                "bauhaus",
+                "editorial",
+                "japanese-minimal",
+                "neo-brutalism",
+                "functionalism",
+                "organic",
+                "luxury",
+                "industrial",
+                "retro-futurism",
+                "experimental",
+                "contemporary"
+              ]
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        "color": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "properties": {
+            "owner": {
+              "enum": [
+                "swiss",
+                "bauhaus",
+                "editorial",
+                "japanese-minimal",
+                "neo-brutalism",
+                "functionalism",
+                "organic",
+                "luxury",
+                "industrial",
+                "retro-futurism",
+                "experimental",
+                "contemporary"
+              ]
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        "type": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "properties": {
+            "owner": {
+              "enum": [
+                "swiss",
+                "bauhaus",
+                "editorial",
+                "japanese-minimal",
+                "neo-brutalism",
+                "functionalism",
+                "organic",
+                "luxury",
+                "industrial",
+                "retro-futurism",
+                "experimental",
+                "contemporary"
+              ]
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        "surface": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "properties": {
+            "owner": {
+              "enum": [
+                "swiss",
+                "bauhaus",
+                "editorial",
+                "japanese-minimal",
+                "neo-brutalism",
+                "functionalism",
+                "organic",
+                "luxury",
+                "industrial",
+                "retro-futurism",
+                "experimental",
+                "contemporary"
+              ]
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        "motion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "owner",
+            "decision",
+            "token_roles"
+          ],
+          "properties": {
+            "owner": {
+              "enum": [
+                "swiss",
+                "bauhaus",
+                "editorial",
+                "japanese-minimal",
+                "neo-brutalism",
+                "functionalism",
+                "organic",
+                "luxury",
+                "industrial",
+                "retro-futurism",
+                "experimental",
+                "contemporary"
+              ]
+            },
+            "decision": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "token_roles": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        }
+      }
+    },
+    "signature": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "patterns": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "adaptation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(SCR|LAY|CMP|INT|MOT|NAV|DAT)-[0-9]{3}$"
+          },
+          "adaptation": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "required_checks"
+      ],
+      "properties": {
+        "status": {
+          "const": "NOT_RUN"
+        },
+        "required_checks": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "scope": {
+            "const": "faithful"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "supporting": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+package jetpack.preview.payload
+
+import androidx.compose.runtime.Composable
+import @ENTRY@ as RenderTarget
+
+class Entry {
+    fun content(): @Composable () -> Unit = { RenderTarget() }
+}

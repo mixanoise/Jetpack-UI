@@ -9,6 +9,13 @@
 
 Jetpack-UI is an Agent Skill, not an Android library. It gives Codex a structured way to make design decisions, work with your existing components, and implement UI in Kotlin using Compose Foundation, UI, Runtime and Animation. No Material 2 or Material 3.
 
+## Codex plugin
+
+This branch also includes the [Jetpack UI 0.7.1 plugin](plugin/README.md).
+It bundles a versioned copy of the skill, a local MCP server and an offline
+Android preview host. Use the [plugin installer](plugin/install.py) to enable it
+in your Codex profile. The standalone skill remains available separately below.
+
 ## How it works
 
 ![Workflow: project context and brief, skill, design, native implementation or audit, quality checks and delivery](docs/images/workflow.svg)

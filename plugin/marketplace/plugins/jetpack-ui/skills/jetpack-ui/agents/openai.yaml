@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jetpack-UI"
+  short_description: "Design and review native Android product UI in Compose"
+  default_prompt: "Use $jetpack-ui for native Android UI without Material. For a substantial new product flow, delegate the relevant specialist roles to ordinary Codex subagents and verify both rendered screens and interactions. Include purposeful motion and feedback in runnable UI. Preserve fixed references."

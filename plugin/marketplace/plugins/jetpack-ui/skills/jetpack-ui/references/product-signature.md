@@ -1,0 +1,25 @@
+# A distinctive product that still works
+
+Use this for an open invention, a substantial redesign or a repeated quality problem. A visual style, an existing brand and stable business rules rarely fix the page geometry. Preserve any geometry that the user did fix. On ordinary settings and familiar controls, keep conventions unless a different relationship helps.
+
+## Make one decision the current product cannot show
+
+1. Read the actual application. Inventory routes, state owners, permission or failure paths and return behavior. Distinguish working features from old screenshots, proposals and removed features. Find a consequential choice that currently needs switching context, memorizing a value or hiding the work. Keep an observable baseline. In a blind experiment the coordinator holds the comparison. The authors receive only the common brief.
+2. Develop two different structures for the most consequential screen and carry each into one connected destination or changed state. Write one short line for each with the visible subject, dominant geometry, action anchor, what changes, what remains available, and what the structure sacrifices. Move the action relative to the data and change what people can see together. Styling the same stack twice is one concept. The coordinator can reject both.
+3. **For a large or repeatedly disappointing design, render the risky fragment before spreading it.** Use two small interchangeable Compose bodies with the same real content, parent constraints and loading or adverse case. Prefer a single preview batch. Reuse the existing baseline when it represents one genuine alternative. Compare subject size, control reach, information lost, silhouette at thumbnail scale and type at phone scale. Build one coherent solution after this check. If visual trials are unavailable record the untested decision. Never invent evidence or require new tooling for a small task.
+4. Give the implementer one product-specific interaction, with an exact data source, geometry, behavior during interruption, non-motion equivalent and what to inspect in two states. Repeat the relationship where it earns its place. Keep the rest quiet. Complexity belongs in the coordination of actual content and controls. Avoid gratuitous charts, huge labels, fake depth, empty hero zones or custom controls that lose familiar semantics.
+
+## Make the connection testable
+
+- In a finance explorer, a selected time interval can bracket actual transactions. Selecting the interval marks corresponding rows and updates the total. A transaction detail preserves a compact date and amount marker. Back restores the interval, row and scroll position. The overview can be a timeline and detail a receipt. Repeating the entire overview in detail would undermine the task. A different brand colour with disconnected selection fails.
+- In a workspace with a live subject, keep the subject visible when opening a tool. A measured inset or supporting pane changes available space. On compact windows preserve the active object and restore the source on return. Test the smallest real height with system bars, a keyboard if relevant and a wrapped recovery action.
+- In a comparison, make comparable values share axes or baselines. Show consequences before committing. Selecting a complete alternative can move one continuous indicator while numbers and touch bounds stay fixed. Each alternative needs its own spoken name, unit, effect and state. Stack matched data when labels no longer fit.
+- For requested materials, define the cue and the fallback at real viewing size. Inspect a pale, detailed and dark background with the actual renderer. A still colour wash cannot establish live translucency. Check contours, clipping, dependent surfaces and content contrast during change. Avoid expensive repeated capture and blur of an opaque layer.
+
+These are problem examples. Derive a new relationship from each brief. Never add a timeline, overlay, selector or shape because it appears here.
+
+## Review the shipped relationship
+
+Blind the first pass when possible. Before seeing rationale, the critic names the first thing they see, the task it helps, what stays distinctive when title and accent are mentally removed, and the cost. Inspect the change at an intermediate state and on return. Compare with the earlier result where available. If the earlier one wins on hierarchy or usability, retain its advantage, change the weaker spatial decision and render again. Palette, copy, icon, radius, shadow or tap-count changes alone do not demonstrate a new composition.
+
+For a flow, name the screens, state, observed relationship, user benefit, regression risk and matching render per task. The same branded shape without a consistent consequence is weak evidence. A missing, stale, obscured or self-reviewed core relationship remains unresolved. Preserve concise notes on choices and actual evidence. The optional [ledger](multi-agent-architecture.md) records them. A filename, validator, score or script never certifies visual quality.

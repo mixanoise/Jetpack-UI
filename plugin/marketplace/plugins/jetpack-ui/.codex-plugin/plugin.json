@@ -1,0 +1,25 @@
+{
+  "name": "jetpack-ui",
+  "version": "0.7.1",
+  "description": "Design, build and audit native Android screens with built-in Jetpack Compose guidance and local checks.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Jetpack UI",
+    "shortDescription": "Design and test Compose UI",
+    "longDescription": "Use the built-in Jetpack UI guide to inspect, render and audit Compose. Replay user scenarios in a warm Android test host. Verify UI facts against independent data, target specific fixes and check for regressions. Explore alternative layouts on request.",
+    "developerName": "Local",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Design a native Android screen with Jetpack UI",
+      "Review this Compose screen for accessibility and interaction issues",
+      "Find relevant layout patterns for my Android screen"
+    ],
+    "brandColor": "#174B40",
+    "screenshots": []
+  }
+}

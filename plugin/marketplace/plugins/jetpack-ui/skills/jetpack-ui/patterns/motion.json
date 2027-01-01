@@ -1,0 +1,332 @@
+[
+  {
+    "id": "MOT-001",
+    "title": "Press feedback",
+    "tags": [
+      "microinteraction",
+      "action"
+    ],
+    "recipe": "Share the Foundation interaction source, pair press, release and cancel, animate a local return only when useful",
+    "avoid": "Losing a same-frame tap, shrinking hit bounds or waiting to commit",
+    "verify": "Quick tap registers once, held contact is visible, scroll cancels, 48 dp target stays stable"
+  },
+  {
+    "id": "MOT-002",
+    "title": "Focus transition",
+    "tags": [
+      "microinteraction",
+      "accessibility"
+    ],
+    "recipe": "Animate outline appearance while focused",
+    "avoid": "Focus only animated color",
+    "verify": "Focus visible when motion off"
+  },
+  {
+    "id": "MOT-003",
+    "title": "Toggle thumb",
+    "tags": [
+      "microinteraction",
+      "settings"
+    ],
+    "recipe": "Move the thumb inside fixed insets, driven by the controlled value and layout direction",
+    "avoid": "Using a moving pixel as truth or reading direction twice",
+    "verify": "Rapid toggles converge, RTL endpoints fit, disabled state is immediate"
+  },
+  {
+    "id": "MOT-004",
+    "title": "Checkbox mark",
+    "tags": [
+      "microinteraction",
+      "selection"
+    ],
+    "recipe": "Draw the check inside a stable box and update the accessible value immediately",
+    "avoid": "Celebration before acceptance or a second effect after restoration",
+    "verify": "Checked semantics, uncheck and rapid reversal stay synchronized"
+  },
+  {
+    "id": "MOT-005",
+    "title": "Radio selection",
+    "tags": [
+      "microinteraction",
+      "selection"
+    ],
+    "recipe": "Animate the inner mark without moving its center. Keep focus and selection independent",
+    "avoid": "Inferring selection from a fading mark or relying on color",
+    "verify": "Exactly one selection, clear off state, no flash on return"
+  },
+  {
+    "id": "MOT-006",
+    "title": "Loading indicator",
+    "tags": [
+      "feedback",
+      "loading"
+    ],
+    "recipe": "Indeterminate animation with cancellation",
+    "avoid": "Fake percentage",
+    "verify": "Stops when not loading"
+  },
+  {
+    "id": "MOT-007",
+    "title": "Determinate progress",
+    "tags": [
+      "feedback",
+      "data-first"
+    ],
+    "recipe": "Animate displayed fraction; semantics actual fraction",
+    "avoid": "Overshoot outside bounds",
+    "verify": "Value remains 0..1"
+  },
+  {
+    "id": "MOT-008",
+    "title": "Counter transition",
+    "tags": [
+      "data-first",
+      "feedback"
+    ],
+    "recipe": "Keep outer actions fixed. Move just the changed numeral or marker using one live value",
+    "avoid": "Digit width moving adjacent buttons or both totals remaining accessible",
+    "verify": "Try 9 to 10 and 99 to 100, rapid reversal, immediate sum and stable hit centers"
+  },
+  {
+    "id": "MOT-009",
+    "title": "Status crossfade",
+    "tags": [
+      "feedback",
+      "state"
+    ],
+    "recipe": "Keep one live status, reveal its supporting content after space clears",
+    "avoid": "A departing action under the same finger, partial words behind a moving surface",
+    "verify": "Test repeated contact at the same coordinate and one accessible target during the change"
+  },
+  {
+    "id": "MOT-010",
+    "title": "Content reveal",
+    "tags": [
+      "disclosure",
+      "layout"
+    ],
+    "recipe": "AnimatedVisibility with expand/shrink",
+    "avoid": "Invisible body still focusable",
+    "verify": "Closed state inaccessible"
+  },
+  {
+    "id": "MOT-011",
+    "title": "Accordion",
+    "tags": [
+      "disclosure",
+      "layout"
+    ],
+    "recipe": "Controlled expanded ID + AnimatedVisibility",
+    "avoid": "Multiple accidental states",
+    "verify": "Rapid taps converge"
+  },
+  {
+    "id": "MOT-012",
+    "title": "Animated resize",
+    "tags": [
+      "layout",
+      "motion"
+    ],
+    "recipe": "animateContentSize when natural measurement sufficient",
+    "avoid": "Clipped text at rest",
+    "verify": "Final size correct"
+  },
+  {
+    "id": "MOT-013",
+    "title": "List insertion",
+    "tags": [
+      "list",
+      "motion"
+    ],
+    "recipe": "Stable keys + supported item animation",
+    "avoid": "Index keys",
+    "verify": "Correct item animates"
+  },
+  {
+    "id": "MOT-014",
+    "title": "List removal",
+    "tags": [
+      "list",
+      "motion"
+    ],
+    "recipe": "Stable IDs and explicit removal state",
+    "avoid": "Removed item remains interactive",
+    "verify": "Semantics removed"
+  },
+  {
+    "id": "MOT-015",
+    "title": "List reordering",
+    "tags": [
+      "list",
+      "gesture"
+    ],
+    "recipe": "Placement animation on stable IDs",
+    "avoid": "Position-based identity",
+    "verify": "Focus follows item"
+  },
+  {
+    "id": "MOT-016",
+    "title": "Swipe settle",
+    "tags": [
+      "gesture",
+      "list"
+    ],
+    "recipe": "Anchored drag + cancel/settle behavior",
+    "avoid": "Commit on partial drag",
+    "verify": "Threshold explicit"
+  },
+  {
+    "id": "MOT-017",
+    "title": "Drag preview",
+    "tags": [
+      "gesture",
+      "interaction"
+    ],
+    "recipe": "graphicsLayer for transient offset",
+    "avoid": "Layout position used as truth",
+    "verify": "Cancel resets"
+  },
+  {
+    "id": "MOT-018",
+    "title": "Snap carousel",
+    "tags": [
+      "gesture",
+      "visual"
+    ],
+    "recipe": "LazyRow snap behavior if version supports",
+    "avoid": "Forcing snap during drag",
+    "verify": "User can interrupt"
+  },
+  {
+    "id": "MOT-019",
+    "title": "Sheet entrance",
+    "tags": [
+      "modal",
+      "motion"
+    ],
+    "recipe": "AnimatedVisibility or Animatable with focus policy",
+    "avoid": "Background remains interactive",
+    "verify": "Top layer only focusable"
+  },
+  {
+    "id": "MOT-020",
+    "title": "Sheet dismissal",
+    "tags": [
+      "modal",
+      "gesture"
+    ],
+    "recipe": "Controlled offset; Back and close action",
+    "avoid": "Drag only dismissal",
+    "verify": "Explicit close works"
+  },
+  {
+    "id": "MOT-021",
+    "title": "Dialog appearance",
+    "tags": [
+      "modal",
+      "motion"
+    ],
+    "recipe": "Dialog + bounded fade/scale content",
+    "avoid": "Delayed focus after visible",
+    "verify": "Focus arrives predictably"
+  },
+  {
+    "id": "MOT-022",
+    "title": "Screen fade",
+    "tags": [
+      "navigation",
+      "motion"
+    ],
+    "recipe": "Transition around route state",
+    "avoid": "Two routes interactive",
+    "verify": "Only active route accepts input"
+  },
+  {
+    "id": "MOT-023",
+    "title": "Directional transition",
+    "tags": [
+      "navigation",
+      "motion"
+    ],
+    "recipe": "Give the new screen one accessible owner. Relate movement to direction and Back",
+    "avoid": "Translating into a clipped inner window or duplicating actions",
+    "verify": "Inspect edges in both directions, reverse before rest, check focus and RTL"
+  },
+  {
+    "id": "MOT-024",
+    "title": "Shared visual transition",
+    "tags": [
+      "navigation",
+      "visual"
+    ],
+    "recipe": "Carry real content between measured endpoints using a supported transition or simple fallback",
+    "avoid": "Re-decoding the same resource per frame or assuming an experimental API",
+    "verify": "Inspect the crop throughout, interrupt with Back and preserve the origin scroll"
+  },
+  {
+    "id": "MOT-025",
+    "title": "Tab transition",
+    "tags": [
+      "navigation",
+      "selection"
+    ],
+    "recipe": "Move one marker between measured choices while labels and hit targets stay fixed",
+    "avoid": "Sweeping a high-contrast border through text or using the marker as state",
+    "verify": "Inspect a middle frame in both directions. Retarget quickly and verify one selected node"
+  },
+  {
+    "id": "MOT-026",
+    "title": "Scroll-driven header",
+    "tags": [
+      "layout",
+      "motion"
+    ],
+    "recipe": "Read offset in layout/draw phase if suitable",
+    "avoid": "Recompose whole tree per pixel",
+    "verify": "Header remains reachable"
+  },
+  {
+    "id": "MOT-027",
+    "title": "Parallax decoration",
+    "tags": [
+      "visual",
+      "motion"
+    ],
+    "recipe": "graphicsLayer on decorative image only",
+    "avoid": "Motion obscures text",
+    "verify": "Reduced motion disables effect"
+  },
+  {
+    "id": "MOT-028",
+    "title": "Skeleton shimmer",
+    "tags": [
+      "loading",
+      "motion"
+    ],
+    "recipe": "Optional draw animation with static fallback",
+    "avoid": "Infinite unnecessary animation",
+    "verify": "Stops offscreen"
+  },
+  {
+    "id": "MOT-029",
+    "title": "Success feedback",
+    "tags": [
+      "feedback",
+      "microinteraction"
+    ],
+    "recipe": "Acknowledge a real result with a persistent summary and optional single native confirmation",
+    "avoid": "Buzzing on recomposition or claiming success on press",
+    "verify": "Cancelled, failed, unchanged and restored inputs produce no false confirmation"
+  },
+  {
+    "id": "MOT-030",
+    "title": "Reduced motion policy",
+    "tags": [
+      "accessibility",
+      "motion"
+    ],
+    "recipe": "Use platform duration scaling and an independent reduced alternative with stable visual feedback",
+    "avoid": "Multiplying the duration twice or removing the meaning of the action",
+    "verify": "First committed frame is final in instant mode. Test before interaction and during motion"
+  }
+]

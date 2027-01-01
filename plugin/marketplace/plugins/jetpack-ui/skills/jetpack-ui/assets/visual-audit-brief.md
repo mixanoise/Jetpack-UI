@@ -1,0 +1,11 @@
+# Visual audit brief
+- Goal / primary task / approved art direction:
+- Scope: design / build / audit-only / authorized changes:
+- Screen, state and revision:
+- Capture context: viewport dp/px, density, theme, font scale, locale, fixture, renderer, insets, keyboard:
+- Available evidence: reference, screenshot, source, build logs, semantics, interaction tests:
+- Unknown or unrun checks:
+- Findings: ID / severity / status / location / evidence / impact / fix / verification:
+- Before/after: same context? intended changes? new regressions? resolved issues with evidence?
+- Score and coverage (optional):
+- Gates and outstanding blockers:

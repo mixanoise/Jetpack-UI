@@ -1,0 +1,197 @@
+package jetpack.preview.host
+
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.SemanticsNode
+import androidx.compose.ui.semantics.SemanticsProperties as Prop
+import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.*
+import androidx.compose.ui.test.junit4.ComposeTestRule
+import org.json.JSONArray
+import org.json.JSONObject
+import java.io.File
+
+// Only merged nodes that Compose has actually built are observable. An assertion
+// can read off-screen content. A touch always needs a displayed, enabled button.
+private val spaces = Regex("[\\s\\p{Z}]+")
+private fun clean(value: String) = spaces.replace(value, " ").trim()
+
+private fun phrase(value: String): Regex {
+    val literal = clean(value)
+    require(literal.isNotEmpty()) { "Empty label" }
+    // Never use an arbitrary regular expression from the scenario. In particular
+    // "Pin train" must not select "Unpin train" and "6" must not match "60".
+    val word = "[\\p{L}\\p{M}\\p{N}_]"
+    val left = if (literal.first().isLetterOrDigit()) "(?<!$word)" else ""
+    val right = if (literal.last().isLetterOrDigit()) "(?!$word)" else ""
+    return Regex(left + Regex.escape(literal) + right, RegexOption.IGNORE_CASE)
+}
+
+private data class Item(
+    val labels: List<String>,
+    val click: String?,
+    val selected: Boolean?,
+    val toggle: String?,
+    val enabled: Boolean
+) {
+    fun named(pattern: Regex) = labels.any(pattern::containsMatchIn) ||
+        (click != null && pattern.containsMatchIn(click))
+}
+
+private fun SemanticsNode.item(): Item {
+    val c = config
+    val onClick = c.getOrNull(SemanticsActions.OnClick)
+    val labels = buildList {
+        c.getOrNull(Prop.Text)?.let { add(clean(it.joinToString(" ") { text -> text.text })) }
+        c.getOrNull(Prop.EditableText)?.let { add(clean(it.text)) }
+        c.getOrNull(Prop.ContentDescription)?.let { add(clean(it.joinToString(" "))) }
+        c.getOrNull(Prop.StateDescription)?.let { add(clean(it)) }
+    }
+    return Item(
+        labels,
+        onClick?.let { clean(it.label.orEmpty()) },
+        c.getOrNull(Prop.Selected),
+        c.getOrNull(Prop.ToggleableState)?.toString(),
+        !c.contains(Prop.Disabled)
+    )
+}
+
+private data class Scene(val items: List<Item>, val offsets: List<Pair<String, Float>>)
+
+private fun ComposeTestRule.readScene(): Scene {
+    waitForIdle()
+    check(onAllNodes(isRoot()).fetchSemanticsNodes().size == 1) {
+        "Multiple windows are unsupported. Use an in-place screen"
+    }
+    val nodes = onAllNodes(SemanticsMatcher("all merged nodes") { true }).fetchSemanticsNodes()
+    return runOnIdle {
+        val offsets = mutableListOf<Pair<String, Float>>()
+        val items = nodes.map { node ->
+            val c = node.config
+            c.getOrNull(Prop.VerticalScrollAxisRange)?.let { offsets.add("vertical" to it.value()) }
+            c.getOrNull(Prop.HorizontalScrollAxisRange)?.let { offsets.add("horizontal" to it.value()) }
+            node.item()
+        }
+        Scene(items, offsets)
+    }
+}
+
+private fun Scene.button(target: String): Item {
+    val pattern = phrase(target)
+    val hits = items.filter { it.click != null && it.named(pattern) }
+    check(hits.size == 1) { "Expected one clickable target '$target', found " + hits.size }
+    return hits.single()
+}
+
+private fun ComposeTestRule.locate(target: String, scroll: Boolean): SemanticsNodeInteraction {
+    val pattern = phrase(target)
+    val node = onNode(hasClickAction() and SemanticsMatcher("label '$target'") {
+        it.item().named(pattern)
+    })
+    if (scroll || !node.isDisplayed()) node.performScrollTo()
+    return node.assertIsDisplayed()
+}
+
+private fun ComposeTestRule.holdAndCancel(node: SemanticsNodeInteraction, captureHold: () -> Unit) {
+    val auto = mainClock.autoAdvance
+    mainClock.autoAdvance = false
+    try {
+        node.performTouchInput { down(center) }
+        try {
+            mainClock.advanceTimeByFrame()
+            mainClock.advanceTimeBy(160L)
+            captureHold()
+        } finally {
+            onRoot().performTouchInput { advanceEventTime(176L); cancel() }
+        }
+    } finally {
+        mainClock.autoAdvance = auto
+    }
+}
+
+private fun Scene.verify(step: JSONObject, before: Scene, history: List<Scene>) {
+    for (field in listOf("expect", "absent")) {
+        val entries = step.optJSONArray(field) ?: continue
+        for (i in 0 until entries.length()) {
+            val name = entries.getString(i)
+            val pattern = phrase(name)
+            val found = items.any { it.labels.any(pattern::containsMatchIn) }
+            check(found == (field == "expect")) {
+                if (found) "Unexpected label '$name'" else "Missing label '$name'"
+            }
+        }
+    }
+    for (field in listOf("selected", "unselected")) {
+        if (!step.has(field)) continue
+        val name = step.getString(field)
+        val observed = button(name).selected
+        check(observed == (field == "selected")) {
+            "Expected '$name' $field, observed Selected=" + (observed ?: "missing")
+        }
+    }
+    if (step.optBoolean("unchanged", step.getString("action") == "cancel")) {
+        check(this == before) { "Merged state or scroll position changed" }
+    }
+    if (step.has("same_scroll_as")) {
+        val index = step.getInt("same_scroll_as")
+        val old = history[index].offsets
+        check(old.isNotEmpty() && offsets.isNotEmpty()) { "No scroll position to compare with step $index" }
+        check(offsets == old) { "Scroll position differs from step $index" }
+    }
+}
+
+internal fun runScenario(
+    compose: ComposeTestRule,
+    key: String,
+    output: File,
+    snap: (String) -> Unit
+) {
+    val request = File(output, "scenario.json")
+    if (!request.exists()) return
+    val steps = JSONObject(request.readText()).getJSONArray("steps")
+    val results = JSONArray()
+    val history = mutableListOf<Scene>()
+    var passed = true
+    for (index in 1..steps.length()) {
+        val step = steps.getJSONObject(index - 1)
+        val action = step.getString("action")
+        val record = JSONObject().put("index", index).put("action", action)
+        val basename = "$key-step-$index"
+        var captured = false
+        try {
+            var before = compose.readScene()
+            if (history.isEmpty()) history.add(before)
+            if (action != "assert") {
+                val target = step.getString("target")
+                val button = before.button(target)
+                check(action == "scroll_to" || button.enabled) { "Disabled target '$target'" }
+                val node = compose.locate(target, action == "scroll_to")
+                when (action) {
+                    "tap", "back" -> node.performTouchInput { click() }
+                    "cancel" -> {
+                        // The preparatory scroll is not an effect of the cancelled touch.
+                        before = compose.readScene()
+                        compose.holdAndCancel(node) { snap("$key-hold-$index") }
+                    }
+                    "scroll_to" -> Unit
+                    else -> error("Unknown action")
+                }
+            }
+            snap(basename)
+            captured = true
+            val after = compose.readScene()
+            after.verify(step, before, history)
+            history.add(after)
+        } catch (failure: Throwable) {
+            if (failure !is AssertionError && failure !is RuntimeException) throw failure
+            passed = false
+            record.put("error", (failure.message ?: failure.javaClass.simpleName).lineSequence().first().take(240))
+            // A missing or ambiguous target still has useful evidence at the failure site.
+            if (!captured) snap(basename)
+        }
+        results.put(record.put("passed", passed))
+        if (!passed) break
+    }
+    File(output, "$key-scenario.json").writeText(
+        JSONObject().put("passed", passed).put("steps", results).toString()
+    )
+}

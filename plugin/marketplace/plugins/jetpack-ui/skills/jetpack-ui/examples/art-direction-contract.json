@@ -1,0 +1,101 @@
+{
+  "version": "1.0",
+  "scope": "new",
+  "job": "Illustrative finance overview for comparing spending and reviewing recent transactions.",
+  "assumptions": [
+    "Synthetic brief; no brand research or actual render supplied."
+  ],
+  "attributes": [
+    "Precise: align amounts and units.",
+    "Calm: group by spacing rather than nested cards.",
+    "Trustworthy: distinguish real status from decorative emphasis."
+  ],
+  "exclusions": [
+    "No low-contrast luxury styling.",
+    "No decorative charts without readable values."
+  ],
+  "primary": "swiss",
+  "supporting": {
+    "id": "luxury",
+    "domains": [
+      "surface"
+    ],
+    "reason": "Restrained matte surfaces can support a calm brand without changing numeric hierarchy."
+  },
+  "decisions": {
+    "composition": {
+      "owner": "swiss",
+      "decision": "Give the current financial object one focal value. Keep its units, period and change together when present. Group supporting records by the task and reflow on narrow widths.",
+      "token_roles": [
+        "spacing.screenGap",
+        "spacing.xl"
+      ]
+    },
+    "color": {
+      "owner": "swiss",
+      "decision": "Use neutral surfaces and semantic action/status pairs. Verify both themes.",
+      "token_roles": [
+        "colors.background",
+        "colors.onBackground",
+        "colors.primary",
+        "colors.onPrimary",
+        "status.success"
+      ]
+    },
+    "type": {
+      "owner": "swiss",
+      "decision": "Aligned amounts, role-based typography, tabular figures only if supported.",
+      "token_roles": [
+        "typography.displaySmall",
+        "typography.bodyLarge",
+        "typography.labelLarge"
+      ]
+    },
+    "surface": {
+      "owner": "luxury",
+      "decision": "Flat matte groups with a restrained corner family; no nested cards.",
+      "token_roles": [
+        "colors.surface",
+        "colors.onSurface",
+        "shapes.medium"
+      ]
+    },
+    "motion": {
+      "owner": "swiss",
+      "decision": "Immediate state semantics, short value feedback, static reduced-motion alternative.",
+      "token_roles": [
+        "motion.fast",
+        "motion.instant"
+      ]
+    }
+  },
+  "signature": [
+    "A selected period brackets the matching records and their total.",
+    "Keep the date and amount aligned to the selection when opening a record.",
+    "Restore the same period and row when leaving detail."
+  ],
+  "patterns": [
+    {
+      "id": "SCR-001",
+      "adaptation": "Balance and trend use the existing theme and real task data."
+    },
+    {
+      "id": "LAY-003",
+      "adaptation": "Show the current interval and filtered subtotal together above its records."
+    },
+    {
+      "id": "DAT-030",
+      "adaptation": "Provide the same underlying values as an accessible table."
+    }
+  ],
+  "verification": {
+    "status": "NOT_RUN",
+    "required_checks": [
+      "Contrast and state pairs in both themes",
+      "Compact and expanded viewport at large text",
+      "Screen reader order and chart alternative",
+      "Motion and keyboard focus",
+      "Android build and dependency graph if implemented"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "product_id": "finance-demo",
+  "screens": [
+    {
+      "id": "finance-overview",
+      "declaration": "SCREENS/finance-overview.json",
+      "baselines": []
+    }
+  ]
+}

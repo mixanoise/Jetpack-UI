@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "jetpack-ui-tools": {
+      "command": "python",
+      "args": [
+        "-I",
+        "-B",
+        "-X",
+        "utf8",
+        "tools/server.py"
+      ],
+      "required": false,
+      "startup_timeout_sec": 20,
+      "enabled_tools": [
+        "prepare",
+        "review",
+        "recheck",
+        "inspect",
+        "render",
+        "audit",
+        "layout_diff",
+        "check_data",
+        "fixes",
+        "regressions",
+        "layouts",
+        "patterns",
+        "options",
+        "review_plan",
+        "component",
+        "no_material",
+        "validate",
+        "image_diff",
+        "motion"
+      ],
+      "tool_timeout_sec": 420
+    }
+  }
+}
